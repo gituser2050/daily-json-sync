@@ -1,0 +1,303 @@
+{
+  "country": "SG",
+  "currency": "SGD",
+  "lastChecked": "2026-12-28T15:32:36.865Z",
+  "lenders": [
+    {
+      "lender": "DBS",
+      "status": "ok",
+      "lastSuccessDate": "2026-12-28",
+      "sourceUrl": "https://www.dbs.com.sg/personal/loans/homeloans/default.page",
+      "productCount": 4
+    },
+    {
+      "lender": "OCBC",
+      "status": "ok",
+      "lastSuccessDate": "2026-12-28",
+      "sourceUrl": "https://www.ocbc.com/personal-banking/loans/home-loan",
+      "productCount": 4
+    },
+    {
+      "lender": "UOB",
+      "status": "ok",
+      "lastSuccessDate": "2026-12-28",
+      "sourceUrl": "https://www.uob.com.sg/personal/borrow/property-loans/index.page",
+      "productCount": 4
+    },
+    {
+      "lender": "Standard Chartered Singapore",
+      "status": "ok",
+      "lastSuccessDate": "2026-12-28",
+      "sourceUrl": "https://www.sc.com/sg/borrow/mortgages/",
+      "productCount": 3
+    },
+    {
+      "lender": "HSBC Singapore",
+      "status": "ok",
+      "lastSuccessDate": "2026-12-28",
+      "sourceUrl": "https://www.hsbc.com.sg/mortgages/",
+      "productCount": 3
+    },
+    {
+      "lender": "Maybank Singapore",
+      "status": "ok",
+      "lastSuccessDate": "2026-12-28",
+      "sourceUrl": "https://www.maybank2u.com.sg/en/personal/loans/home/home-loan.page",
+      "productCount": 3
+    }
+  ],
+  "products": [
+    {
+      "lender": "HSBC Singapore",
+      "name": "2yr Fixed Home Loan",
+      "type": "fixed",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "Fixed (then 3M SORA + 0.65%)",
+      "rate": 2.48,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.hsbc.com.sg/mortgages/"
+    },
+    {
+      "lender": "OCBC",
+      "name": "2yr Fixed Home Loan",
+      "type": "fixed",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "Fixed (then 3M SORA + 0.70%)",
+      "rate": 2.5,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.ocbc.com/personal-banking/loans/home-loan"
+    },
+    {
+      "lender": "Standard Chartered Singapore",
+      "name": "2yr Fixed Home Loan",
+      "type": "fixed",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "Fixed (then 3M SORA + 0.70%)",
+      "rate": 2.52,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.sc.com/sg/borrow/mortgages/"
+    },
+    {
+      "lender": "DBS",
+      "name": "2yr Fixed Home Loan",
+      "type": "fixed",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "Fixed (then 3M SORA + 0.75%)",
+      "rate": 2.55,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.dbs.com.sg/personal/loans/homeloans/default.page"
+    },
+    {
+      "lender": "HSBC Singapore",
+      "name": "3yr Fixed Home Loan",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 75,
+      "reference": "Fixed (then 3M SORA + 0.65%)",
+      "rate": 2.55,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.hsbc.com.sg/mortgages/"
+    },
+    {
+      "lender": "Maybank Singapore",
+      "name": "2yr Fixed Home Loan",
+      "type": "fixed",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "Fixed (then 3M SORA + 0.75%)",
+      "rate": 2.55,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.maybank2u.com.sg/en/personal/loans/home/home-loan.page"
+    },
+    {
+      "lender": "UOB",
+      "name": "2yr Fixed Home Loan",
+      "type": "fixed",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "Fixed (then 3M SORA + 0.75%)",
+      "rate": 2.55,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.uob.com.sg/personal/borrow/property-loans/index.page"
+    },
+    {
+      "lender": "OCBC",
+      "name": "3yr Fixed Home Loan",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 75,
+      "reference": "Fixed (then 3M SORA + 0.70%)",
+      "rate": 2.58,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.ocbc.com/personal-banking/loans/home-loan"
+    },
+    {
+      "lender": "DBS",
+      "name": "3yr Fixed Home Loan",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 75,
+      "reference": "Fixed (then 3M SORA + 0.75%)",
+      "rate": 2.6,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.dbs.com.sg/personal/loans/homeloans/default.page"
+    },
+    {
+      "lender": "Standard Chartered Singapore",
+      "name": "3yr Fixed Home Loan",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 75,
+      "reference": "Fixed (then 3M SORA + 0.70%)",
+      "rate": 2.6,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.sc.com/sg/borrow/mortgages/"
+    },
+    {
+      "lender": "UOB",
+      "name": "3yr Fixed Home Loan",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 75,
+      "reference": "Fixed (then 3M SORA + 0.75%)",
+      "rate": 2.62,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.uob.com.sg/personal/borrow/property-loans/index.page"
+    },
+    {
+      "lender": "Maybank Singapore",
+      "name": "3yr Fixed Home Loan",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 75,
+      "reference": "Fixed (then 3M SORA + 0.75%)",
+      "rate": 2.63,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.maybank2u.com.sg/en/personal/loans/home/home-loan.page"
+    },
+    {
+      "lender": "DBS",
+      "name": "5yr Fixed HDB Loan",
+      "type": "fixed",
+      "termYears": 5,
+      "maxLtv": 75,
+      "reference": "Fixed (then 3M SORA + 0.85%)",
+      "rate": 2.75,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.dbs.com.sg/personal/loans/homeloans/default.page"
+    },
+    {
+      "lender": "HSBC Singapore",
+      "name": "1M SORA Floating",
+      "type": "floating",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "1M SORA + 0.45%",
+      "rate": 2.83,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.hsbc.com.sg/mortgages/"
+    },
+    {
+      "lender": "OCBC",
+      "name": "1M SORA Floating Package",
+      "type": "floating",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "1M SORA + 0.50%",
+      "rate": 2.88,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.ocbc.com/personal-banking/loans/home-loan"
+    },
+    {
+      "lender": "Standard Chartered Singapore",
+      "name": "3M SORA Floating",
+      "type": "floating",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "3M SORA + 0.50%",
+      "rate": 2.9,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.sc.com/sg/borrow/mortgages/"
+    },
+    {
+      "lender": "UOB",
+      "name": "1M SORA Floating Package",
+      "type": "floating",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "1M SORA + 0.52%",
+      "rate": 2.9,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.uob.com.sg/personal/borrow/property-loans/index.page"
+    },
+    {
+      "lender": "DBS",
+      "name": "3M SORA Floating Package",
+      "type": "floating",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "3M SORA + 0.55%",
+      "rate": 2.95,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.dbs.com.sg/personal/loans/homeloans/default.page"
+    },
+    {
+      "lender": "Maybank Singapore",
+      "name": "3M SORA Floating",
+      "type": "floating",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "3M SORA + 0.55%",
+      "rate": 2.95,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.maybank2u.com.sg/en/personal/loans/home/home-loan.page"
+    },
+    {
+      "lender": "OCBC",
+      "name": "3M SORA Floating Package",
+      "type": "floating",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "3M SORA + 0.55%",
+      "rate": 2.95,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.ocbc.com/personal-banking/loans/home-loan"
+    },
+    {
+      "lender": "UOB",
+      "name": "3M SORA Floating Package",
+      "type": "floating",
+      "termYears": 2,
+      "maxLtv": 75,
+      "reference": "3M SORA + 0.58%",
+      "rate": 2.98,
+      "fee": "S$0",
+      "feeNum": 0,
+      "url": "https://www.uob.com.sg/personal/borrow/property-loans/index.page"
+    }
+  ]
+}

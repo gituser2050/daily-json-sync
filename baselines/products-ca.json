@@ -1,0 +1,327 @@
+{
+  "country": "CA",
+  "currency": "CAD",
+  "lastChecked": "2026-12-28T15:32:36.865Z",
+  "lenders": [
+    {
+      "lender": "RBC Royal Bank",
+      "status": "ok",
+      "lastSuccessDate": "2026-12-28",
+      "sourceUrl": "https://www.rbcroyalbank.com/mortgages/mortgage-rates.html",
+      "productCount": 4
+    },
+    {
+      "lender": "TD Canada Trust",
+      "status": "ok",
+      "lastSuccessDate": "2026-12-28",
+      "sourceUrl": "https://www.td.com/ca/en/personal-banking/products/mortgages/mortgage-rates",
+      "productCount": 4
+    },
+    {
+      "lender": "Scotiabank",
+      "status": "ok",
+      "lastSuccessDate": "2026-12-28",
+      "sourceUrl": "https://www.scotiabank.com/ca/en/personal/rates-prices/mortgages-rates.html",
+      "productCount": 4
+    },
+    {
+      "lender": "BMO",
+      "status": "ok",
+      "lastSuccessDate": "2026-12-28",
+      "sourceUrl": "https://www.bmo.com/main/personal/mortgages/mortgage-rates/",
+      "productCount": 4
+    },
+    {
+      "lender": "CIBC",
+      "status": "ok",
+      "lastSuccessDate": "2026-12-28",
+      "sourceUrl": "https://www.cibc.com/en/interest-rates/mortgage-rates.html",
+      "productCount": 4
+    },
+    {
+      "lender": "National Bank of Canada",
+      "status": "ok",
+      "lastSuccessDate": "2026-12-28",
+      "sourceUrl": "https://www.nbc.ca/personal/mortgages/rates.html",
+      "productCount": 3
+    }
+  ],
+  "products": [
+    {
+      "lender": "National Bank of Canada",
+      "name": "5yr Fixed Insured",
+      "type": "fixed",
+      "termYears": 5,
+      "maxLtv": 95,
+      "purpose": "Purchase",
+      "rate": 3.99,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.nbc.ca/personal/mortgages/rates.html"
+    },
+    {
+      "lender": "BMO",
+      "name": "5yr Fixed Smart Fixed",
+      "type": "fixed",
+      "termYears": 5,
+      "maxLtv": 95,
+      "purpose": "Purchase",
+      "rate": 4.04,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.bmo.com/main/personal/mortgages/mortgage-rates/"
+    },
+    {
+      "lender": "TD Canada Trust",
+      "name": "5yr Fixed High-Ratio (Insured)",
+      "type": "fixed",
+      "termYears": 5,
+      "maxLtv": 95,
+      "purpose": "Purchase",
+      "rate": 4.09,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.td.com/ca/en/personal-banking/products/mortgages/mortgage-rates"
+    },
+    {
+      "lender": "CIBC",
+      "name": "5yr Fixed Special",
+      "type": "fixed",
+      "termYears": 5,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.24,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.cibc.com/en/interest-rates/mortgage-rates.html"
+    },
+    {
+      "lender": "National Bank of Canada",
+      "name": "3yr Fixed Closed",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.24,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.nbc.ca/personal/mortgages/rates.html"
+    },
+    {
+      "lender": "RBC Royal Bank",
+      "name": "5yr Fixed Closed (Special)",
+      "type": "fixed",
+      "termYears": 5,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.24,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.rbcroyalbank.com/mortgages/mortgage-rates.html"
+    },
+    {
+      "lender": "BMO",
+      "name": "3yr Fixed Smart Fixed",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.29,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.bmo.com/main/personal/mortgages/mortgage-rates/"
+    },
+    {
+      "lender": "Scotiabank",
+      "name": "5yr Fixed Closed",
+      "type": "fixed",
+      "termYears": 5,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.29,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.scotiabank.com/ca/en/personal/rates-prices/mortgages-rates.html"
+    },
+    {
+      "lender": "TD Canada Trust",
+      "name": "3yr Fixed Special",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.29,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.td.com/ca/en/personal-banking/products/mortgages/mortgage-rates"
+    },
+    {
+      "lender": "BMO",
+      "name": "3yr Fixed Renewal",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 80,
+      "purpose": "Renewal",
+      "rate": 4.34,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.bmo.com/main/personal/mortgages/mortgage-rates/"
+    },
+    {
+      "lender": "CIBC",
+      "name": "3yr Fixed Special",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.34,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.cibc.com/en/interest-rates/mortgage-rates.html"
+    },
+    {
+      "lender": "RBC Royal Bank",
+      "name": "3yr Fixed Closed (Special)",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.34,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.rbcroyalbank.com/mortgages/mortgage-rates.html"
+    },
+    {
+      "lender": "Scotiabank",
+      "name": "3yr Fixed Closed",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.34,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.scotiabank.com/ca/en/personal/rates-prices/mortgages-rates.html"
+    },
+    {
+      "lender": "TD Canada Trust",
+      "name": "3yr Fixed Renewal",
+      "type": "fixed",
+      "termYears": 3,
+      "maxLtv": 80,
+      "purpose": "Renewal",
+      "rate": 4.34,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.td.com/ca/en/personal-banking/products/mortgages/mortgage-rates"
+    },
+    {
+      "lender": "National Bank of Canada",
+      "name": "5yr Variable Closed",
+      "type": "variable",
+      "termYears": 5,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.35,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.nbc.ca/personal/mortgages/rates.html"
+    },
+    {
+      "lender": "CIBC",
+      "name": "5yr Fixed Refinance",
+      "type": "fixed",
+      "termYears": 5,
+      "maxLtv": 80,
+      "purpose": "Refinance",
+      "rate": 4.39,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.cibc.com/en/interest-rates/mortgage-rates.html"
+    },
+    {
+      "lender": "RBC Royal Bank",
+      "name": "5yr Fixed Refinance",
+      "type": "fixed",
+      "termYears": 5,
+      "maxLtv": 80,
+      "purpose": "Refinance",
+      "rate": 4.39,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.rbcroyalbank.com/mortgages/mortgage-rates.html"
+    },
+    {
+      "lender": "TD Canada Trust",
+      "name": "5yr Variable Closed",
+      "type": "variable",
+      "termYears": 5,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.4,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.td.com/ca/en/personal-banking/products/mortgages/mortgage-rates"
+    },
+    {
+      "lender": "Scotiabank",
+      "name": "5yr Fixed Refinance",
+      "type": "fixed",
+      "termYears": 5,
+      "maxLtv": 80,
+      "purpose": "Refinance",
+      "rate": 4.44,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.scotiabank.com/ca/en/personal/rates-prices/mortgages-rates.html"
+    },
+    {
+      "lender": "BMO",
+      "name": "5yr Variable Closed",
+      "type": "variable",
+      "termYears": 5,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.45,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.bmo.com/main/personal/mortgages/mortgage-rates/"
+    },
+    {
+      "lender": "CIBC",
+      "name": "5yr Variable Flex",
+      "type": "variable",
+      "termYears": 5,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.45,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.cibc.com/en/interest-rates/mortgage-rates.html"
+    },
+    {
+      "lender": "RBC Royal Bank",
+      "name": "5yr Variable Closed",
+      "type": "variable",
+      "termYears": 5,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.45,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.rbcroyalbank.com/mortgages/mortgage-rates.html"
+    },
+    {
+      "lender": "Scotiabank",
+      "name": "5yr Variable Closed",
+      "type": "variable",
+      "termYears": 5,
+      "maxLtv": 80,
+      "purpose": "Purchase",
+      "rate": 4.5,
+      "fee": "C$0",
+      "feeNum": 0,
+      "url": "https://www.scotiabank.com/ca/en/personal/rates-prices/mortgages-rates.html"
+    }
+  ]
+}
