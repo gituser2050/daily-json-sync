@@ -115,12 +115,12 @@ async function scrapeCountry(cc) {
     // Trigger existing UK Worker updater + purge UK edge cache
     const ref = await fetch(`${WORKER_URL}/api/refresh`, {
       method: "POST",
-      headers: { "X-Audit-Key": AUDIT_KEY },
+      headers: { "Authorization": `Bearer ${AUDIT_KEY}` },
     });
     if (!ref.ok) throw new Error("UK /api/refresh failed: HTTP " + ref.status);
     const purge = await fetch(`${WORKER_URL}/api/rates/purge/uk`, {
       method: "POST",
-      headers: { "X-Audit-Key": AUDIT_KEY, "Content-Type": "application/json" },
+      headers: { "Authorization": `Bearer ${AUDIT_KEY}`, "Content-Type": "application/json" },
       body: JSON.stringify({}),
     });
     if (!purge.ok) throw new Error("UK /api/rates/purge/uk failed: HTTP " + purge.status);
@@ -188,7 +188,7 @@ async function scrapeCountry(cc) {
   // Ingest to Worker (which writes KV and purges caches.default)
   const ing = await fetch(`${WORKER_URL}/api/rates/ingest/${cc}`, {
     method: "POST",
-    headers: { "X-Audit-Key": AUDIT_KEY, "Content-Type": "application/json" },
+    headers: { "Authorization": `Bearer ${AUDIT_KEY}`, "Content-Type": "application/json" },
     body: JSON.stringify(payload),
   });
   if (!ing.ok) throw new Error(`Ingest failed for ${cc}: HTTP ${ing.status} ${await ing.text()}`);
@@ -196,7 +196,7 @@ async function scrapeCountry(cc) {
   // Explicit purge call on Worker
   const purge = await fetch(`${WORKER_URL}/api/rates/purge/${cc}`, {
     method: "POST",
-    headers: { "X-Audit-Key": AUDIT_KEY, "Content-Type": "application/json" },
+    headers: { "Authorization": `Bearer ${AUDIT_KEY}`, "Content-Type": "application/json" },
     body: JSON.stringify({ states: updatedStates }),
   });
   if (!purge.ok) throw new Error(`Worker purge failed for ${cc}: HTTP ${purge.status}`);
