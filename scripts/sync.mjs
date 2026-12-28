@@ -55,13 +55,17 @@ async function runOnce(cc) {
   });
   if (!ing.ok) throw new Error(`Ingest failed for ${cc}: HTTP ${ing.status} ${await ing.text()}`);
 
-  // Explicit Worker purge call
-  const purge = await fetch(`${WORKER_URL}/api/rates/purge/${cc}`, {
-    method: "POST",
-    headers: { "Authorization": `Bearer ${AUDIT_KEY}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ states: updatedStates }),
-  });
-  if (!purge.ok) throw new Error(`Worker purge failed for ${cc}: HTTP ${purge.status}`);
+  // Explicit Worker purge call (batched <=15 states per call to stay well within Worker subrequest limits)
+  const batches = updatedStates.length ? [] : [[]];
+  for (let i = 0; i < updatedStates.length; i += 15) batches.push(updatedStates.slice(i, i + 15));
+  for (const batch of batches) {
+    const purge = await fetch(`${WORKER_URL}/api/rates/purge/${cc}`, {
+      method: "POST",
+      headers: { "Authorization": `Bearer ${AUDIT_KEY}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ states: batch }),
+    });
+    if (!purge.ok) throw new Error(`Worker purge failed for ${cc}: HTTP ${purge.status}`);
+  }
 
   // Optional Cloudflare Zone Cache Purge API
   if (CF_API_TOKEN && CF_ZONE_ID) {
