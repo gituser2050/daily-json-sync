@@ -1,5 +1,6 @@
 import { scrapeUS } from "./us-scrapers.mjs";
 import { scrapeGlobalCountry } from "./global-scrapers.mjs";
+import { closeBrowser } from "./browser-helper.mjs";
 
 const CC = (process.argv[2] || "").toLowerCase();
 const WORKER_URL = (process.env.WORKER_URL || "").replace(/\/$/, "");
@@ -47,7 +48,6 @@ async function runOnce(cc) {
     throw new Error("Scraper produced 0 products for " + cc);
   }
 
-  // Ingest to Worker (writes KV and purges caches.default)
   const ing = await fetch(`${WORKER_URL}/api/rates/ingest/${cc}`, {
     method: "POST",
     headers: { "Authorization": `Bearer ${AUDIT_KEY}`, "Content-Type": "application/json" },
@@ -55,7 +55,6 @@ async function runOnce(cc) {
   });
   if (!ing.ok) throw new Error(`Ingest failed for ${cc}: HTTP ${ing.status} ${await ing.text()}`);
 
-  // Explicit Worker purge call (batched <=15 states per call to stay well within Worker subrequest limits)
   const batches = updatedStates.length ? [] : [[]];
   for (let i = 0; i < updatedStates.length; i += 15) batches.push(updatedStates.slice(i, i + 15));
   for (const batch of batches) {
@@ -67,7 +66,6 @@ async function runOnce(cc) {
     if (!purge.ok) throw new Error(`Worker purge failed for ${cc}: HTTP ${purge.status}`);
   }
 
-  // Optional Cloudflare Zone Cache Purge API
   if (CF_API_TOKEN && CF_ZONE_ID) {
     const files = [`${WORKER_URL}/api/rates/products-${cc}.json`];
     if (cc === "us") {
@@ -90,24 +88,29 @@ async function runOnce(cc) {
   return {
     country: cc.toUpperCase(),
     lenders: payload.lenderSummary,
+    liveLenders: (payload.lenders || []).filter(l => l.source === "live" && l.productCount > 0).map(l => l.lender),
     productCount: payload.products.length,
     statesCount: updatedStates.length,
   };
 }
 
 async function main() {
-  for (let attempt = 1; attempt <= MAX_RETRIES; attempt++) {
-    try {
-      const res = await runOnce(CC);
-      console.log(`[attempt ${attempt}] Success:`, JSON.stringify(res));
-      return;
-    } catch (err) {
-      console.error(`[attempt ${attempt}/${MAX_RETRIES}] Failed for ${CC.toUpperCase()}:`, err);
-      if (attempt < MAX_RETRIES) await new Promise(r => setTimeout(r, attempt * 5000));
+  try {
+    for (let attempt = 1; attempt <= MAX_RETRIES; attempt++) {
+      try {
+        const res = await runOnce(CC);
+        console.log(`[attempt ${attempt}] Success:`, JSON.stringify(res));
+        return;
+      } catch (err) {
+        console.error(`[attempt ${attempt}/${MAX_RETRIES}] Failed for ${CC.toUpperCase()}:`, err);
+        if (attempt < MAX_RETRIES) await new Promise(r => setTimeout(r, attempt * 5000));
+      }
     }
+    console.error(`All ${MAX_RETRIES} attempts failed for ${CC.toUpperCase()}.`);
+    process.exit(1);
+  } finally {
+    await closeBrowser();
   }
-  console.error(`All ${MAX_RETRIES} attempts failed for ${CC.toUpperCase()}.`);
-  process.exit(1);
 }
 
 main();

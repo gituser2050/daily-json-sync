@@ -1,4 +1,232 @@
-// US Mortgage Rate Live Scrapers + Starter Roster (36 US Lenders)
+// US Mortgage Rate Live Scrapers (Plain HTTP + Selective Headless Chrome) + Starter Roster
+
+import { fetchPageTextHeadless, runHeadlessBatch } from "./browser-helper.mjs";
+
+function validUsPair(rate, apr) {
+  if (!(Number.isFinite(rate) && rate >= 4.0 && rate <= 9.5)) return null;
+  const a = Number.isFinite(apr) && apr >= rate && apr - rate <= 1.8 ? Number(apr.toFixed(3)) : Number((rate + 0.15).toFixed(3));
+  return { rate: Number(rate.toFixed(3)), apr: a };
+}
+
+// Selective headless Chromium scrapers ONLY for verified JS-rendered US lenders
+const HEADLESS_US_SPECS = [
+  {
+    lender: "Bank of America",
+    url: "https://www.bankofamerica.com/mortgage/mortgage-rates/",
+    states: ["ALL"],
+    fee: "$1,195", feeNum: 1195, waitMs: 5500, timeoutMs: 28000,
+    parse(text) {
+      const out = [];
+      const rules = [
+        [/30-year\s*fixed[\s\S]{0,40}?Rate\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed Conventional", "fixed", 30, 80, "Conventional"],
+        [/20-year\s*fixed[\s\S]{0,40}?Rate\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "20-Year Fixed Conventional", "fixed", 20, 80, "Conventional"],
+        [/15-year\s*fixed[\s\S]{0,40}?Rate\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "15-Year Fixed Conventional", "fixed", 15, 80, "Conventional"],
+        [/7y\/6m\s*ARM[\s\S]{0,50}?Rate\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "7/6m SOFR ARM", "arm", 30, 80, "Conventional"],
+        [/5y\/6m\s*ARM[\s\S]{0,50}?Rate\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "5/6m SOFR ARM", "arm", 30, 80, "Conventional"],
+      ];
+      for (const [re, name, type, termYears, maxLtv, loanType] of rules) {
+        const m = text.match(re);
+        const p = m && validUsPair(parseFloat(m[1]), parseFloat(m[2]));
+        if (p) out.push({ name, type, termYears, maxLtv, loanType, rate: p.rate, apr: p.apr, points: "0.5" });
+      }
+      return out;
+    },
+  },
+  {
+    lender: "Wells Fargo",
+    url: "https://www.wellsfargo.com/mortgage/rates/",
+    states: ["ALL"],
+    fee: "$1,200", feeNum: 1200, waitMs: 2500,
+    parse(text) {
+      const out = [];
+      const rules = [
+        [/30-Year\s*Fixed\s*Rate[\s\S]{0,40}?Interest\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed Conventional", "fixed", 30, 80, "Conventional"],
+        [/15-Year\s*Fixed\s*Rate[\s\S]{0,40}?Interest\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "15-Year Fixed Conventional", "fixed", 15, 80, "Conventional"],
+        [/30-Year\s*Fixed-Rate\s*VA[\s\S]{0,40}?Interest\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed VA", "fixed", 30, 100, "VA"],
+        [/7\/6-Month\s*ARM[\s\S]{0,40}?Interest\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "7/6m SOFR ARM", "arm", 30, 80, "Conventional"],
+      ];
+      for (const [re, name, type, termYears, maxLtv, loanType] of rules) {
+        const m = text.match(re);
+        const p = m && validUsPair(parseFloat(m[1]), parseFloat(m[2]));
+        if (p) out.push({ name, type, termYears, maxLtv, loanType, rate: p.rate, apr: p.apr, points: "0.5" });
+      }
+      return out;
+    },
+  },
+  {
+    lender: "Citibank",
+    url: "https://www.citi.com/mortgage/purchase-rates",
+    states: ["ALL"],
+    fee: "$1,195", feeNum: 1195, waitMs: 4500,
+    parse(text) {
+      const out = [];
+      const rules = [
+        [/30-Year\s*Fixed\s+([4-9]\.[0-9]{1,3})%\s+([4-9]\.[0-9]{1,3})%/i, "30-Year Fixed Conventional", "fixed", 30, 80, "Conventional"],
+        [/15-Year\s*Fixed\s+([4-9]\.[0-9]{1,3})%\s+([4-9]\.[0-9]{1,3})%/i, "15-Year Fixed Conventional", "fixed", 15, 80, "Conventional"],
+        [/30-Year\s*FHA\s+([4-9]\.[0-9]{1,3})%\s+([4-9]\.[0-9]{1,3})%/i, "30-Year Fixed FHA", "fixed", 30, 96.5, "FHA"],
+        [/30-Year\s*VA\s+([4-9]\.[0-9]{1,3})%\s+([4-9]\.[0-9]{1,3})%/i, "30-Year Fixed VA", "fixed", 30, 100, "VA"],
+        [/30-Year\s*Jumbo\s+([4-9]\.[0-9]{1,3})%\s+([4-9]\.[0-9]{1,3})%/i, "30-Year Fixed Jumbo", "fixed", 30, 80, "Jumbo"],
+      ];
+      for (const [re, name, type, termYears, maxLtv, loanType] of rules) {
+        const m = text.match(re);
+        const p = m && validUsPair(parseFloat(m[1]), parseFloat(m[2]));
+        if (p) out.push({ name, type, termYears, maxLtv, loanType, rate: p.rate, apr: p.apr, points: "0.75" });
+      }
+      return out;
+    },
+  },
+  {
+    lender: "U.S. Bank",
+    url: "https://www.usbank.com/home-loans/mortgage/mortgage-rates.html",
+    states: ["ALL"],
+    fee: "$1,095", feeNum: 1095, waitMs: 2500,
+    parse(text) {
+      const out = [];
+      const convSec = text.slice(text.indexOf("CONVENTIONAL FIXED-RATE LOANS"));
+      const rules = [
+        [/30-year\s+([4-9]\.[0-9]{2,3})%\s+([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed Conventional", "fixed", 30, 80, "Conventional"],
+        [/20-year\s+([4-9]\.[0-9]{2,3})%\s+([4-9]\.[0-9]{2,3})%/i, "20-Year Fixed Conventional", "fixed", 20, 80, "Conventional"],
+        [/15-year\s+([4-9]\.[0-9]{2,3})%\s+([4-9]\.[0-9]{2,3})%/i, "15-Year Fixed Conventional", "fixed", 15, 80, "Conventional"],
+      ];
+      for (const [re, name, type, termYears, maxLtv, loanType] of rules) {
+        const m = convSec.match(re);
+        const p = m && validUsPair(parseFloat(m[1]), parseFloat(m[2]));
+        if (p) out.push({ name, type, termYears, maxLtv, loanType, rate: p.rate, apr: p.apr, points: "0.5" });
+      }
+      const armIdx = text.indexOf("CONFORMING ADJUSTABLE-RATE");
+      if (armIdx >= 0) {
+        const m = text.slice(armIdx, armIdx + 250).match(/([4-9]\.[0-9]{2,3})%\s+([4-9]\.[0-9]{2,3})%/);
+        const p = m && validUsPair(parseFloat(m[1]), parseFloat(m[2]));
+        if (p) out.push({ name: "7/6m SOFR ARM", type: "arm", termYears: 30, maxLtv: 80, loanType: "Conventional", rate: p.rate, apr: p.apr, points: "0.5" });
+      }
+      return out;
+    },
+  },
+  {
+    lender: "Truist",
+    url: "https://www.truist.com/mortgage/current-mortgage-rates",
+    states: ["ALL"],
+    fee: "$1,195", feeNum: 1195, waitMs: 2500,
+    parse(text) {
+      const out = [];
+      const rules = [
+        [/30-Year\s*Fixed[\s\S]{0,40}?Interest\s*rate\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed Conventional", "fixed", 30, 80, "Conventional"],
+        [/15-Year\s*Fixed[\s\S]{0,40}?Interest\s*rate\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "15-Year Fixed Conventional", "fixed", 15, 80, "Conventional"],
+        [/30-Year\s*Jumbo[\s\S]{0,40}?Interest\s*rate\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed Jumbo", "fixed", 30, 80, "Jumbo"],
+        [/30-Year\s*FHA[\s\S]{0,40}?Interest\s*rate\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed FHA", "fixed", 30, 96.5, "FHA"],
+        [/30-Year\s*VA[\s\S]{0,40}?Interest\s*rate\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR\s*([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed VA", "fixed", 30, 100, "VA"],
+      ];
+      for (const [re, name, type, termYears, maxLtv, loanType] of rules) {
+        const m = text.match(re);
+        const p = m && validUsPair(parseFloat(m[1]), parseFloat(m[2]));
+        if (p) out.push({ name, type, termYears, maxLtv, loanType, rate: p.rate, apr: p.apr, points: "0.8" });
+      }
+      return out;
+    },
+  },
+  {
+    lender: "Citizens Bank",
+    url: "https://www.citizensbank.com/mortgages/mortgage-rates.aspx",
+    states: ["MA","NY","PA","NJ","OH","MI","CT","RI","NH","VT","DE","MD","VA","DC","FL"],
+    fee: "$1,195", feeNum: 1195, waitMs: 2500,
+    parse(text) {
+      const out = [];
+      const rules = [
+        [/30-Year\s*Fixed\s*Rate[\s\S]{0,40}?Rate:\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR:\s*([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed Conventional", "fixed", 30, 80, "Conventional"],
+        [/15-Year\s*Fixed\s*Rate[\s\S]{0,40}?Rate:\s*([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?APR:\s*([4-9]\.[0-9]{2,3})%/i, "15-Year Fixed Conventional", "fixed", 15, 80, "Conventional"],
+      ];
+      for (const [re, name, type, termYears, maxLtv, loanType] of rules) {
+        const m = text.match(re);
+        const p = m && validUsPair(parseFloat(m[1]), parseFloat(m[2]));
+        if (p) out.push({ name, type, termYears, maxLtv, loanType, rate: p.rate, apr: p.apr, points: "0.25" });
+      }
+      return out;
+    },
+  },
+  {
+    lender: "M&T Bank",
+    url: "https://www3.mtb.com/personal/mortgages-and-loans/mortgages",
+    states: ["NY","PA","MD","VA","DC","DE","NJ","CT","MA","NH","VT","ME","WV"],
+    fee: "$1,195", feeNum: 1195, waitMs: 2500,
+    parse(text) {
+      const out = [];
+      const rules = [
+        [/30\s*Year\s*Fixed\s+([4-9]\.[0-9]{2,3})%\s+([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed Conventional", "fixed", 30, 80, "Conventional"],
+        [/15\s*Year\s*Fixed\s+([4-9]\.[0-9]{2,3})%\s+([4-9]\.[0-9]{2,3})%/i, "15-Year Fixed Conventional", "fixed", 15, 80, "Conventional"],
+        [/5\s*Year\s*Adjustable\s+([4-9]\.[0-9]{2,3})%\s+([4-9]\.[0-9]{2,3})%/i, "5/6m SOFR ARM", "arm", 30, 80, "Conventional"],
+      ];
+      for (const [re, name, type, termYears, maxLtv, loanType] of rules) {
+        const m = text.match(re);
+        const p = m && validUsPair(parseFloat(m[1]), parseFloat(m[2]));
+        if (p) out.push({ name, type, termYears, maxLtv, loanType, rate: p.rate, apr: p.apr, points: "0.5" });
+      }
+      return out;
+    },
+  },
+  {
+    lender: "USAA",
+    url: "https://www.usaa.com/inet/wc/bank-real-estate-mortgage-rates",
+    states: ["ALL"],
+    fee: "$1,095", feeNum: 1095, waitMs: 2500,
+    parse(text) {
+      const out = [];
+      const rules = [
+        [/VA\s*purchase\s*loan[\s\S]{0,60}?([4-9]\.[0-9]{2,3})%[\s\S]{0,20}?([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed VA", "fixed", 30, 100, "VA"],
+        [/VA\s*jumbo\s*purchase\s*loan[\s\S]{0,60}?([4-9]\.[0-9]{2,3})%[\s\S]{0,20}?([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed VA Jumbo", "fixed", 30, 100, "VA"],
+        [/Conventional\s*purchase\s*loan[\s\S]{0,60}?([4-9]\.[0-9]{2,3})%[\s\S]{0,20}?([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed Conventional", "fixed", 30, 80, "Conventional"],
+      ];
+      for (const [re, name, type, termYears, maxLtv, loanType] of rules) {
+        const m = text.match(re);
+        const p = m && validUsPair(parseFloat(m[1]), parseFloat(m[2]));
+        if (p) out.push({ name, type, termYears, maxLtv, loanType, rate: p.rate, apr: p.apr, points: "0.95" });
+      }
+      return out;
+    },
+  },
+  {
+    lender: "PenFed Credit Union",
+    url: "https://www.penfed.org/mortgage-center",
+    states: ["ALL"],
+    fee: "$0", feeNum: 0, waitMs: 2500,
+    parse(text) {
+      const out = [];
+      const rules = [
+        [/Conventional\s*Loan[\s\S]{0,60}?([4-9]\.[0-9]{2,3})\s*%[\s\S]{0,40}?([4-9]\.[0-9]{2,4})\s*%/i, "30-Year Fixed Conventional", "fixed", 30, 80, "Conventional"],
+        [/FHA\s*Loan[\s\S]{0,60}?([4-9]\.[0-9]{2,3})\s*%[\s\S]{0,40}?([4-9]\.[0-9]{2,4})\s*%/i, "30-Year Fixed FHA", "fixed", 30, 96.5, "FHA"],
+        [/VA\s*Loan[\s\S]{0,60}?([4-9]\.[0-9]{2,3})\s*%[\s\S]{0,40}?([4-9]\.[0-9]{2,4})\s*%/i, "30-Year Fixed VA", "fixed", 30, 100, "VA"],
+        [/Jumbo\s*ARM[\s\S]{0,60}?([4-9]\.[0-9]{2,3})\s*%[\s\S]{0,40}?([4-9]\.[0-9]{2,4})\s*%/i, "5/6m Jumbo ARM", "arm", 30, 80, "Jumbo"],
+      ];
+      for (const [re, name, type, termYears, maxLtv, loanType] of rules) {
+        const m = text.match(re);
+        const p = m && validUsPair(parseFloat(m[1]), parseFloat(m[2]));
+        if (p) out.push({ name, type, termYears, maxLtv, loanType, rate: p.rate, apr: p.apr, points: "0" });
+      }
+      return out;
+    },
+  },
+  {
+    lender: "SoFi",
+    url: "https://www.sofi.com/home-loans/mortgage-rates/",
+    states: ["ALL"],
+    fee: "$995", feeNum: 995, waitMs: 2500,
+    parse(text) {
+      const out = [];
+      const rules = [
+        [/30-YEAR\s*FIXED[\s\S]{0,30}?([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?([4-9]\.[0-9]{2,3})%/i, "30-Year Fixed Conventional", "fixed", 30, 80, "Conventional"],
+        [/20-YEAR\s*FIXED[\s\S]{0,30}?([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?([4-9]\.[0-9]{2,3})%/i, "20-Year Fixed Conventional", "fixed", 20, 80, "Conventional"],
+        [/15-YEAR\s*FIXED[\s\S]{0,30}?([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?([4-9]\.[0-9]{2,3})%/i, "15-Year Fixed Conventional", "fixed", 15, 80, "Conventional"],
+        [/10-YEAR\s*FIXED[\s\S]{0,30}?([4-9]\.[0-9]{2,3})%[\s\S]{0,30}?([4-9]\.[0-9]{2,3})%/i, "10-Year Fixed Conventional", "fixed", 10, 80, "Conventional"],
+      ];
+      for (const [re, name, type, termYears, maxLtv, loanType] of rules) {
+        const m = text.match(re);
+        const p = m && validUsPair(parseFloat(m[1]), parseFloat(m[2]));
+        if (p) out.push({ name, type, termYears, maxLtv, loanType, rate: p.rate, apr: p.apr, points: "0" });
+      }
+      return out;
+    },
+  },
+];
+
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 
 export const US_STATE_ZIPS = {
@@ -279,7 +507,7 @@ const STARTER_US_SPECS = [
   { lender: "PNC Bank", url: "https://www.pnc.com/en/personal-banking/borrowing/home-lending/mortgages.html", states: ["ALL"], fee: "$1,150", feeNum: 1150, items: [["30-Year Fixed Conventional","fixed",30,80,"Conventional",6.125,6.23],["15-Year Fixed Conventional","fixed",15,80,"Conventional",5.375,5.54],["7/6m SOFR ARM","arm",30,80,"Conventional",5.5,6.14]] },
   { lender: "Truist", url: "https://www.truist.com/mortgage/current-mortgage-rates", states: ["ALL"], fee: "$1,195", feeNum: 1195, items: [["30-Year Fixed Conventional","fixed",30,80,"Conventional",6.125,6.24],["15-Year Fixed Conventional","fixed",15,80,"Conventional",5.5,5.67],["30-Year Fixed FHA","fixed",30,96.5,"FHA",5.75,6.44]] },
   { lender: "TD Bank", url: "https://www.td.com/us/en/personal-banking/home-lending/mortgage", states: ["NY","NJ","PA","MA","CT","FL","VA","MD","DC","NC","SC","NH","ME","VT","DE","RI"], fee: "$1,195", feeNum: 1195, items: [["30-Year Fixed Conventional","fixed",30,80,"Conventional",6.125,6.24],["15-Year Fixed Conventional","fixed",15,80,"Conventional",5.375,5.56],["7/6m SOFR ARM","arm",30,80,"Conventional",5.625,6.18]] },
-  { lender: "Citizens Bank", url: "https://www.citizensbank.com/home-lending/mortgages/rates.aspx", states: ["MA","NY","PA","NJ","OH","MI","CT","RI","NH","VT","DE","MD","VA","DC","FL"], fee: "$1,195", feeNum: 1195, items: [["30-Year Fixed Conventional","fixed",30,80,"Conventional",6.125,6.25],["15-Year Fixed Conventional","fixed",15,80,"Conventional",5.375,5.55]] },
+  { lender: "Citizens Bank", url: "https://www.citizensbank.com/mortgages/mortgage-rates.aspx", states: ["MA","NY","PA","NJ","OH","MI","CT","RI","NH","VT","DE","MD","VA","DC","FL"], fee: "$1,195", feeNum: 1195, items: [["30-Year Fixed Conventional","fixed",30,80,"Conventional",6.125,6.25],["15-Year Fixed Conventional","fixed",15,80,"Conventional",5.375,5.55]] },
   { lender: "Fifth Third Bank", url: "https://www.53.com/content/fifth-third/en/personal-banking/borrowing-basics/mortgage-rates.html", states: ["OH","MI","IL","IN","KY","TN","FL","GA","NC","SC","WV"], fee: "$1,150", feeNum: 1150, items: [["30-Year Fixed Conventional","fixed",30,80,"Conventional",6.0,6.13],["15-Year Fixed Conventional","fixed",15,80,"Conventional",5.375,5.54]] },
   { lender: "Huntington Bank", url: "https://www.huntington.com/Personal/home-lending/mortgage-rates", states: ["OH","MI","IL","IN","KY","PA","WV","WI","MN","CO"], fee: "$1,095", feeNum: 1095, items: [["30-Year Fixed Conventional","fixed",30,80,"Conventional",6.0,6.14],["15-Year Fixed Conventional","fixed",15,80,"Conventional",5.25,5.43]] },
   { lender: "M&T Bank", url: "https://www3.mtb.com/personal/mortgages-and-loans/mortgages", states: ["NY","PA","MD","VA","DC","DE","NJ","CT","MA","NH","VT","ME","WV"], fee: "$1,195", feeNum: 1195, items: [["30-Year Fixed Conventional","fixed",30,80,"Conventional",6.125,6.24],["30-Year Fixed FHA","fixed",30,96.5,"FHA",5.75,6.46]] },
@@ -352,8 +580,42 @@ export async function scrapeUS() {
     }
   }
 
-  // 2. Append starter roster honestly tagged source: "starter"
+  // 2. Selective headless Chromium ONLY for verified JS-rendered US lenders
+  const liveSet = new Set(lenders.filter(l => l.source === "live" && l.productCount > 0).map(l => l.lender));
+  const hlResults = await runHeadlessBatch(HEADLESS_US_SPECS, async (spec) => {
+    const res = await fetchPageTextHeadless(spec.url, { waitMs: spec.waitMs || 2500, timeoutMs: spec.timeoutMs || 22000 });
+    const parsed = res.ok ? spec.parse(res.text) : [];
+    return { spec, parsed };
+  }, 4);
+  for (const { spec, parsed } of hlResults) {
+    if (parsed.length > 0) {
+      const base = parsed.map(p => ({
+        lender: spec.lender,
+        ...p,
+        fee: spec.fee,
+        feeNum: spec.feeNum,
+        url: spec.url,
+        source: "live",
+      }));
+      const expanded = expandStates(base, spec.states);
+      products.push(...expanded);
+      liveSet.add(spec.lender);
+      lenders.push({
+        lender: spec.lender,
+        status: "ok",
+        source: "live",
+        lastSuccessDate: today,
+        lastAttemptDate: today,
+        sourceUrl: spec.url,
+        states: spec.states,
+        productCount: expanded.length,
+      });
+    }
+  }
+
+  // 3. Append starter roster honestly tagged source: "starter" for any lender not live today
   for (const st of STARTER_US_SPECS) {
+    if (liveSet.has(st.lender)) continue;
     const base = st.items.map(([name, type, termYears, maxLtv, loanType, rate, apr]) => ({
       lender: st.lender,
       name,
