@@ -9,7 +9,7 @@ const CF_API_TOKEN = (process.env.CF_API_TOKEN || "").trim();
 const CF_ZONE_ID = (process.env.CF_ZONE_ID || "").trim();
 const MAX_RETRIES = 3;
 
-if (!["uk", "ae", "sg", "au", "ca", "us"].includes(CC)) {
+if (!["uk", "ae", "sg", "au", "ca", "us", "nz", "ie", "za", "hk", "in"].includes(CC)) {
   console.error("Unsupported country code:", CC);
   process.exit(1);
 }
@@ -89,6 +89,8 @@ async function runOnce(cc) {
     country: cc.toUpperCase(),
     lenders: payload.lenderSummary,
     liveLenders: (payload.lenders || []).filter(l => l.source === "live" && l.productCount > 0).map(l => l.lender),
+    liveHttpLenders: (payload.lenders || []).filter(l => l.source === "live" && l.method === "http").map(l => l.lender),
+    liveHeadlessLenders: (payload.lenders || []).filter(l => l.source === "live" && l.method === "headless").map(l => l.lender),
     productCount: payload.products.length,
     statesCount: updatedStates.length,
   };

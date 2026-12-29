@@ -1,3 +1,4 @@
+import { scrapeNZ, scrapeIE, scrapeZA, scrapeHK, scrapeIN } from "./global-scrapers-ext.mjs";
 // Global Mortgage Rate Live Scrapers + Starter Rosters (AE: 15, SG: 14, AU: 25, CA: 24)
 import { fetchPageTextHeadless, runHeadlessBatch } from "./browser-helper.mjs";
 
@@ -607,5 +608,10 @@ export async function scrapeGlobalCountry(cc) {
   if (cc === "ca") return scrapeCA();
   if (cc === "sg") return scrapeSG();
   if (cc === "ae") return scrapeAE();
+  if (cc === "nz") return scrapeNZ();
+  if (cc === "ie") return scrapeIE();
+  if (cc === "za") return scrapeZA();
+  if (cc === "hk") return scrapeHK();
+  if (cc === "in") return scrapeIN();
   throw new Error("Unsupported global country: " + cc);
 }
