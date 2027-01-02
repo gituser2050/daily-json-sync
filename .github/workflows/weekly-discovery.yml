@@ -1,0 +1,33 @@
+name: weekly-discovery
+
+on:
+  schedule:
+    - cron: "0 8 * * 0"
+  workflow_dispatch:
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Scan starter/directory lender URLs for newly published public rates
+        id: scan
+        env:
+          DIGEST_OUT: /tmp/discovery-digest.txt
+        run: node scripts/weekly-discovery.mjs
+      - name: Email weekly discovery digest to Vineet (never auto-updates scrapers)
+        if: always() && steps.scan.outputs.has_findings == 'true'
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: ${{ secrets.SMTP_SERVER }}
+          server_port: ${{ secrets.SMTP_PORT }}
+          username: ${{ secrets.SMTP_USERNAME }}
+          password: ${{ secrets.SMTP_PASSWORD }}
+          subject: "Weekly Mortgage Lender Discovery Digest (${{ steps.scan.outputs.candidate_count }} candidates to verify)"
+          to: deeban.marketing@gmail.com
+          from: ${{ secrets.SMTP_FROM }}
+          body: file:///tmp/discovery-digest.txt

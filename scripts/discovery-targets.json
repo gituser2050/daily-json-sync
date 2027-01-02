@@ -1,0 +1,4988 @@
+[
+  {
+    "cc": "uk",
+    "countryName": "United Kingdom",
+    "lender": "Halifax",
+    "url": "https://www.halifax.co.uk/mortgages/mortgage-rates.html"
+  },
+  {
+    "cc": "uk",
+    "countryName": "United Kingdom",
+    "lender": "Bank of Scotland",
+    "url": "https://www.bankofscotland.co.uk/mortgages/"
+  },
+  {
+    "cc": "uk",
+    "countryName": "United Kingdom",
+    "lender": "Virgin Money",
+    "url": "https://uk.virginmoney.com/mortgages/"
+  },
+  {
+    "cc": "uk",
+    "countryName": "United Kingdom",
+    "lender": "The Co-operative Bank",
+    "url": "https://www.co-operativebank.co.uk/products/mortgages/rates/"
+  },
+  {
+    "cc": "uk",
+    "countryName": "United Kingdom",
+    "lender": "Atom bank",
+    "url": "https://www.atombank.co.uk/mortgages/"
+  },
+  {
+    "cc": "uk",
+    "countryName": "United Kingdom",
+    "lender": "Furness Building Society",
+    "url": "https://www.furnessbs.co.uk/mortgages/current-mortgage-variable-rates"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "First Tech Federal Credit Union",
+    "url": "https://www.firsttechfed.com/rates/mortgage-rates"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "PNC Bank",
+    "url": "https://www.pnc.com/en/personal-banking/borrowing/home-lending/mortgages.html"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "TD Bank",
+    "url": "https://www.td.com/us/en/personal-banking/home-lending/mortgage"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Fifth Third Bank",
+    "url": "https://www.53.com/content/fifth-third/en/personal-banking/borrowing-basics/mortgage-rates.html"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Huntington Bank",
+    "url": "https://www.huntington.com/Personal/home-lending/mortgage-rates"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Regions Bank",
+    "url": "https://www.regions.com/personal-banking/mortgages/mortgage-rates"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "BMO US",
+    "url": "https://www.bmo.com/en-us/main/personal/mortgages/"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Ally Bank",
+    "url": "https://www.ally.com/home-loans/mortgage-rates/"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Flagstar Bank",
+    "url": "https://www.flagstar.com/personal/borrow/home-loans/mortgage-rates.html"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "First Citizens Bank",
+    "url": "https://www.firstcitizens.com/personal/borrowing/mortgages"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Alliant Credit Union",
+    "url": "https://www.alliantcreditunion.org/borrow/mortgage-rates"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Connexus Credit Union",
+    "url": "https://www.connexuscu.org/borrow/mortgages/"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "America First Credit Union",
+    "url": "https://www.americafirst.com/loans/home-loans/mortgage-rates.html"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Lake Michigan Credit Union (LMCU)",
+    "url": "https://www.lmcu.org/personal/mortgage/rates/"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Pennymac",
+    "url": "https://www.pennymac.com/mortgage-rates"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "LoanDepot",
+    "url": "https://www.loandepot.com/mortgage-rates"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Guild Mortgage",
+    "url": "https://www.guildmortgage.com/rates/"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Freedom Mortgage",
+    "url": "https://www.freedommortgage.com/mortgage-rates"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "NBKC Bank",
+    "url": "https://www.nbkc.com/home-loans/mortgage-rates"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Banco Popular de Puerto Rico",
+    "url": "https://www.popular.com/en/mortgages/"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Banco Popular (US Virgin Islands)",
+    "url": "https://www.popular.vi/loans/mortgage/conventional/"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Oriental Bank (US Virgin Islands)",
+    "url": "https://orientalbank.com/vi/personal/mortgage/buy-or-refinance"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Bank of St. Croix (United Fidelity)",
+    "url": "https://www.bankofstcroix.com/portfolio-item/mortgages/"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Schaffer Mortgage Corporation",
+    "url": "https://www.vimortgage.com/"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Bank of Hawaii (Guam)",
+    "url": "https://www.boh.com/personal/home-loans/lp/mortgage"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Bank of Guam",
+    "url": "https://bankofguam.com/personal/borrow/home-loans"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "BankPacific (Guam)",
+    "url": "https://www.bankpacific.com/mortgages/"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Coast360 Federal Credit Union",
+    "url": "https://www.coast360fcu.com/loanrates"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Community First Guam Federal Credit Union",
+    "url": "https://www.cfirstguam.com/mortgage-purchases"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Northern Marianas Housing Corporation (NMHC)",
+    "url": "https://nmhcgov.net/mortgage-and-credit-division/"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Bank of Guam (Saipan)",
+    "url": "https://bankofguam.com/personal/borrow/home-loans"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Bank of Saipan",
+    "url": "https://bankofsaipan.com/loans.html"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "BankPacific (Saipan)",
+    "url": "https://www.bankpacific.com/mortgages/"
+  },
+  {
+    "cc": "us",
+    "countryName": "United States",
+    "lender": "Territorial Bank of American Samoa (TBAS)",
+    "url": "https://www.mytbas.com/residential-mortgages"
+  },
+  {
+    "cc": "ae",
+    "countryName": "United Arab Emirates",
+    "lender": "First Abu Dhabi Bank (FAB)",
+    "url": "https://www.bankfab.com/en-ae/personal/mortgages"
+  },
+  {
+    "cc": "ae",
+    "countryName": "United Arab Emirates",
+    "lender": "Mashreq",
+    "url": "https://www.mashreq.com/en/uae/personal/loans/home-loans/"
+  },
+  {
+    "cc": "ae",
+    "countryName": "United Arab Emirates",
+    "lender": "RAKBANK",
+    "url": "https://www.rakbank.ae/en/personal/loans/mortgages"
+  },
+  {
+    "cc": "ae",
+    "countryName": "United Arab Emirates",
+    "lender": "Standard Chartered UAE",
+    "url": "https://www.sc.com/ae/mortgages/"
+  },
+  {
+    "cc": "ae",
+    "countryName": "United Arab Emirates",
+    "lender": "Commercial Bank of Dubai (CBD)",
+    "url": "https://www.cbd.ae/personal/borrow/mortgages"
+  },
+  {
+    "cc": "ae",
+    "countryName": "United Arab Emirates",
+    "lender": "Emirates Islamic",
+    "url": "https://www.emiratesislamic.ae/en/personal-banking/finance/home-finance"
+  },
+  {
+    "cc": "ae",
+    "countryName": "United Arab Emirates",
+    "lender": "ADIB",
+    "url": "https://www.adib.ae/en/personal/finance/home-finance"
+  },
+  {
+    "cc": "ae",
+    "countryName": "United Arab Emirates",
+    "lender": "Sharjah Islamic Bank",
+    "url": "https://www.sib.ae/en/personal-banking/finance/home-finance"
+  },
+  {
+    "cc": "ae",
+    "countryName": "United Arab Emirates",
+    "lender": "National Bank of Fujairah",
+    "url": "https://nbf.ae/en/personal/loans/home-loan"
+  },
+  {
+    "cc": "au",
+    "countryName": "Australia",
+    "lender": "Suncorp Bank",
+    "url": "https://www.suncorpbank.com.au/home-loans/rates.html"
+  },
+  {
+    "cc": "au",
+    "countryName": "Australia",
+    "lender": "HSBC Australia",
+    "url": "https://www.hsbc.com.au/home-loans/interest-rates/"
+  },
+  {
+    "cc": "ca",
+    "countryName": "Canada",
+    "lender": "Meridian Credit Union",
+    "url": "https://www.meridiancu.ca/personal/mortgages/mortgage-rates"
+  },
+  {
+    "cc": "ca",
+    "countryName": "Canada",
+    "lender": "MCAP",
+    "url": "https://www.mcap.com/residential-mortgages/rates"
+  },
+  {
+    "cc": "ca",
+    "countryName": "Canada",
+    "lender": "RMG Mortgages",
+    "url": "https://www.rmgmortgages.ca/"
+  },
+  {
+    "cc": "ca",
+    "countryName": "Canada",
+    "lender": "Pine",
+    "url": "https://www.pine.ca/rates"
+  },
+  {
+    "cc": "ca",
+    "countryName": "Canada",
+    "lender": "QuestMortgage",
+    "url": "https://www.questrade.com/questmortgage/rates"
+  },
+  {
+    "cc": "ca",
+    "countryName": "Canada",
+    "lender": "Laurentian Bank",
+    "url": "https://www.laurentianbank.ca/en/personal/mortgages/rates"
+  },
+  {
+    "cc": "ca",
+    "countryName": "Canada",
+    "lender": "Servus Credit Union",
+    "url": "https://www.servus.ca/rates/mortgage-rates"
+  },
+  {
+    "cc": "hk",
+    "countryName": "Hong Kong",
+    "lender": "Bank of China (HK)",
+    "url": "https://www.bochk.com/en/mortgage.html"
+  },
+  {
+    "cc": "hk",
+    "countryName": "Hong Kong",
+    "lender": "Standard Chartered HK",
+    "url": "https://www.sc.com/hk/mortgages/"
+  },
+  {
+    "cc": "hk",
+    "countryName": "Hong Kong",
+    "lender": "Bank of East Asia (BEA)",
+    "url": "https://www.hkbea.com/"
+  },
+  {
+    "cc": "hk",
+    "countryName": "Hong Kong",
+    "lender": "DBS HK",
+    "url": "https://www.dbs.com.hk/personal/loans/homeloans/default.page"
+  },
+  {
+    "cc": "hk",
+    "countryName": "Hong Kong",
+    "lender": "Citibank HK",
+    "url": "https://www.citibank.com.hk/english/mortgages/index.html"
+  },
+  {
+    "cc": "hk",
+    "countryName": "Hong Kong",
+    "lender": "ICBC (Asia)",
+    "url": "https://www.icbcasia.com/"
+  },
+  {
+    "cc": "hk",
+    "countryName": "Hong Kong",
+    "lender": "China Construction Bank (Asia)",
+    "url": "https://www.asia.ccb.com/"
+  },
+  {
+    "cc": "hk",
+    "countryName": "Hong Kong",
+    "lender": "Dah Sing Bank",
+    "url": "https://www.dahsing.com/html/en/loan/mortgage_loan.html"
+  },
+  {
+    "cc": "hk",
+    "countryName": "Hong Kong",
+    "lender": "OCBC HK",
+    "url": "https://www.ocbc.com.hk/personal-banking/loans/mortgage"
+  },
+  {
+    "cc": "hk",
+    "countryName": "Hong Kong",
+    "lender": "Chong Hing Bank",
+    "url": "https://www.chbank.com/en/personal/loans/mortgage-loan/index.shtml"
+  },
+  {
+    "cc": "ie",
+    "countryName": "Ireland",
+    "lender": "PTSB",
+    "url": "https://www.ptsb.ie/mortgages/mortgage-interest-rates/"
+  },
+  {
+    "cc": "ie",
+    "countryName": "Ireland",
+    "lender": "Finance Ireland",
+    "url": "https://www.financeireland.ie/"
+  },
+  {
+    "cc": "in",
+    "countryName": "India",
+    "lender": "Punjab National Bank",
+    "url": "https://www.pnbindia.in/Interest-Rates-Advance.html"
+  },
+  {
+    "cc": "in",
+    "countryName": "India",
+    "lender": "Canara Bank",
+    "url": "https://canarabank.com/"
+  },
+  {
+    "cc": "in",
+    "countryName": "India",
+    "lender": "Union Bank of India",
+    "url": "https://www.unionbankofindia.co.in/"
+  },
+  {
+    "cc": "in",
+    "countryName": "India",
+    "lender": "LIC Housing Finance",
+    "url": "https://www.lichousing.com/home-loan-interest-rates"
+  },
+  {
+    "cc": "in",
+    "countryName": "India",
+    "lender": "Bank of India",
+    "url": "https://bankofindia.co.in/"
+  },
+  {
+    "cc": "nz",
+    "countryName": "New Zealand",
+    "lender": "The Co-operative Bank",
+    "url": "https://www.co-operativebank.co.nz/rates-and-fees/home-loan-interest-rates"
+  },
+  {
+    "cc": "nz",
+    "countryName": "New Zealand",
+    "lender": "Heartland Bank",
+    "url": "https://www.heartland.co.nz/home-loans/rates"
+  },
+  {
+    "cc": "nz",
+    "countryName": "New Zealand",
+    "lender": "Rabobank NZ",
+    "url": "https://www.rabobank.co.nz/home-loans/"
+  },
+  {
+    "cc": "nz",
+    "countryName": "New Zealand",
+    "lender": "HSBC NZ",
+    "url": "https://www.hsbc.co.nz/home-loans/"
+  },
+  {
+    "cc": "nz",
+    "countryName": "New Zealand",
+    "lender": "ICBC NZ",
+    "url": "https://www.icbcnz.com/ICBC/%E6%B5%B7%E5%A4%96%E5%88%86%E8%A1%8C/%E6%96%B0%E8%A5%BF%E5%85%B0%E7%BD%91%E7%AB%99/en/PersonalBanking/HomeLoans/InterestRates/"
+  },
+  {
+    "cc": "sg",
+    "countryName": "Singapore",
+    "lender": "DBS",
+    "url": "https://www.dbs.com.sg/personal/loans/homeloans/default.page"
+  },
+  {
+    "cc": "sg",
+    "countryName": "Singapore",
+    "lender": "POSB",
+    "url": "https://www.posb.com.sg/personal/loans/homeloans/default.page"
+  },
+  {
+    "cc": "sg",
+    "countryName": "Singapore",
+    "lender": "OCBC",
+    "url": "https://www.ocbc.com/personal-banking/loans/home-loan"
+  },
+  {
+    "cc": "sg",
+    "countryName": "Singapore",
+    "lender": "Maybank Singapore",
+    "url": "https://www.maybank2u.com.sg/en/personal/loans/home/home-loan.page"
+  },
+  {
+    "cc": "sg",
+    "countryName": "Singapore",
+    "lender": "CIMB Singapore",
+    "url": "https://www.cimb.com.sg/en/personal/banking-with-us/loans/property-loans.html"
+  },
+  {
+    "cc": "sg",
+    "countryName": "Singapore",
+    "lender": "Citibank Singapore",
+    "url": "https://www.citibank.com.sg/loans/home-loan/"
+  },
+  {
+    "cc": "sg",
+    "countryName": "Singapore",
+    "lender": "RHB Singapore",
+    "url": "https://rhbgroup.com.sg/rhb/personal/loans/home-loans"
+  },
+  {
+    "cc": "sg",
+    "countryName": "Singapore",
+    "lender": "Bank of China Singapore",
+    "url": "https://www.bankofchina.com/sg/pbservice/pb2/"
+  },
+  {
+    "cc": "sg",
+    "countryName": "Singapore",
+    "lender": "SBI Singapore",
+    "url": "https://sg.statebank/home-loan"
+  },
+  {
+    "cc": "sg",
+    "countryName": "Singapore",
+    "lender": "Singapura Finance",
+    "url": "https://www.singapurafinance.com.sg/personal/loans/housing-loan/"
+  },
+  {
+    "cc": "za",
+    "countryName": "South Africa",
+    "lender": "FNB",
+    "url": "https://www.fnb.co.za/home-loans/index.html"
+  },
+  {
+    "cc": "za",
+    "countryName": "South Africa",
+    "lender": "Absa",
+    "url": "https://www.absa.co.za/personal/borrow/for-a-home/"
+  },
+  {
+    "cc": "za",
+    "countryName": "South Africa",
+    "lender": "Standard Bank",
+    "url": "https://www.standardbank.co.za/southafrica/personal/products-and-services/borrow-for-your-needs/home-loans"
+  },
+  {
+    "cc": "za",
+    "countryName": "South Africa",
+    "lender": "Capitec",
+    "url": "https://www.capitecbank.co.za/personal/credit/home-loan/"
+  },
+  {
+    "cc": "za",
+    "countryName": "South Africa",
+    "lender": "Investec",
+    "url": "https://www.investec.com/en_za/banking/home-loans.html"
+  },
+  {
+    "cc": "za",
+    "countryName": "South Africa",
+    "lender": "SA Home Loans",
+    "url": "https://www.sahomeloans.com/"
+  },
+  {
+    "cc": "za",
+    "countryName": "South Africa",
+    "lender": "African Bank",
+    "url": "https://www.africanbank.co.za/en/home/"
+  },
+  {
+    "cc": "pr",
+    "countryName": "Puerto Rico",
+    "lender": "Banco Popular de Puerto Rico",
+    "url": "https://www.popular.com/en/mortgages/"
+  },
+  {
+    "cc": "vi",
+    "countryName": "U.S. Virgin Islands",
+    "lender": "Banco Popular (US Virgin Islands)",
+    "url": "https://www.popular.vi/loans/mortgage/conventional/"
+  },
+  {
+    "cc": "vi",
+    "countryName": "U.S. Virgin Islands",
+    "lender": "Oriental Bank (US Virgin Islands)",
+    "url": "https://orientalbank.com/vi/personal/mortgage/buy-or-refinance"
+  },
+  {
+    "cc": "vi",
+    "countryName": "U.S. Virgin Islands",
+    "lender": "Bank of St. Croix (United Fidelity)",
+    "url": "https://www.bankofstcroix.com/portfolio-item/mortgages/"
+  },
+  {
+    "cc": "vi",
+    "countryName": "U.S. Virgin Islands",
+    "lender": "Schaffer Mortgage Corporation",
+    "url": "https://www.vimortgage.com/"
+  },
+  {
+    "cc": "gu",
+    "countryName": "Guam",
+    "lender": "Bank of Hawaii (Guam)",
+    "url": "https://www.boh.com/personal/home-loans/lp/mortgage"
+  },
+  {
+    "cc": "gu",
+    "countryName": "Guam",
+    "lender": "Bank of Guam",
+    "url": "https://bankofguam.com/personal/borrow/home-loans"
+  },
+  {
+    "cc": "gu",
+    "countryName": "Guam",
+    "lender": "BankPacific (Guam)",
+    "url": "https://www.bankpacific.com/mortgages/"
+  },
+  {
+    "cc": "gu",
+    "countryName": "Guam",
+    "lender": "Coast360 Federal Credit Union",
+    "url": "https://www.coast360fcu.com/loanrates"
+  },
+  {
+    "cc": "gu",
+    "countryName": "Guam",
+    "lender": "Community First Guam Federal Credit Union",
+    "url": "https://www.cfirstguam.com/mortgage-purchases"
+  },
+  {
+    "cc": "mp",
+    "countryName": "Northern Mariana Islands",
+    "lender": "Bank of Saipan",
+    "url": "https://bankofsaipan.com/loans.html"
+  },
+  {
+    "cc": "mp",
+    "countryName": "Northern Mariana Islands",
+    "lender": "BankPacific (Saipan)",
+    "url": "https://www.bankpacific.com/mortgages/"
+  },
+  {
+    "cc": "mp",
+    "countryName": "Northern Mariana Islands",
+    "lender": "Bank of Guam (Saipan)",
+    "url": "https://bankofguam.com/personal/borrow/home-loans"
+  },
+  {
+    "cc": "mp",
+    "countryName": "Northern Mariana Islands",
+    "lender": "Northern Marianas Housing Corporation (NMHC)",
+    "url": "https://nmhcgov.net/mortgage-and-credit-division/"
+  },
+  {
+    "cc": "as",
+    "countryName": "American Samoa",
+    "lender": "Territorial Bank of American Samoa (TBAS)",
+    "url": "https://www.mytbas.com/residential-mortgages"
+  },
+  {
+    "cc": "ad",
+    "countryName": "Andorra",
+    "lender": "MoraBanc",
+    "url": "https://www.morabanc.ad/es/particulares/hipotecas.html"
+  },
+  {
+    "cc": "ad",
+    "countryName": "Andorra",
+    "lender": "Andbank",
+    "url": "https://www.andbank.com/andorra/"
+  },
+  {
+    "cc": "ag",
+    "countryName": "Antigua and Barbuda",
+    "lender": "Antigua Commercial Bank (ACB Caribbean)",
+    "url": "https://ag.acbonline.com/"
+  },
+  {
+    "cc": "ag",
+    "countryName": "Antigua and Barbuda",
+    "lender": "Caribbean Union Bank",
+    "url": "https://caribbeanunionbank.com/personal/personal-accounts/loans/mortgage-loans/"
+  },
+  {
+    "cc": "ag",
+    "countryName": "Antigua and Barbuda",
+    "lender": "CIBC Caribbean (Antigua)",
+    "url": "https://www.cibccaribbean.com/personal-banking/mortgages/buying-a-home"
+  },
+  {
+    "cc": "ai",
+    "countryName": "Anguilla",
+    "lender": "National Commercial Bank of Anguilla",
+    "url": "https://web.ncbal.com/mortgage/"
+  },
+  {
+    "cc": "ai",
+    "countryName": "Anguilla",
+    "lender": "Republic Bank (EC) - Anguilla",
+    "url": "https://www.republicbankanguilla.com/personal/mortgages"
+  },
+  {
+    "cc": "al",
+    "countryName": "Albania",
+    "lender": "Credins Bank",
+    "url": "https://bankacredins.com/"
+  },
+  {
+    "cc": "al",
+    "countryName": "Albania",
+    "lender": "OTP Bank Albania",
+    "url": "https://otpbank.al/sq/landing/kredi-per-shtepi/"
+  },
+  {
+    "cc": "al",
+    "countryName": "Albania",
+    "lender": "Tirana Bank",
+    "url": "https://www.tiranabank.al/"
+  },
+  {
+    "cc": "al",
+    "countryName": "Albania",
+    "lender": "Fibank Albania",
+    "url": "https://www.fibank.al/"
+  },
+  {
+    "cc": "al",
+    "countryName": "Albania",
+    "lender": "ABI Bank",
+    "url": "https://www.abi.al/"
+  },
+  {
+    "cc": "al",
+    "countryName": "Albania",
+    "lender": "ProCredit Bank Albania",
+    "url": "https://www.procreditbank.com.al/"
+  },
+  {
+    "cc": "am",
+    "countryName": "Armenia",
+    "lender": "Inecobank",
+    "url": "https://www.inecobank.am/"
+  },
+  {
+    "cc": "am",
+    "countryName": "Armenia",
+    "lender": "IDBank",
+    "url": "https://www.idbank.am/"
+  },
+  {
+    "cc": "am",
+    "countryName": "Armenia",
+    "lender": "Evocabank",
+    "url": "https://www.evoca.am/"
+  },
+  {
+    "cc": "am",
+    "countryName": "Armenia",
+    "lender": "Unibank Armenia",
+    "url": "https://www.unibank.am/"
+  },
+  {
+    "cc": "am",
+    "countryName": "Armenia",
+    "lender": "Armeconombank",
+    "url": "https://www.aeb.am/"
+  },
+  {
+    "cc": "ao",
+    "countryName": "Angola",
+    "lender": "Banco de Fomento Angola (BFA)",
+    "url": "https://www.bfa.ao/"
+  },
+  {
+    "cc": "ao",
+    "countryName": "Angola",
+    "lender": "Caixa Angola",
+    "url": "https://www.caixaangola.ao/particulares/creditos/credito-habitacao"
+  },
+  {
+    "cc": "ar",
+    "countryName": "Argentina",
+    "lender": "Banco Hipotecario",
+    "url": "https://www.hipotecario.com.ar/personas/prestamos/hipotecarios/"
+  },
+  {
+    "cc": "ar",
+    "countryName": "Argentina",
+    "lender": "Banco Galicia",
+    "url": "https://www.galicia.ar/personas/prestamos/hipotecarios"
+  },
+  {
+    "cc": "ar",
+    "countryName": "Argentina",
+    "lender": "BBVA Argentina",
+    "url": "https://www.bbva.com.ar/personas/productos/prestamos/hipotecarios.html"
+  },
+  {
+    "cc": "ar",
+    "countryName": "Argentina",
+    "lender": "Banco Santander Argentina",
+    "url": "https://www.santander.com.ar/personas/prestamos/hipotecarios"
+  },
+  {
+    "cc": "ar",
+    "countryName": "Argentina",
+    "lender": "Banco Macro",
+    "url": "https://www.macro.com.ar/prestamos-hipotecarios"
+  },
+  {
+    "cc": "ar",
+    "countryName": "Argentina",
+    "lender": "Banco de la Provincia de Buenos Aires",
+    "url": "https://www.bancoprovincia.com.ar/web/productos/hipotecarios"
+  },
+  {
+    "cc": "ar",
+    "countryName": "Argentina",
+    "lender": "Banco Ciudad",
+    "url": "https://www.bancociudad.com.ar/institucional/personas/prestamos/hipotecarios"
+  },
+  {
+    "cc": "ar",
+    "countryName": "Argentina",
+    "lender": "ICBC Argentina",
+    "url": "https://www.icbc.com.ar/personas/prestamos/hipotecarios"
+  },
+  {
+    "cc": "at",
+    "countryName": "Austria",
+    "lender": "Erste Bank und Sparkassen",
+    "url": "https://www.sparkasse.at/erstebank/privatkunden/wohnen-finanzieren"
+  },
+  {
+    "cc": "at",
+    "countryName": "Austria",
+    "lender": "Raiffeisen Bank Austria",
+    "url": "https://www.raiffeisen.at/noew/rlb/de/privatkunden/kredit-finanzierung/wohnfinanzierung/wohnkredit.html"
+  },
+  {
+    "cc": "at",
+    "countryName": "Austria",
+    "lender": "Bank Austria (UniCredit)",
+    "url": "https://www.bankaustria.at/privatkunden-kredite-und-finanzierung.jsp"
+  },
+  {
+    "cc": "at",
+    "countryName": "Austria",
+    "lender": "BAWAG",
+    "url": "https://www.bawag.at/bawag/privatkunden/finanzieren/wohnkredit"
+  },
+  {
+    "cc": "at",
+    "countryName": "Austria",
+    "lender": "Volksbank Wien",
+    "url": "https://www.volksbankwien.at/privatkunden/wohnen-finanzieren"
+  },
+  {
+    "cc": "at",
+    "countryName": "Austria",
+    "lender": "Oberbank",
+    "url": "https://www.oberbank.at/privatkunden/finanzieren"
+  },
+  {
+    "cc": "at",
+    "countryName": "Austria",
+    "lender": "HYPO NOE",
+    "url": "https://www.hyponoe.at/privatkunden/finanzieren"
+  },
+  {
+    "cc": "at",
+    "countryName": "Austria",
+    "lender": "s Bausparkasse",
+    "url": "https://www.sbausparkasse.at/de/finanzieren"
+  },
+  {
+    "cc": "at",
+    "countryName": "Austria",
+    "lender": "Wüstenrot Österreich",
+    "url": "https://www.wuestenrot.at/de/finanzieren.html"
+  },
+  {
+    "cc": "at",
+    "countryName": "Austria",
+    "lender": "Raiffeisen Bausparkasse",
+    "url": "https://www.bausparen.at/de/finanzieren.html"
+  },
+  {
+    "cc": "at",
+    "countryName": "Austria",
+    "lender": "start:bausparkasse",
+    "url": "https://www.startbausparkasse.at/finanzieren/"
+  },
+  {
+    "cc": "aw",
+    "countryName": "Aruba",
+    "lender": "Aruba Bank",
+    "url": "https://www.arubabank.com/Personal/Loans/personal-all-loans/personal-mortgage"
+  },
+  {
+    "cc": "aw",
+    "countryName": "Aruba",
+    "lender": "Caribbean Mercantile Bank (CMB)",
+    "url": "https://www.cmbnv.com/personal/products/loans/mortgage"
+  },
+  {
+    "cc": "az",
+    "countryName": "Azerbaijan",
+    "lender": "Bank Respublika",
+    "url": "https://www.bankrespublika.az/az/loans-for-individuals/mortgage"
+  },
+  {
+    "cc": "ba",
+    "countryName": "Bosnia and Herzegovina",
+    "lender": "Nova Banka",
+    "url": "https://www.novabanka.com/"
+  },
+  {
+    "cc": "ba",
+    "countryName": "Bosnia and Herzegovina",
+    "lender": "NLB Banka Banja Luka",
+    "url": "https://www.nlb-rs.ba/"
+  },
+  {
+    "cc": "ba",
+    "countryName": "Bosnia and Herzegovina",
+    "lender": "Sparkasse Bank BiH",
+    "url": "https://www.sparkasse.ba/"
+  },
+  {
+    "cc": "ba",
+    "countryName": "Bosnia and Herzegovina",
+    "lender": "BBI Bank (Bosna Bank International)",
+    "url": "https://www.bbi.ba/"
+  },
+  {
+    "cc": "ba",
+    "countryName": "Bosnia and Herzegovina",
+    "lender": "Addiko Bank Sarajevo",
+    "url": "https://www.addiko-fbih.ba/"
+  },
+  {
+    "cc": "ba",
+    "countryName": "Bosnia and Herzegovina",
+    "lender": "ProCredit Bank BiH",
+    "url": "https://www.procreditbank.ba/"
+  },
+  {
+    "cc": "ba",
+    "countryName": "Bosnia and Herzegovina",
+    "lender": "ZiraatBank BH",
+    "url": "https://www.ziraatbank.ba/"
+  },
+  {
+    "cc": "bb",
+    "countryName": "Barbados",
+    "lender": "Republic Bank (Barbados)",
+    "url": "https://rfhl.com/barbados/en/bank/personal/mortgages/residential-mortgages"
+  },
+  {
+    "cc": "bb",
+    "countryName": "Barbados",
+    "lender": "CIBC Caribbean (Barbados)",
+    "url": "https://www.cibccaribbean.com/personal-banking/mortgages/buying-a-home"
+  },
+  {
+    "cc": "bb",
+    "countryName": "Barbados",
+    "lender": "Scotiabank (Barbados)",
+    "url": "https://bb.scotiabank.com/personal/borrowing/mortgages.html"
+  },
+  {
+    "cc": "bb",
+    "countryName": "Barbados",
+    "lender": "First Citizens (Barbados)",
+    "url": "https://www.firstcitizensgroup.com/bb/mortgage/"
+  },
+  {
+    "cc": "bb",
+    "countryName": "Barbados",
+    "lender": "Barbados Public Workers' Co-operative Credit Union",
+    "url": "https://www.publicworkers.bb/mortgages.html"
+  },
+  {
+    "cc": "bb",
+    "countryName": "Barbados",
+    "lender": "City of Bridgetown Co-operative Credit Union",
+    "url": "https://cobcreditunion.com/"
+  },
+  {
+    "cc": "bd",
+    "countryName": "Bangladesh",
+    "lender": "BRAC Bank",
+    "url": "https://www.bracbank.com/en/retail/loan/home-loan"
+  },
+  {
+    "cc": "bd",
+    "countryName": "Bangladesh",
+    "lender": "Eastern Bank (EBL)",
+    "url": "https://www.ebl.com.bd/retail/home-loan"
+  },
+  {
+    "cc": "bd",
+    "countryName": "Bangladesh",
+    "lender": "City Bank",
+    "url": "https://www.thecitybank.com/home-loan"
+  },
+  {
+    "cc": "bd",
+    "countryName": "Bangladesh",
+    "lender": "IDLC Finance",
+    "url": "https://idlc.com/home-loan"
+  },
+  {
+    "cc": "bd",
+    "countryName": "Bangladesh",
+    "lender": "Delta Brac Housing Finance (DBH)",
+    "url": "https://www.dbhfinance.com/"
+  },
+  {
+    "cc": "bd",
+    "countryName": "Bangladesh",
+    "lender": "Standard Chartered Bangladesh",
+    "url": "https://www.sc.com/bd/borrow/home-loans/"
+  },
+  {
+    "cc": "be",
+    "countryName": "Belgium",
+    "lender": "BNP Paribas Fortis",
+    "url": "https://www.bnpparibasfortis.be/nl/public/particulieren/lenen/woonkrediet/hypothecair-krediet"
+  },
+  {
+    "cc": "be",
+    "countryName": "Belgium",
+    "lender": "ING Belgium",
+    "url": "https://www.ing.be/nl/particulieren/lenen"
+  },
+  {
+    "cc": "be",
+    "countryName": "Belgium",
+    "lender": "Keytrade Bank",
+    "url": "https://www.keytradebank.be/nl/keyhome/"
+  },
+  {
+    "cc": "be",
+    "countryName": "Belgium",
+    "lender": "vdk bank",
+    "url": "https://www.vdk.be/nl/woonkrediet"
+  },
+  {
+    "cc": "be",
+    "countryName": "Belgium",
+    "lender": "Hello bank! Belgium",
+    "url": "https://www.hellobank.be/nl/woonlening/"
+  },
+  {
+    "cc": "bg",
+    "countryName": "Bulgaria",
+    "lender": "DSK Bank",
+    "url": "https://dskbank.bg/"
+  },
+  {
+    "cc": "bg",
+    "countryName": "Bulgaria",
+    "lender": "UBB (United Bulgarian Bank)",
+    "url": "https://www.ubb.bg/individual-clients/loans/mortgage-loans"
+  },
+  {
+    "cc": "bg",
+    "countryName": "Bulgaria",
+    "lender": "Central Cooperative Bank",
+    "url": "https://www.ccbank.bg/bg/fizicheski-litsa/krediti/ipotechni-krediti"
+  },
+  {
+    "cc": "bg",
+    "countryName": "Bulgaria",
+    "lender": "ProCredit Bank Bulgaria",
+    "url": "https://www.procreditbank.bg/bg/fizicheski-litsa/krediti/zhilishten-kredit"
+  },
+  {
+    "cc": "bg",
+    "countryName": "Bulgaria",
+    "lender": "Allianz Bank Bulgaria",
+    "url": "https://www.allianz.bg/bg_BG/individuals/banking/mortgage-loans.html"
+  },
+  {
+    "cc": "bh",
+    "countryName": "Bahrain",
+    "lender": "National Bank of Bahrain (NBB)",
+    "url": "https://nbbonline.com/personal/financing/home-financing/"
+  },
+  {
+    "cc": "bh",
+    "countryName": "Bahrain",
+    "lender": "BBK (Bank of Bahrain and Kuwait)",
+    "url": "https://www.bbkonline.com/personal-banking/loans/housing-loan/"
+  },
+  {
+    "cc": "bh",
+    "countryName": "Bahrain",
+    "lender": "Al Salam Bank",
+    "url": "https://www.alsalambank.com/personal-banking/finance/property-finance/"
+  },
+  {
+    "cc": "bh",
+    "countryName": "Bahrain",
+    "lender": "Bahrain Islamic Bank (BisB)",
+    "url": "https://www.bisb.com/en/personal/financing/property-finance"
+  },
+  {
+    "cc": "bh",
+    "countryName": "Bahrain",
+    "lender": "KFH Bahrain",
+    "url": "https://www.kfh.bh/en/personal/financing/real-estate-financing"
+  },
+  {
+    "cc": "bh",
+    "countryName": "Bahrain",
+    "lender": "Khaleeji Bank",
+    "url": "https://www.khaleeji.bank/en/personal/financing/real-estate-financing"
+  },
+  {
+    "cc": "bh",
+    "countryName": "Bahrain",
+    "lender": "Ithmaar Bank",
+    "url": "https://www.ithmaarbank.com/personal-banking/financing/home-financing"
+  },
+  {
+    "cc": "bh",
+    "countryName": "Bahrain",
+    "lender": "Ahli United Bank Bahrain",
+    "url": "https://www.ahliunited.com/bh/personal-banking/loans/housing-loans/"
+  },
+  {
+    "cc": "bh",
+    "countryName": "Bahrain",
+    "lender": "Standard Chartered Bahrain",
+    "url": "https://www.sc.com/bh/borrow/mortgages/"
+  },
+  {
+    "cc": "bm",
+    "countryName": "Bermuda",
+    "lender": "Butterfield (Bermuda)",
+    "url": "https://www.butterfieldgroup.bm/personal-lending/home-loans/"
+  },
+  {
+    "cc": "bm",
+    "countryName": "Bermuda",
+    "lender": "Clarien Bank",
+    "url": "https://clarienbank.com/residential-mortgages/"
+  },
+  {
+    "cc": "bn",
+    "countryName": "Brunei",
+    "lender": "Baiduri Bank",
+    "url": "https://www.baiduri.com.bn/personal/loans/home-loan"
+  },
+  {
+    "cc": "bn",
+    "countryName": "Brunei",
+    "lender": "BIBD — Bank Islam Brunei Darussalam",
+    "url": "https://www.bibd.com.bn/personal/financing/home/"
+  },
+  {
+    "cc": "bn",
+    "countryName": "Brunei",
+    "lender": "Standard Chartered Brunei",
+    "url": "https://www.sc.com/bn/"
+  },
+  {
+    "cc": "bs",
+    "countryName": "Bahamas",
+    "lender": "RBC Royal Bank Bahamas",
+    "url": "https://www.rbcroyalbank.com/caribbean/bahamas-personal.html"
+  },
+  {
+    "cc": "bs",
+    "countryName": "Bahamas",
+    "lender": "CIBC Caribbean Bahamas",
+    "url": "https://www.cibccaribbean.com/bahamas"
+  },
+  {
+    "cc": "bs",
+    "countryName": "Bahamas",
+    "lender": "Bank of The Bahamas",
+    "url": "https://www.bankbahamas.com/"
+  },
+  {
+    "cc": "bs",
+    "countryName": "Bahamas",
+    "lender": "Commonwealth Bank Bahamas",
+    "url": "https://www.combankltd.com/"
+  },
+  {
+    "cc": "bs",
+    "countryName": "Bahamas",
+    "lender": "Fidelity Bank Bahamas",
+    "url": "https://www.fidelitybankbahamas.com/"
+  },
+  {
+    "cc": "bt",
+    "countryName": "Bhutan",
+    "lender": "Bhutan Development Bank",
+    "url": "https://bdb.bt/loan-rates/"
+  },
+  {
+    "cc": "bw",
+    "countryName": "Botswana",
+    "lender": "First National Bank Botswana",
+    "url": "https://www.fnbbotswana.co.bw/"
+  },
+  {
+    "cc": "bw",
+    "countryName": "Botswana",
+    "lender": "Absa Bank Botswana",
+    "url": "https://www.absa.co.bw/"
+  },
+  {
+    "cc": "bw",
+    "countryName": "Botswana",
+    "lender": "Stanbic Bank Botswana",
+    "url": "https://www.stanbicbank.co.bw/botswana/personal"
+  },
+  {
+    "cc": "bw",
+    "countryName": "Botswana",
+    "lender": "Standard Chartered Bank Botswana",
+    "url": "https://www.sc.com/bw/"
+  },
+  {
+    "cc": "bw",
+    "countryName": "Botswana",
+    "lender": "Botswana Savings Bank",
+    "url": "https://www.bsb.bw/"
+  },
+  {
+    "cc": "bz",
+    "countryName": "Belize",
+    "lender": "Heritage Bank Belize",
+    "url": "https://www.heritageibt.com/personal-banking/"
+  },
+  {
+    "cc": "bz",
+    "countryName": "Belize",
+    "lender": "National Bank of Belize",
+    "url": "https://www.nbbl.bz/mortgages/"
+  },
+  {
+    "cc": "bz",
+    "countryName": "Belize",
+    "lender": "Holy Redeemer Credit Union",
+    "url": "https://www.hrcu.bz/"
+  },
+  {
+    "cc": "bz",
+    "countryName": "Belize",
+    "lender": "St. Martin's Credit Union",
+    "url": "https://www.stmartinscu.bz/"
+  },
+  {
+    "cc": "ch",
+    "countryName": "Switzerland",
+    "lender": "UBS Switzerland",
+    "url": "https://www.ubs.com/ch/de/services/mortgages-and-financing/mortgages/interest-rates.html"
+  },
+  {
+    "cc": "ch",
+    "countryName": "Switzerland",
+    "lender": "Raiffeisen Switzerland",
+    "url": "https://www.raiffeisen.ch/rch/de/privatkunden/wohnen-und-hypotheken/hypothekarzinsen.html"
+  },
+  {
+    "cc": "ch",
+    "countryName": "Switzerland",
+    "lender": "BCV (Banque Cantonale Vaudoise)",
+    "url": "https://www.bcv.ch/fr/home/particuliers/financements/hypotheques.html"
+  },
+  {
+    "cc": "ch",
+    "countryName": "Switzerland",
+    "lender": "BEKB (Berner Kantonalbank)",
+    "url": "https://www.bekb.ch/privatkunden/hypotheken-und-kredite/hypotheken"
+  },
+  {
+    "cc": "ch",
+    "countryName": "Switzerland",
+    "lender": "Basler Kantonalbank (BKB)",
+    "url": "https://www.bkb.ch/de/privatkunden/hypotheken"
+  },
+  {
+    "cc": "ci",
+    "countryName": "Côte d'Ivoire",
+    "lender": "Banque de l'Habitat de Côte d'Ivoire (BHCI)",
+    "url": "https://www.bhci.ci/"
+  },
+  {
+    "cc": "ci",
+    "countryName": "Côte d'Ivoire",
+    "lender": "NSIA Banque Côte d'Ivoire",
+    "url": "https://www.nsiabanque.ci/"
+  },
+  {
+    "cc": "ci",
+    "countryName": "Côte d'Ivoire",
+    "lender": "Société Générale Côte d'Ivoire",
+    "url": "https://societegenerale.ci/"
+  },
+  {
+    "cc": "ci",
+    "countryName": "Côte d'Ivoire",
+    "lender": "Orabank Côte d'Ivoire",
+    "url": "https://www.orabank.net/fr/filiale/cote-divoire"
+  },
+  {
+    "cc": "ci",
+    "countryName": "Côte d'Ivoire",
+    "lender": "Bank of Africa Côte d'Ivoire",
+    "url": "https://www.boacoteivoire.com/"
+  },
+  {
+    "cc": "ci",
+    "countryName": "Côte d'Ivoire",
+    "lender": "BNI — Banque Nationale d'Investissement",
+    "url": "https://www.bni.ci/"
+  },
+  {
+    "cc": "ci",
+    "countryName": "Côte d'Ivoire",
+    "lender": "Versus Bank",
+    "url": "https://www.versusbank.ci/"
+  },
+  {
+    "cc": "cl",
+    "countryName": "Chile",
+    "lender": "Scotiabank Chile",
+    "url": "https://www.scotiabankchile.cl/credito-hipotecario"
+  },
+  {
+    "cc": "cl",
+    "countryName": "Chile",
+    "lender": "Itaú Chile",
+    "url": "https://www.itau.cl/personas/creditos/credito-hipotecario"
+  },
+  {
+    "cc": "cl",
+    "countryName": "Chile",
+    "lender": "Banco BICE / BICE Hipotecaria",
+    "url": "https://www.bicehipotecaria.cl/"
+  },
+  {
+    "cc": "cl",
+    "countryName": "Chile",
+    "lender": "Banco Consorcio",
+    "url": "https://www.bancoconsorcio.cl/"
+  },
+  {
+    "cc": "cl",
+    "countryName": "Chile",
+    "lender": "Banco Security (Hipotecaria Security)",
+    "url": "https://www.bancosecurity.cl/"
+  },
+  {
+    "cc": "cl",
+    "countryName": "Chile",
+    "lender": "Banco Ripley",
+    "url": "https://www.bancoripley.cl/"
+  },
+  {
+    "cc": "co",
+    "countryName": "Colombia",
+    "lender": "Itaú Colombia",
+    "url": "https://www.itau.co/"
+  },
+  {
+    "cc": "cr",
+    "countryName": "Costa Rica",
+    "lender": "Banco Nacional de Costa Rica",
+    "url": "https://www.bncr.fi.cr/"
+  },
+  {
+    "cc": "cr",
+    "countryName": "Costa Rica",
+    "lender": "Banco de Costa Rica",
+    "url": "https://www.bancobcr.com/"
+  },
+  {
+    "cc": "cr",
+    "countryName": "Costa Rica",
+    "lender": "Davivienda Costa Rica",
+    "url": "https://www.davivienda.cr/"
+  },
+  {
+    "cc": "cr",
+    "countryName": "Costa Rica",
+    "lender": "Banco Lafise Costa Rica",
+    "url": "https://www.lafise.com/cr/"
+  },
+  {
+    "cc": "cr",
+    "countryName": "Costa Rica",
+    "lender": "Mutual Alajuela",
+    "url": "https://www.mutual.fi.cr/"
+  },
+  {
+    "cc": "cv",
+    "countryName": "Cabo Verde",
+    "lender": "Banco Interatlântico",
+    "url": "https://www.bi.cv/particulares/credito-pessoal/9-credito-a-habitacao"
+  },
+  {
+    "cc": "cw",
+    "countryName": "Curaçao",
+    "lender": "Maduro & Curiel's Bank (MCB)",
+    "url": "https://www.mcb-bank.com/personal/products/loans/mortgage"
+  },
+  {
+    "cc": "cw",
+    "countryName": "Curaçao",
+    "lender": "Banco di Caribe",
+    "url": "https://www.bancodicaribe.com/vip/products-services/mortgage"
+  },
+  {
+    "cc": "cw",
+    "countryName": "Curaçao",
+    "lender": "Orco Bank",
+    "url": "https://www.orcobank.com/Personal/Loans/Loan-Types/Mortgages"
+  },
+  {
+    "cc": "cw",
+    "countryName": "Curaçao",
+    "lender": "Vidanova Bank",
+    "url": "https://www.vidanovabank.com/"
+  },
+  {
+    "cc": "cy",
+    "countryName": "Cyprus",
+    "lender": "Bank of Cyprus",
+    "url": "https://www.bankofcyprus.com/en-gb/Personal/loans/housing-loans/"
+  },
+  {
+    "cc": "cy",
+    "countryName": "Cyprus",
+    "lender": "Hellenic Bank (Eurobank Group)",
+    "url": "https://www.hellenicbank.com/en/personal/loans/housing-loans"
+  },
+  {
+    "cc": "cy",
+    "countryName": "Cyprus",
+    "lender": "Eurobank Cyprus",
+    "url": "https://www.eurobank.com.cy/en-us/retail/loans/housing-loans"
+  },
+  {
+    "cc": "cy",
+    "countryName": "Cyprus",
+    "lender": "Alpha Bank Cyprus",
+    "url": "https://www.alphabank.com.cy/en/individuals/loans/housing-loans"
+  },
+  {
+    "cc": "cy",
+    "countryName": "Cyprus",
+    "lender": "AstroBank",
+    "url": "https://www.astrobank.com/personal/loans/housing-loans/"
+  },
+  {
+    "cc": "cy",
+    "countryName": "Cyprus",
+    "lender": "Housing Finance Corporation (HFC)",
+    "url": "https://www.hfc.com.cy/"
+  },
+  {
+    "cc": "cz",
+    "countryName": "Czechia",
+    "lender": "Raiffeisenbank",
+    "url": "https://www.rb.cz/osobni/bydleni/hypoteka"
+  },
+  {
+    "cc": "cz",
+    "countryName": "Czechia",
+    "lender": "UniCredit Bank CZ",
+    "url": "https://www.unicreditbank.cz/cs/obcane/uvery/hypoteky.html"
+  },
+  {
+    "cc": "cz",
+    "countryName": "Czechia",
+    "lender": "mBank CZ",
+    "url": "https://www.mbank.cz/individualni/hypoteky/mhypoteka/"
+  },
+  {
+    "cc": "cz",
+    "countryName": "Czechia",
+    "lender": "Partners Banka",
+    "url": "https://www.partnersbanka.cz/hypoteka"
+  },
+  {
+    "cc": "de",
+    "countryName": "Germany",
+    "lender": "Deutsche Bank",
+    "url": "https://www.deutsche-bank.de/pk/kredit-und-immobilien/baufinanzierung.html"
+  },
+  {
+    "cc": "de",
+    "countryName": "Germany",
+    "lender": "Postbank",
+    "url": "https://www.postbank.de/privatkunden/produkte/immobilien-finanzierung/baufinanzierung.html"
+  },
+  {
+    "cc": "de",
+    "countryName": "Germany",
+    "lender": "DKB",
+    "url": "https://www.dkb.de/privatkunden/immobilienfinanzierung"
+  },
+  {
+    "cc": "de",
+    "countryName": "Germany",
+    "lender": "Santander Germany",
+    "url": "https://www.santander.de/privatkunden/baufinanzierung/"
+  },
+  {
+    "cc": "de",
+    "countryName": "Germany",
+    "lender": "HypoVereinsbank (UniCredit)",
+    "url": "https://www.hypovereinsbank.de/hvb/privatkunden/kredite-und-finanzierung/baufinanzierung"
+  },
+  {
+    "cc": "de",
+    "countryName": "Germany",
+    "lender": "DSL Bank",
+    "url": "https://www.dslbank.de/baufinanzierung"
+  },
+  {
+    "cc": "de",
+    "countryName": "Germany",
+    "lender": "Berliner Sparkasse",
+    "url": "https://www.berliner-sparkasse.de/de/home/privatkunden/kredite-und-finanzierungen/baufinanzierung.html"
+  },
+  {
+    "cc": "de",
+    "countryName": "Germany",
+    "lender": "GLS Bank",
+    "url": "https://www.gls.de/privatkunden/finanzieren/baufinanzierung/"
+  },
+  {
+    "cc": "de",
+    "countryName": "Germany",
+    "lender": "PSD Bank Rhein-Ruhr",
+    "url": "https://www.psd-rhein-ruhr.de/privatkunden/baufinanzierung.html"
+  },
+  {
+    "cc": "dk",
+    "countryName": "Denmark",
+    "lender": "Nykredit",
+    "url": "https://www.nykredit.dk/dit-liv/produkter/bolig/realkreditlan/"
+  },
+  {
+    "cc": "dk",
+    "countryName": "Denmark",
+    "lender": "Totalkredit",
+    "url": "https://www.totalkredit.dk/boliglan/kurser-og-priser/"
+  },
+  {
+    "cc": "dk",
+    "countryName": "Denmark",
+    "lender": "Jyske Realkredit",
+    "url": "https://www.jyskebank.dk/privat/realkreditkurser"
+  },
+  {
+    "cc": "dk",
+    "countryName": "Denmark",
+    "lender": "Danske Bank",
+    "url": "https://danskebank.dk/privat/produkter/bolig"
+  },
+  {
+    "cc": "dk",
+    "countryName": "Denmark",
+    "lender": "Sydbank",
+    "url": "https://www.sydbank.dk/privat/bolig"
+  },
+  {
+    "cc": "dk",
+    "countryName": "Denmark",
+    "lender": "Spar Nord",
+    "url": "https://www.sparnord.dk/privat/bolig"
+  },
+  {
+    "cc": "dk",
+    "countryName": "Denmark",
+    "lender": "Arbejdernes Landsbank",
+    "url": "https://www.al-bank.dk/privat/bolig/boliglaan"
+  },
+  {
+    "cc": "dk",
+    "countryName": "Denmark",
+    "lender": "Lån & Spar Bank",
+    "url": "https://www.lsb.dk/privat/produkter/bolig/boliglaan"
+  },
+  {
+    "cc": "dm",
+    "countryName": "Dominica",
+    "lender": "National Bank of Dominica",
+    "url": "https://nbdominica.com/home-mortgage/"
+  },
+  {
+    "cc": "dm",
+    "countryName": "Dominica",
+    "lender": "Republic Bank (EC) - Dominica",
+    "url": "https://www.republicbankdominica.com/personal/mortgages"
+  },
+  {
+    "cc": "dm",
+    "countryName": "Dominica",
+    "lender": "AID Bank (Dominica)",
+    "url": "https://aidbank.com/"
+  },
+  {
+    "cc": "do",
+    "countryName": "Dominican Republic",
+    "lender": "Banreservas",
+    "url": "https://www.banreservas.com/personas/prestamos/hipotecario"
+  },
+  {
+    "cc": "do",
+    "countryName": "Dominican Republic",
+    "lender": "Banco BHD",
+    "url": "https://bhd.com.do/personas/prestamos/hipotecarios"
+  },
+  {
+    "cc": "do",
+    "countryName": "Dominican Republic",
+    "lender": "Banco Popular Dominicano",
+    "url": "https://www.popularenlinea.com/personas/Paginas/prestamos/hipotecario.aspx"
+  },
+  {
+    "cc": "do",
+    "countryName": "Dominican Republic",
+    "lender": "Banco Santa Cruz",
+    "url": "https://www.bsc.com.do/sobre-nosotros/tarifarios-y-tasas/tarifario-de-productos-y-servicios-y-tasas"
+  },
+  {
+    "cc": "dz",
+    "countryName": "Algeria",
+    "lender": "CNEP-Banque",
+    "url": "https://www.cnepbanque.dz/web/particuliers/credits/"
+  },
+  {
+    "cc": "dz",
+    "countryName": "Algeria",
+    "lender": "CPA (Crédit Populaire d'Algérie)",
+    "url": "https://www.cpa-bank.dz/index.php/fr/nos-produits/credits/immobiliers/le-credit-immobilier-a-taux-d-interet-bonifie"
+  },
+  {
+    "cc": "dz",
+    "countryName": "Algeria",
+    "lender": "BDL (Banque de Développement Local)",
+    "url": "https://www.bdl.dz/credit-immobilier/"
+  },
+  {
+    "cc": "dz",
+    "countryName": "Algeria",
+    "lender": "BEA (Banque Extérieure d'Algérie)",
+    "url": "https://www.bea.dz/"
+  },
+  {
+    "cc": "dz",
+    "countryName": "Algeria",
+    "lender": "BNP Paribas El Djazaïr",
+    "url": "https://www.bnpparibas.dz/particuliers/credits/devenir-proprietaire/credit-immo-bonifie/"
+  },
+  {
+    "cc": "dz",
+    "countryName": "Algeria",
+    "lender": "Al Salam Bank Algeria (Islamic)",
+    "url": "https://www.alsalamalgeria.com/"
+  },
+  {
+    "cc": "dz",
+    "countryName": "Algeria",
+    "lender": "Banque Al Baraka d'Algérie (Islamic)",
+    "url": "https://www.albaraka-bank.dz/"
+  },
+  {
+    "cc": "ec",
+    "countryName": "Ecuador",
+    "lender": "Banco Guayaquil",
+    "url": "https://www.bancoguayaquil.com/"
+  },
+  {
+    "cc": "ec",
+    "countryName": "Ecuador",
+    "lender": "Banco Internacional",
+    "url": "https://www.bancointernacional.com.ec/producto/credito-hipotecario/"
+  },
+  {
+    "cc": "ec",
+    "countryName": "Ecuador",
+    "lender": "Mutualista Pichincha",
+    "url": "https://www.mutualistapichincha.com/"
+  },
+  {
+    "cc": "ee",
+    "countryName": "Estonia",
+    "lender": "SEB Estonia",
+    "url": "https://www.seb.ee/eraklient/laenud/kodulaen/kodu-ostmine"
+  },
+  {
+    "cc": "ee",
+    "countryName": "Estonia",
+    "lender": "Luminor Estonia",
+    "url": "https://luminor.ee/era/kodulaen"
+  },
+  {
+    "cc": "ee",
+    "countryName": "Estonia",
+    "lender": "Bigbank Estonia",
+    "url": "https://www.bigbank.ee/kodulaen/"
+  },
+  {
+    "cc": "ee",
+    "countryName": "Estonia",
+    "lender": "Holm Bank",
+    "url": "https://www.holmbank.ee/et/eraklient/kodulaen"
+  },
+  {
+    "cc": "eg",
+    "countryName": "Egypt",
+    "lender": "National Bank of Egypt (NBE)",
+    "url": "https://www.nbe.com.eg/"
+  },
+  {
+    "cc": "eg",
+    "countryName": "Egypt",
+    "lender": "CIB Egypt",
+    "url": "https://www.cibeg.com/en/personal/mortgages/mortgage-and-cbe-initiatives"
+  },
+  {
+    "cc": "eg",
+    "countryName": "Egypt",
+    "lender": "AAIB (Arab African International Bank)",
+    "url": "https://www.aaib.com/mortgage-finance"
+  },
+  {
+    "cc": "eg",
+    "countryName": "Egypt",
+    "lender": "ALEXBANK",
+    "url": "https://www.alexbank.com/"
+  },
+  {
+    "cc": "eg",
+    "countryName": "Egypt",
+    "lender": "Housing and Development Bank (HDB)",
+    "url": "https://www.hdb-egy.com/"
+  },
+  {
+    "cc": "eg",
+    "countryName": "Egypt",
+    "lender": "Faisal Islamic Bank of Egypt",
+    "url": "https://www.faisalbank.com.eg/"
+  },
+  {
+    "cc": "eg",
+    "countryName": "Egypt",
+    "lender": "Tamweel Mortgage Finance",
+    "url": "https://www.tamweel-mortgage.com/"
+  },
+  {
+    "cc": "es",
+    "countryName": "Spain",
+    "lender": "Kutxabank",
+    "url": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/productos/hipotecas/hipoteca_fija/generico"
+  },
+  {
+    "cc": "es",
+    "countryName": "Spain",
+    "lender": "EVO Banco",
+    "url": "https://www.evobanco.com/hipotecas/"
+  },
+  {
+    "cc": "es",
+    "countryName": "Spain",
+    "lender": "Cajamar",
+    "url": "https://www.cajamar.es/es/particulares/productos-y-servicios/financiacion/hipotecas/"
+  },
+  {
+    "cc": "et",
+    "countryName": "Ethiopia",
+    "lender": "Commercial Bank of Ethiopia",
+    "url": "https://combanketh.et/"
+  },
+  {
+    "cc": "fi",
+    "countryName": "Finland",
+    "lender": "POP Pankki",
+    "url": "https://www.poppankki.fi/henkiloasiakkaat/lainat/asuntolaina"
+  },
+  {
+    "cc": "fi",
+    "countryName": "Finland",
+    "lender": "Danske Bank Suomi",
+    "url": "https://danskebank.fi/sinulle/lainat/asuntolaina"
+  },
+  {
+    "cc": "fi",
+    "countryName": "Finland",
+    "lender": "Aktia",
+    "url": "https://www.aktia.fi/fi/lainat/asuntolaina"
+  },
+  {
+    "cc": "fi",
+    "countryName": "Finland",
+    "lender": "Hypo (Suomen Hypoteekkiyhdistys)",
+    "url": "https://www.hypo.fi/asuntolaina/"
+  },
+  {
+    "cc": "fj",
+    "countryName": "Fiji",
+    "lender": "Westpac Fiji",
+    "url": "https://www.westpac.com.fj/personal/home-loans/"
+  },
+  {
+    "cc": "fj",
+    "countryName": "Fiji",
+    "lender": "Bank of Baroda Fiji",
+    "url": "https://www.bankofbaroda.fj/"
+  },
+  {
+    "cc": "fo",
+    "countryName": "Faroe Islands",
+    "lender": "Norðoya Sparikassi",
+    "url": "https://www.ns.fo/privat/tanastur/lan/bustadarlan"
+  },
+  {
+    "cc": "fr",
+    "countryName": "France",
+    "lender": "Crédit Agricole",
+    "url": "https://www.credit-agricole.fr/particulier/emprunter/credit-immobilier.html"
+  },
+  {
+    "cc": "fr",
+    "countryName": "France",
+    "lender": "Société Générale (SG)",
+    "url": "https://particuliers.sg.fr/emprunter"
+  },
+  {
+    "cc": "fr",
+    "countryName": "France",
+    "lender": "Caisse d'Épargne",
+    "url": "https://www.caisse-epargne.fr/emprunter/credit-immobilier/"
+  },
+  {
+    "cc": "fr",
+    "countryName": "France",
+    "lender": "Banque Populaire",
+    "url": "https://www.banquepopulaire.fr/emprunter/"
+  },
+  {
+    "cc": "fr",
+    "countryName": "France",
+    "lender": "La Banque Postale",
+    "url": "https://www.labanquepostale.fr/particulier/emprunter.html"
+  },
+  {
+    "cc": "fr",
+    "countryName": "France",
+    "lender": "LCL",
+    "url": "https://www.lcl.fr/emprunter"
+  },
+  {
+    "cc": "fr",
+    "countryName": "France",
+    "lender": "Hello bank!",
+    "url": "https://www.hellobank.fr/fr/offre/credits/"
+  },
+  {
+    "cc": "fr",
+    "countryName": "France",
+    "lender": "AXA Banque",
+    "url": "https://www.axa.fr/banque.html"
+  },
+  {
+    "cc": "fr",
+    "countryName": "France",
+    "lender": "BforBank",
+    "url": "https://www.bforbank.com/"
+  },
+  {
+    "cc": "gd",
+    "countryName": "Grenada",
+    "lender": "Grenada Co-operative Bank",
+    "url": "https://www.grenadaco-opbank.com/personal/borrowing/mortgage-loans/"
+  },
+  {
+    "cc": "gd",
+    "countryName": "Grenada",
+    "lender": "Republic Bank (Grenada)",
+    "url": "https://republicgrenada.com/personal/mortgages"
+  },
+  {
+    "cc": "gd",
+    "countryName": "Grenada",
+    "lender": "ACB Grenada",
+    "url": "https://gd.acbonline.com/"
+  },
+  {
+    "cc": "gd",
+    "countryName": "Grenada",
+    "lender": "Grenada Development Bank",
+    "url": "https://grenadadevelopmentbank.com/"
+  },
+  {
+    "cc": "gd",
+    "countryName": "Grenada",
+    "lender": "CIBC Caribbean (Grenada)",
+    "url": "https://www.cibccaribbean.com/personal-banking/mortgages/buying-a-home"
+  },
+  {
+    "cc": "ge",
+    "countryName": "Georgia",
+    "lender": "Bank of Georgia",
+    "url": "https://bankofgeorgia.ge/en/retail/loans/mortgage-loan"
+  },
+  {
+    "cc": "ge",
+    "countryName": "Georgia",
+    "lender": "Credo Bank",
+    "url": "https://credobank.ge/en/products/mortgage-loan"
+  },
+  {
+    "cc": "ge",
+    "countryName": "Georgia",
+    "lender": "Basisbank",
+    "url": "https://basisbank.ge/"
+  },
+  {
+    "cc": "ge",
+    "countryName": "Georgia",
+    "lender": "Terabank",
+    "url": "https://terabank.ge/ka/retail/loans/1031-sainvestitsio-ipotekuri-seskhi"
+  },
+  {
+    "cc": "ge",
+    "countryName": "Georgia",
+    "lender": "ProCredit Bank Georgia",
+    "url": "https://www.procreditbank.ge/"
+  },
+  {
+    "cc": "ge",
+    "countryName": "Georgia",
+    "lender": "Cartu Bank",
+    "url": "https://www.cartubank.ge/"
+  },
+  {
+    "cc": "ge",
+    "countryName": "Georgia",
+    "lender": "Halyk Bank Georgia",
+    "url": "https://halykbank.ge/"
+  },
+  {
+    "cc": "ge",
+    "countryName": "Georgia",
+    "lender": "VTB / Pasha / Isbank Georgia",
+    "url": "https://www.isbank.ge/"
+  },
+  {
+    "cc": "gg",
+    "countryName": "Guernsey",
+    "lender": "HSBC Channel Islands & IoM",
+    "url": "https://ciiom.hsbc.com/mortgages/our-rates/"
+  },
+  {
+    "cc": "gg",
+    "countryName": "Guernsey",
+    "lender": "NatWest International (Guernsey)",
+    "url": "https://www.natwestinternational.com/mortgages/mortgage-rates.html"
+  },
+  {
+    "cc": "gg",
+    "countryName": "Guernsey",
+    "lender": "Lloyds Bank International",
+    "url": "https://www.lloydsbank.com/international/products-and-services/mortgages/channel-islands-and-isle-of-man.html"
+  },
+  {
+    "cc": "gh",
+    "countryName": "Ghana",
+    "lender": "Republic Bank Ghana",
+    "url": "https://www.republicghana.com/"
+  },
+  {
+    "cc": "gh",
+    "countryName": "Ghana",
+    "lender": "First National Bank Ghana",
+    "url": "https://www.firstnationalbank.com.gh/downloads/Ghana/FNBGH_HomeLoans_Pricing_Guide.pdf"
+  },
+  {
+    "cc": "gh",
+    "countryName": "Ghana",
+    "lender": "Absa Bank Ghana",
+    "url": "https://www.absa.com.gh/personal/borrow/home-loans/"
+  },
+  {
+    "cc": "gh",
+    "countryName": "Ghana",
+    "lender": "Stanbic Bank Ghana",
+    "url": "https://www.stanbicbank.com.gh/ghana/personal/products-and-services/borrow/home-loans"
+  },
+  {
+    "cc": "gh",
+    "countryName": "Ghana",
+    "lender": "CalBank",
+    "url": "https://calbank.net/personal-banking/mortgage/"
+  },
+  {
+    "cc": "gh",
+    "countryName": "Ghana",
+    "lender": "Fidelity Bank Ghana",
+    "url": "https://fidelitybank.com.gh/retail/mortgage/"
+  },
+  {
+    "cc": "gh",
+    "countryName": "Ghana",
+    "lender": "GCB Bank",
+    "url": "https://www.gcbbank.com.gh/"
+  },
+  {
+    "cc": "gh",
+    "countryName": "Ghana",
+    "lender": "National Housing Fund / Republic Bank (state-backed National Mortgage Scheme)",
+    "url": "https://nhf.gov.gh/national-mortgage-scheme-nms/"
+  },
+  {
+    "cc": "gi",
+    "countryName": "Gibraltar",
+    "lender": "Gibraltar International Bank",
+    "url": "https://www.gibintbank.gi/personal/mortgages/"
+  },
+  {
+    "cc": "gi",
+    "countryName": "Gibraltar",
+    "lender": "Trusted Novus Bank",
+    "url": "https://www.trustednovusbank.gi/personal-banking/mortgages"
+  },
+  {
+    "cc": "gi",
+    "countryName": "Gibraltar",
+    "lender": "Jyske Bank (Gibraltar)",
+    "url": "https://www.jyskebank.gi/"
+  },
+  {
+    "cc": "gp",
+    "countryName": "Guadeloupe",
+    "lender": "Crédit Agricole Mutuel de la Guadeloupe",
+    "url": "https://www.credit-agricole.fr/ca-guadeloupe/particulier/credit/immobilier.html"
+  },
+  {
+    "cc": "gp",
+    "countryName": "Guadeloupe",
+    "lender": "BRED Banque Populaire (Guadeloupe)",
+    "url": "https://www.bred.fr/particuliers/credit/financer-logement/prets-immobiliers"
+  },
+  {
+    "cc": "gp",
+    "countryName": "Guadeloupe",
+    "lender": "Caisse d'Épargne CEPAC (Guadeloupe)",
+    "url": "https://www.caisse-epargne.fr/cepac/particuliers/emprunter/credit-immobilier/"
+  },
+  {
+    "cc": "gp",
+    "countryName": "Guadeloupe",
+    "lender": "BNP Paribas Antilles-Guyane",
+    "url": "https://antilles-guyane.mabanque.bnpparibas/fr/emprunter/credits-immobiliers"
+  },
+  {
+    "cc": "gp",
+    "countryName": "Guadeloupe",
+    "lender": "La Banque Postale (Guadeloupe)",
+    "url": "https://www.labanquepostale.fr/particulier/emprunter/credit-immobilier.html"
+  },
+  {
+    "cc": "gr",
+    "countryName": "Greece",
+    "lender": "Attica Bank",
+    "url": "https://www.atticabank.gr/"
+  },
+  {
+    "cc": "gr",
+    "countryName": "Greece",
+    "lender": "Optima bank",
+    "url": "https://www.optimabank.gr/"
+  },
+  {
+    "cc": "gr",
+    "countryName": "Greece",
+    "lender": "CrediaBank / Pancreta",
+    "url": "https://www.pancretabank.gr/"
+  },
+  {
+    "cc": "gr",
+    "countryName": "Greece",
+    "lender": "Cooperative Bank of Thessaly",
+    "url": "https://www.bankofthessaly.gr/"
+  },
+  {
+    "cc": "gt",
+    "countryName": "Guatemala",
+    "lender": "Banrural",
+    "url": "https://www.banrural.com.gt/"
+  },
+  {
+    "cc": "gt",
+    "countryName": "Guatemala",
+    "lender": "Banco Industrial",
+    "url": "https://www.bienlinea.bi.com.gt/"
+  },
+  {
+    "cc": "gt",
+    "countryName": "Guatemala",
+    "lender": "Bantrab",
+    "url": "https://www.bantrab.com.gt/"
+  },
+  {
+    "cc": "gt",
+    "countryName": "Guatemala",
+    "lender": "Crédito Hipotecario Nacional (CHN)",
+    "url": "https://www.chn.com.gt/"
+  },
+  {
+    "cc": "hr",
+    "countryName": "Croatia",
+    "lender": "Zagrebačka banka",
+    "url": "https://www.zaba.hr/home/stambeni-krediti"
+  },
+  {
+    "cc": "hr",
+    "countryName": "Croatia",
+    "lender": "OTP banka Hrvatska",
+    "url": "https://www.otpbanka.hr/gradani/stambeni-krediti"
+  },
+  {
+    "cc": "hr",
+    "countryName": "Croatia",
+    "lender": "Addiko Bank Croatia",
+    "url": "https://www.addiko.hr/gradanstvo/krediti/stambeni-kredit/"
+  },
+  {
+    "cc": "hr",
+    "countryName": "Croatia",
+    "lender": "Podravska banka",
+    "url": "https://www.poba.hr/gradjani/krediti/stambeni-krediti/"
+  },
+  {
+    "cc": "ht",
+    "countryName": "Haiti",
+    "lender": "Sogebank",
+    "url": "https://www.sogebank.com/"
+  },
+  {
+    "cc": "ht",
+    "countryName": "Haiti",
+    "lender": "Capital Bank",
+    "url": "https://www.capitalbankhaiti.biz/credit/credit-hypothecaire/"
+  },
+  {
+    "cc": "ht",
+    "countryName": "Haiti",
+    "lender": "Unibank",
+    "url": "https://www.unibankhaiti.com/particuliers/nos-prets-2/"
+  },
+  {
+    "cc": "hu",
+    "countryName": "Hungary",
+    "lender": "MBH Bank",
+    "url": "https://www.mbhbank.hu/lakossagi/kolcsonok/jelzaloghitel-lakashitel/otthon-start-lakashitel"
+  },
+  {
+    "cc": "hu",
+    "countryName": "Hungary",
+    "lender": "K&H Bank",
+    "url": "https://www.kh.hu/hitel/lakashitel"
+  },
+  {
+    "cc": "hu",
+    "countryName": "Hungary",
+    "lender": "MagNet Bank",
+    "url": "https://www.magnetbank.hu/lakossagi/hitel/lakashitel"
+  },
+  {
+    "cc": "id",
+    "countryName": "Indonesia",
+    "lender": "Bank Central Asia (BCA)",
+    "url": "https://www.bca.co.id/id/Individu/produk/pinjaman/KPR"
+  },
+  {
+    "cc": "id",
+    "countryName": "Indonesia",
+    "lender": "Bank Rakyat Indonesia (BRI)",
+    "url": "https://bri.co.id/suku-bunga-dasar-kredit"
+  },
+  {
+    "cc": "id",
+    "countryName": "Indonesia",
+    "lender": "Bank Tabungan Negara (BTN)",
+    "url": "https://www.btn.co.id/id/Conventional/Product-Links/Produk-BTN/Kredit-Konsumer/KPR-BTN-Platinum"
+  },
+  {
+    "cc": "id",
+    "countryName": "Indonesia",
+    "lender": "CIMB Niaga",
+    "url": "https://www.cimbniaga.co.id/id/tentang-kami/berita/suku-bunga-dasar-kredit"
+  },
+  {
+    "cc": "id",
+    "countryName": "Indonesia",
+    "lender": "Bank Danamon",
+    "url": "https://www.danamon.co.id/id/Personal/Pinjaman/KPR"
+  },
+  {
+    "cc": "id",
+    "countryName": "Indonesia",
+    "lender": "Bank Permata",
+    "url": "https://www.permatabank.com/id/kpr-retail/permatakpr"
+  },
+  {
+    "cc": "id",
+    "countryName": "Indonesia",
+    "lender": "OCBC Indonesia",
+    "url": "https://www.ocbc.id/id/individu/pinjaman/kpr-easy-start"
+  },
+  {
+    "cc": "id",
+    "countryName": "Indonesia",
+    "lender": "Bank Syariah Indonesia (BSI)",
+    "url": "https://www.bankbsi.co.id/produk&layanan/produk/bsi-griya-hasanah"
+  },
+  {
+    "cc": "id",
+    "countryName": "Indonesia",
+    "lender": "Maybank Indonesia",
+    "url": "https://www.maybank.co.id/individual/loan/kpr"
+  },
+  {
+    "cc": "il",
+    "countryName": "Israel",
+    "lender": "Mizrahi-Tefahot Bank",
+    "url": "https://www.mizrahi-tefahot.co.il/en/mortgages/"
+  },
+  {
+    "cc": "il",
+    "countryName": "Israel",
+    "lender": "Bank Leumi",
+    "url": "https://www.leumi.co.il/en/home/mortgages"
+  },
+  {
+    "cc": "il",
+    "countryName": "Israel",
+    "lender": "Bank Hapoalim",
+    "url": "https://www.bankhapoalim.co.il/he/mortgage"
+  },
+  {
+    "cc": "il",
+    "countryName": "Israel",
+    "lender": "Israel Discount Bank",
+    "url": "https://www.discountbank.co.il/DB/private/mortgage"
+  },
+  {
+    "cc": "il",
+    "countryName": "Israel",
+    "lender": "First International Bank of Israel (FIBI)",
+    "url": "https://www.fibi.co.il/wps/portal/FibiMenu/Marketing/Private/Mortgage"
+  },
+  {
+    "cc": "il",
+    "countryName": "Israel",
+    "lender": "Mercantile Discount Bank",
+    "url": "https://www.mercantile.co.il/private/mortgage/"
+  },
+  {
+    "cc": "il",
+    "countryName": "Israel",
+    "lender": "Bank of Jerusalem",
+    "url": "https://www.bankjerusalem.co.il/mortgage"
+  },
+  {
+    "cc": "im",
+    "countryName": "Isle of Man",
+    "lender": "Isle of Man Bank (RBSI)",
+    "url": "https://www.isleofmanbank.com/mortgages/mortgage-rates.html"
+  },
+  {
+    "cc": "im",
+    "countryName": "Isle of Man",
+    "lender": "HSBC Channel Islands & IoM",
+    "url": "https://ciiom.hsbc.com/mortgages/our-rates/"
+  },
+  {
+    "cc": "im",
+    "countryName": "Isle of Man",
+    "lender": "Lloyds Bank International",
+    "url": "https://www.lloydsbank.com/international/products-and-services/mortgages/channel-islands-and-isle-of-man.html"
+  },
+  {
+    "cc": "im",
+    "countryName": "Isle of Man",
+    "lender": "Conister Bank",
+    "url": "https://www.conisterbank.co.im/mortgages"
+  },
+  {
+    "cc": "iq",
+    "countryName": "Iraq",
+    "lender": "Real Estate Bank of Iraq (مصرف العقاري)",
+    "url": "https://reb.iq/"
+  },
+  {
+    "cc": "is",
+    "countryName": "Iceland",
+    "lender": "Íslandsbanki",
+    "url": "https://www.islandsbanki.is/en/landing/loans/housing-loans"
+  },
+  {
+    "cc": "is",
+    "countryName": "Iceland",
+    "lender": "Gildi lífeyrissjóður",
+    "url": "https://www.gildi.is/"
+  },
+  {
+    "cc": "is",
+    "countryName": "Iceland",
+    "lender": "Birta lífeyrissjóður",
+    "url": "https://www.birta.is/"
+  },
+  {
+    "cc": "is",
+    "countryName": "Iceland",
+    "lender": "LSR",
+    "url": "https://www.lsr.is/lifsvidburdir/fasteignakaup/"
+  },
+  {
+    "cc": "is",
+    "countryName": "Iceland",
+    "lender": "Frjálsi lífeyrissjóðurinn",
+    "url": "https://www.frjalsi.is/"
+  },
+  {
+    "cc": "is",
+    "countryName": "Iceland",
+    "lender": "Brú lífeyrissjóður",
+    "url": "https://www.lifbru.is/"
+  },
+  {
+    "cc": "it",
+    "countryName": "Italy",
+    "lender": "UniCredit",
+    "url": "https://www.unicredit.it/it/privati/mutui.html"
+  },
+  {
+    "cc": "it",
+    "countryName": "Italy",
+    "lender": "Webank",
+    "url": "https://www.webank.it/webankpub/wb/mutuo-casa.html"
+  },
+  {
+    "cc": "it",
+    "countryName": "Italy",
+    "lender": "Credem",
+    "url": "https://www.credem.it/content/credem/it/privati-e-famiglie/mutui.html"
+  },
+  {
+    "cc": "it",
+    "countryName": "Italy",
+    "lender": "Banca MPS",
+    "url": "https://www.mps.it/persone/mutui.html"
+  },
+  {
+    "cc": "it",
+    "countryName": "Italy",
+    "lender": "Banca Mediolanum",
+    "url": "https://www.bancamediolanum.it/"
+  },
+  {
+    "cc": "it",
+    "countryName": "Italy",
+    "lender": "Banca Sella",
+    "url": "https://www.sella.it/banca-on-line/privati/mutui"
+  },
+  {
+    "cc": "it",
+    "countryName": "Italy",
+    "lender": "Banco di Desio",
+    "url": "https://www.bancodesio.it/it/privati"
+  },
+  {
+    "cc": "it",
+    "countryName": "Italy",
+    "lender": "Mediobanca Premier (CheBanca!)",
+    "url": "https://www.mediobancapremier.com/public/prodotti/mutui"
+  },
+  {
+    "cc": "it",
+    "countryName": "Italy",
+    "lender": "Widiba",
+    "url": "https://www.widiba.it/banca/online/it/prodotti/mutui"
+  },
+  {
+    "cc": "je",
+    "countryName": "Jersey",
+    "lender": "HSBC Channel Islands & IoM",
+    "url": "https://ciiom.hsbc.com/mortgages/jersey/"
+  },
+  {
+    "cc": "je",
+    "countryName": "Jersey",
+    "lender": "NatWest International (Jersey)",
+    "url": "https://www.natwestinternational.com/mortgages/mortgage-rates.html"
+  },
+  {
+    "cc": "je",
+    "countryName": "Jersey",
+    "lender": "Lloyds Bank International",
+    "url": "https://www.lloydsbank.com/international/products-and-services/mortgages/channel-islands-and-isle-of-man.html"
+  },
+  {
+    "cc": "jm",
+    "countryName": "Jamaica",
+    "lender": "National Housing Trust (NHT)",
+    "url": "https://www.nht.gov.jm/loans"
+  },
+  {
+    "cc": "jm",
+    "countryName": "Jamaica",
+    "lender": "NCB Jamaica",
+    "url": "https://www.jncb.com/personal/mortgage/mortgage-options/"
+  },
+  {
+    "cc": "jm",
+    "countryName": "Jamaica",
+    "lender": "JN Bank",
+    "url": "https://www.jnbank.com/personal-banking/mortgage/mortgage-rates/"
+  },
+  {
+    "cc": "jm",
+    "countryName": "Jamaica",
+    "lender": "Scotiabank Jamaica",
+    "url": "https://jm.scotiabank.com/personal/mortgages.html"
+  },
+  {
+    "cc": "jm",
+    "countryName": "Jamaica",
+    "lender": "CIBC Caribbean Jamaica",
+    "url": "https://www.cibccaribbean.com/jamaica"
+  },
+  {
+    "cc": "jm",
+    "countryName": "Jamaica",
+    "lender": "Sagicor Bank Jamaica",
+    "url": "https://www.sagicorjamaica.com/"
+  },
+  {
+    "cc": "jm",
+    "countryName": "Jamaica",
+    "lender": "JMMB Bank Jamaica",
+    "url": "https://www.jmmb.com/jamaica"
+  },
+  {
+    "cc": "jm",
+    "countryName": "Jamaica",
+    "lender": "First Global Bank",
+    "url": "https://www.firstglobal-bank.com/"
+  },
+  {
+    "cc": "jm",
+    "countryName": "Jamaica",
+    "lender": "Victoria Mutual Building Society",
+    "url": "https://www.vmbs.com/"
+  },
+  {
+    "cc": "jo",
+    "countryName": "Jordan",
+    "lender": "Arab Bank Jordan",
+    "url": "https://www.arabbank.com.jo/"
+  },
+  {
+    "cc": "jo",
+    "countryName": "Jordan",
+    "lender": "Housing Bank (HBTF)",
+    "url": "https://hbtf.com/en/retail/loans/housing-loans"
+  },
+  {
+    "cc": "jo",
+    "countryName": "Jordan",
+    "lender": "Bank of Jordan",
+    "url": "https://bankofjordan.com/"
+  },
+  {
+    "cc": "jo",
+    "countryName": "Jordan",
+    "lender": "Cairo Amman Bank",
+    "url": "https://www.cab.jo/"
+  },
+  {
+    "cc": "jo",
+    "countryName": "Jordan",
+    "lender": "Capital Bank of Jordan",
+    "url": "https://www.capitalbank.jo/"
+  },
+  {
+    "cc": "jo",
+    "countryName": "Jordan",
+    "lender": "Jordan Islamic Bank",
+    "url": "https://www.jordanislamicbank.com/"
+  },
+  {
+    "cc": "jo",
+    "countryName": "Jordan",
+    "lender": "Islamic International Arab Bank",
+    "url": "https://iiabank.com.jo/"
+  },
+  {
+    "cc": "jp",
+    "countryName": "Japan",
+    "lender": "MUFG Bank (三菱UFJ銀行)",
+    "url": "https://www.bk.mufg.jp/kariru/jutaku/kinri/index.html"
+  },
+  {
+    "cc": "jp",
+    "countryName": "Japan",
+    "lender": "SMBC (三井住友銀行)",
+    "url": "https://www.smbc.co.jp/kojin/jutaku_loan/kinri/"
+  },
+  {
+    "cc": "jp",
+    "countryName": "Japan",
+    "lender": "SBI Sumishin Net Bank (住信SBIネット銀行)",
+    "url": "https://www.netbk.co.jp/contents/lineup/home-loan/kinri/"
+  },
+  {
+    "cc": "jp",
+    "countryName": "Japan",
+    "lender": "Rakuten Bank (楽天銀行)",
+    "url": "https://www.rakuten-bank.co.jp/home-loan/interest/"
+  },
+  {
+    "cc": "jp",
+    "countryName": "Japan",
+    "lender": "PayPay Bank (PayPay銀行)",
+    "url": "https://www.paypay-bank.co.jp/mortgage/rate/index.html"
+  },
+  {
+    "cc": "jp",
+    "countryName": "Japan",
+    "lender": "SBI Shinsei Bank (SBI新生銀行)",
+    "url": "https://www.sbishinseibank.co.jp/retail/housing/interest/"
+  },
+  {
+    "cc": "jp",
+    "countryName": "Japan",
+    "lender": "AEON Bank (イオン銀行)",
+    "url": "https://www.aeonbank.co.jp/housing_loan/interest/"
+  },
+  {
+    "cc": "kg",
+    "countryName": "Kyrgyzstan",
+    "lender": "ABank",
+    "url": "https://abank.kg/ru/credit?category=ipotechnye-produkty-2"
+  },
+  {
+    "cc": "kg",
+    "countryName": "Kyrgyzstan",
+    "lender": "Eldik Bank",
+    "url": "https://eldik.kg/"
+  },
+  {
+    "cc": "kg",
+    "countryName": "Kyrgyzstan",
+    "lender": "Bank Kompanion",
+    "url": "https://www.kompanion.kg/"
+  },
+  {
+    "cc": "kg",
+    "countryName": "Kyrgyzstan",
+    "lender": "KICB",
+    "url": "https://kicb.net/en/private/loans/ipoteka-en/kredity-ipoteka/"
+  },
+  {
+    "cc": "kg",
+    "countryName": "Kyrgyzstan",
+    "lender": "State Mortgage Company (GIK)",
+    "url": "https://gik.kg/"
+  },
+  {
+    "cc": "kh",
+    "countryName": "Cambodia",
+    "lender": "Canadia Bank",
+    "url": "https://www.canadiabank.com.kh/personal/loans/home-loan"
+  },
+  {
+    "cc": "kh",
+    "countryName": "Cambodia",
+    "lender": "PPCBank",
+    "url": "https://www.ppcbank.com.kh/"
+  },
+  {
+    "cc": "kh",
+    "countryName": "Cambodia",
+    "lender": "Phillip Bank",
+    "url": "https://www.phillipbank.com.kh/"
+  },
+  {
+    "cc": "kh",
+    "countryName": "Cambodia",
+    "lender": "Vattanac Bank",
+    "url": "https://www.vattanacbank.com/"
+  },
+  {
+    "cc": "kh",
+    "countryName": "Cambodia",
+    "lender": "CIMB Bank Cambodia",
+    "url": "https://www.cimbbank.com.kh/"
+  },
+  {
+    "cc": "kh",
+    "countryName": "Cambodia",
+    "lender": "Chip Mong Bank",
+    "url": "https://www.chipmongbank.com/"
+  },
+  {
+    "cc": "kh",
+    "countryName": "Cambodia",
+    "lender": "RHB Bank Cambodia",
+    "url": "https://www.rhbgroup.com.kh/"
+  },
+  {
+    "cc": "kh",
+    "countryName": "Cambodia",
+    "lender": "BRED Bank Cambodia",
+    "url": "https://www.bredcambodia.com/"
+  },
+  {
+    "cc": "kh",
+    "countryName": "Cambodia",
+    "lender": "Cathay United Bank Cambodia",
+    "url": "https://www.cathaybk.com.kh/"
+  },
+  {
+    "cc": "kn",
+    "countryName": "Saint Kitts and Nevis",
+    "lender": "Republic Bank (EC) - St. Kitts & Nevis",
+    "url": "https://www.republicbankstkitts.com/personal/mortgages"
+  },
+  {
+    "cc": "kn",
+    "countryName": "Saint Kitts and Nevis",
+    "lender": "CIBC Caribbean (St. Kitts)",
+    "url": "https://www.cibccaribbean.com/personal-banking/mortgages/buying-a-home"
+  },
+  {
+    "cc": "kn",
+    "countryName": "Saint Kitts and Nevis",
+    "lender": "Bank of Nevis",
+    "url": "https://www.thebankofnevis.com/"
+  },
+  {
+    "cc": "kr",
+    "countryName": "South Korea",
+    "lender": "Korea Housing Finance Corp (HF)",
+    "url": "http://www.hf.go.kr/ko/sub01/sub01_01_04.do"
+  },
+  {
+    "cc": "kw",
+    "countryName": "Kuwait",
+    "lender": "Kuwait Finance House (KFH)",
+    "url": "https://www.kfh.com/en/home/Personal/Financing/Housing-Finance.html"
+  },
+  {
+    "cc": "kw",
+    "countryName": "Kuwait",
+    "lender": "Boubyan Bank",
+    "url": "https://boubyan.bankboubyan.com/en/personal/financing/housing-finance/"
+  },
+  {
+    "cc": "kw",
+    "countryName": "Kuwait",
+    "lender": "Gulf Bank",
+    "url": "https://www.e-gulfbank.com/en/personal/loans/housing-loan"
+  },
+  {
+    "cc": "kw",
+    "countryName": "Kuwait",
+    "lender": "Burgan Bank",
+    "url": "https://www.burgan.com/en/personal/loans/housing-loan"
+  },
+  {
+    "cc": "kw",
+    "countryName": "Kuwait",
+    "lender": "Commercial Bank of Kuwait (Al-Tijari)",
+    "url": "https://www.cbk.com/Personal/Loans/Housing-Loan"
+  },
+  {
+    "cc": "kw",
+    "countryName": "Kuwait",
+    "lender": "Al Ahli Bank of Kuwait (ABK)",
+    "url": "https://abk.eahli.com/abk/loans.aspx"
+  },
+  {
+    "cc": "kw",
+    "countryName": "Kuwait",
+    "lender": "Warba Bank",
+    "url": "https://www.warbabank.com/en/personal/financing/housing-finance"
+  },
+  {
+    "cc": "kw",
+    "countryName": "Kuwait",
+    "lender": "Kuwait International Bank (KIB)",
+    "url": "https://www.kib.com.kw/en/personal/financing/housing-finance"
+  },
+  {
+    "cc": "ky",
+    "countryName": "Cayman Islands",
+    "lender": "Cayman National Bank",
+    "url": "https://www.caymannational.com/personal/lending/mortgages"
+  },
+  {
+    "cc": "ky",
+    "countryName": "Cayman Islands",
+    "lender": "Butterfield (Cayman Islands)",
+    "url": "https://www.butterfieldgroup.ky/personal-lending/home-loans/"
+  },
+  {
+    "cc": "ky",
+    "countryName": "Cayman Islands",
+    "lender": "CIBC Caribbean (Cayman Islands)",
+    "url": "https://www.cibccaribbean.com/personal-banking/mortgages/buying-a-home"
+  },
+  {
+    "cc": "ky",
+    "countryName": "Cayman Islands",
+    "lender": "Proven Bank (Cayman)",
+    "url": "https://www.provenbank.com/service/loans-financing/mortgage/"
+  },
+  {
+    "cc": "kz",
+    "countryName": "Kazakhstan",
+    "lender": "Freedom Bank Kazakhstan",
+    "url": "https://bankffin.kz/"
+  },
+  {
+    "cc": "kz",
+    "countryName": "Kazakhstan",
+    "lender": "Altyn Bank",
+    "url": "https://altynbank.kz/"
+  },
+  {
+    "cc": "kz",
+    "countryName": "Kazakhstan",
+    "lender": "Bank RBK",
+    "url": "https://www.bankrbk.kz/"
+  },
+  {
+    "cc": "kz",
+    "countryName": "Kazakhstan",
+    "lender": "Eurasian Bank",
+    "url": "https://eubank.kz/"
+  },
+  {
+    "cc": "kz",
+    "countryName": "Kazakhstan",
+    "lender": "Bereke Bank",
+    "url": "https://berekebank.kz/"
+  },
+  {
+    "cc": "kz",
+    "countryName": "Kazakhstan",
+    "lender": "Nurbank",
+    "url": "https://www.nurbank.kz/"
+  },
+  {
+    "cc": "la",
+    "countryName": "Laos",
+    "lender": "Lao Development Bank",
+    "url": "https://www.ldblao.la/"
+  },
+  {
+    "cc": "la",
+    "countryName": "Laos",
+    "lender": "Agricultural Promotion Bank",
+    "url": "https://www.apb.com.la/"
+  },
+  {
+    "cc": "la",
+    "countryName": "Laos",
+    "lender": "Joint Development Bank",
+    "url": "https://www.jdbbank.com.la/"
+  },
+  {
+    "cc": "la",
+    "countryName": "Laos",
+    "lender": "Phongsavanh Bank",
+    "url": "https://www.phongsavanhbank.com/"
+  },
+  {
+    "cc": "la",
+    "countryName": "Laos",
+    "lender": "ST Bank",
+    "url": "https://www.stbanklaos.la/"
+  },
+  {
+    "cc": "lc",
+    "countryName": "Saint Lucia",
+    "lender": "Bank of Saint Lucia",
+    "url": "https://www.bankofsaintlucia.com/services/mortgage-loans"
+  },
+  {
+    "cc": "lc",
+    "countryName": "Saint Lucia",
+    "lender": "1st National Bank St. Lucia",
+    "url": "https://1stnationalbankonline.com/"
+  },
+  {
+    "cc": "lc",
+    "countryName": "Saint Lucia",
+    "lender": "Republic Bank (EC) - Saint Lucia",
+    "url": "https://www.republicbankstlucia.com/personal/mortgages"
+  },
+  {
+    "cc": "lc",
+    "countryName": "Saint Lucia",
+    "lender": "Saint Lucia Development Bank",
+    "url": "https://www.sldb.lc/housing-mortgage-loans"
+  },
+  {
+    "cc": "lc",
+    "countryName": "Saint Lucia",
+    "lender": "CIBC Caribbean (Saint Lucia)",
+    "url": "https://www.cibccaribbean.com/personal-banking/mortgages/buying-a-home"
+  },
+  {
+    "cc": "li",
+    "countryName": "Liechtenstein",
+    "lender": "Liechtensteinische Landesbank (LLB)",
+    "url": "https://llb.li/de/private/finanzieren/wohnbau/hypotheken"
+  },
+  {
+    "cc": "li",
+    "countryName": "Liechtenstein",
+    "lender": "LGT Bank",
+    "url": "https://www.lgt.li/de/privatpersonen/finanzieren/hypotheken"
+  },
+  {
+    "cc": "li",
+    "countryName": "Liechtenstein",
+    "lender": "VP Bank",
+    "url": "https://www.vpbank.com/de-ch/private-banking/finanzierung/hypotheken-immobilienfinanzierungen/festsatzhypothek"
+  },
+  {
+    "cc": "li",
+    "countryName": "Liechtenstein",
+    "lender": "Sigma Bank",
+    "url": "https://www.sigmabank.com/"
+  },
+  {
+    "cc": "li",
+    "countryName": "Liechtenstein",
+    "lender": "Bank Frick",
+    "url": "https://www.bankfrick.li/"
+  },
+  {
+    "cc": "lk",
+    "countryName": "Sri Lanka",
+    "lender": "Commercial Bank of Ceylon",
+    "url": "https://www.combank.lk/personal-banking/loans/home-loans"
+  },
+  {
+    "cc": "lk",
+    "countryName": "Sri Lanka",
+    "lender": "Hatton National Bank",
+    "url": "https://www.hnb.net/personal/loans/housing-loans"
+  },
+  {
+    "cc": "lk",
+    "countryName": "Sri Lanka",
+    "lender": "Sampath Bank",
+    "url": "https://www.sampath.lk/personal-banking/loans/housing-loans"
+  },
+  {
+    "cc": "lk",
+    "countryName": "Sri Lanka",
+    "lender": "DFCC Bank",
+    "url": "https://www.dfcc.lk/personal/loans/home-loans"
+  },
+  {
+    "cc": "lk",
+    "countryName": "Sri Lanka",
+    "lender": "National Development Bank (NDB)",
+    "url": "https://www.ndbbank.com/personal/loans/housing-loans"
+  },
+  {
+    "cc": "lk",
+    "countryName": "Sri Lanka",
+    "lender": "National Savings Bank",
+    "url": "https://www.nsb.lk/personal/loans/housing-loan/"
+  },
+  {
+    "cc": "lk",
+    "countryName": "Sri Lanka",
+    "lender": "People's Bank",
+    "url": "https://www.peoplesbank.lk/personal-banking/loans/housing-loans/"
+  },
+  {
+    "cc": "lk",
+    "countryName": "Sri Lanka",
+    "lender": "HDFC Bank Sri Lanka",
+    "url": "https://www.hdfc.lk/"
+  },
+  {
+    "cc": "lk",
+    "countryName": "Sri Lanka",
+    "lender": "State Mortgage & Investment Bank (SMIB)",
+    "url": "https://www.smib.lk/"
+  },
+  {
+    "cc": "lt",
+    "countryName": "Lithuania",
+    "lender": "SEB Lithuania",
+    "url": "https://www.seb.lt/privatiems/kreditai/busto-kreditas/bustui-pirkti-arba-statyti"
+  },
+  {
+    "cc": "lt",
+    "countryName": "Lithuania",
+    "lender": "Luminor Lithuania",
+    "url": "https://www.luminor.lt/lt/node/9153"
+  },
+  {
+    "cc": "lt",
+    "countryName": "Lithuania",
+    "lender": "Artea (Šiaulių bankas)",
+    "url": "https://www.artea.lt/lt/privatiems/paskolos-lizingas/busto-paskolos/busto-paskola"
+  },
+  {
+    "cc": "lt",
+    "countryName": "Lithuania",
+    "lender": "Bigbank Lithuania",
+    "url": "https://www.bigbank.lt/paskola-bustui/"
+  },
+  {
+    "cc": "lt",
+    "countryName": "Lithuania",
+    "lender": "Urbo Bankas",
+    "url": "https://www.urbo.lt/lt/privatiems/paskolos/busto-paskola"
+  },
+  {
+    "cc": "lu",
+    "countryName": "Luxembourg",
+    "lender": "BGL BNP Paribas",
+    "url": "https://www.bgl.lu/fr/particuliers/prets-et-credits.html"
+  },
+  {
+    "cc": "lu",
+    "countryName": "Luxembourg",
+    "lender": "BIL (Banque Internationale à Luxembourg)",
+    "url": "https://www.bil.com/fr/particuliers/financements/pret-immobilier/Pages/index.aspx"
+  },
+  {
+    "cc": "lu",
+    "countryName": "Luxembourg",
+    "lender": "Banque Raiffeisen Luxembourg",
+    "url": "https://www.raiffeisen.lu/fr/faq-pret-immobilier"
+  },
+  {
+    "cc": "lu",
+    "countryName": "Luxembourg",
+    "lender": "ING Luxembourg",
+    "url": "https://www.ing.lu/webing/content/siteing/fr/Individuals/our-products/loans/home-loan.html"
+  },
+  {
+    "cc": "lu",
+    "countryName": "Luxembourg",
+    "lender": "Banque BCP Luxembourg",
+    "url": "https://www.banquebcp.lu/"
+  },
+  {
+    "cc": "lu",
+    "countryName": "Luxembourg",
+    "lender": "BHW Bausparkasse Luxembourg",
+    "url": "https://www.bhw.lu/"
+  },
+  {
+    "cc": "lu",
+    "countryName": "Luxembourg",
+    "lender": "Wüstenrot Luxembourg",
+    "url": "https://www.wuestenrot.lu/"
+  },
+  {
+    "cc": "lv",
+    "countryName": "Latvia",
+    "lender": "SEB Latvia",
+    "url": "https://www.seb.lv/privatpersonam/krediti/majokla-kredits/majokla-iegade-buvnieciba"
+  },
+  {
+    "cc": "lv",
+    "countryName": "Latvia",
+    "lender": "Luminor Latvia",
+    "url": "https://www.luminor.lv/lv/privatpersonam/hipotekarais-kredits"
+  },
+  {
+    "cc": "lv",
+    "countryName": "Latvia",
+    "lender": "Bigbank Latvia",
+    "url": "https://www.bigbank.lv/majokla-kredits/"
+  },
+  {
+    "cc": "lv",
+    "countryName": "Latvia",
+    "lender": "BluOr Bank",
+    "url": "https://www.bluorbank.lv/lv/privatpersonam/krediti/hipotekarais-kredits"
+  },
+  {
+    "cc": "lv",
+    "countryName": "Latvia",
+    "lender": "Indexo Banka",
+    "url": "https://indexo.lv/banka/hipotekarais-kredits/"
+  },
+  {
+    "cc": "ma",
+    "countryName": "Morocco",
+    "lender": "Attijariwafa Bank",
+    "url": "https://www.attijariwafabank.com/"
+  },
+  {
+    "cc": "ma",
+    "countryName": "Morocco",
+    "lender": "Banque Populaire (BCP)",
+    "url": "https://www.gbp.ma/"
+  },
+  {
+    "cc": "ma",
+    "countryName": "Morocco",
+    "lender": "CIH Bank",
+    "url": "https://www.cihbank.ma/credit-immobilier/fr/"
+  },
+  {
+    "cc": "ma",
+    "countryName": "Morocco",
+    "lender": "Crédit du Maroc",
+    "url": "https://immobilier.creditdumaroc.ma/fr/offre-du-moment"
+  },
+  {
+    "cc": "ma",
+    "countryName": "Morocco",
+    "lender": "BMCI",
+    "url": "https://www.bmci.ma/"
+  },
+  {
+    "cc": "ma",
+    "countryName": "Morocco",
+    "lender": "Saham Bank (ex-Société Générale Maroc)",
+    "url": "https://www.sahambank.com/"
+  },
+  {
+    "cc": "ma",
+    "countryName": "Morocco",
+    "lender": "Crédit Agricole du Maroc",
+    "url": "https://www.creditagricole.ma/"
+  },
+  {
+    "cc": "ma",
+    "countryName": "Morocco",
+    "lender": "Bank Assafa (Participative / Islamic)",
+    "url": "https://www.bankassafa.com/"
+  },
+  {
+    "cc": "ma",
+    "countryName": "Morocco",
+    "lender": "Umnia Bank (Participative / Islamic)",
+    "url": "https://www.umniabank.ma/"
+  },
+  {
+    "cc": "mc",
+    "countryName": "Monaco",
+    "lender": "CFM Indosuez Wealth Management",
+    "url": "https://www.cfm-indosuez.mc/"
+  },
+  {
+    "cc": "mc",
+    "countryName": "Monaco",
+    "lender": "CMB Monaco",
+    "url": "https://www.cmb.mc/produits-et-services/credit"
+  },
+  {
+    "cc": "mc",
+    "countryName": "Monaco",
+    "lender": "Société Générale Private Banking Monaco",
+    "url": "https://www.privatebanking.societegenerale.mc/"
+  },
+  {
+    "cc": "mc",
+    "countryName": "Monaco",
+    "lender": "Banque Populaire Méditerranée Monaco",
+    "url": "https://www.banquepopulaire.fr/mediterranee/"
+  },
+  {
+    "cc": "mc",
+    "countryName": "Monaco",
+    "lender": "Crédit Foncier de Monaco / Edmond de Rothschild Monaco",
+    "url": "https://www.edmond-de-rothschild.com/en/monaco"
+  },
+  {
+    "cc": "md",
+    "countryName": "Moldova",
+    "lender": "Moldindconbank",
+    "url": "https://www.micb.md/credite-imobiliare/"
+  },
+  {
+    "cc": "md",
+    "countryName": "Moldova",
+    "lender": "Victoriabank",
+    "url": "https://www.victoriabank.md/credite/imobiliar-rata-flotanta"
+  },
+  {
+    "cc": "md",
+    "countryName": "Moldova",
+    "lender": "OTP Bank Moldova",
+    "url": "https://otpbank.md/persoane-fizice/credite/credit-ipotecar"
+  },
+  {
+    "cc": "md",
+    "countryName": "Moldova",
+    "lender": "Eximbank Moldova",
+    "url": "https://eximbank.md/en/credit-ipotecare"
+  },
+  {
+    "cc": "md",
+    "countryName": "Moldova",
+    "lender": "ProCredit Bank Moldova",
+    "url": "https://procreditbank.md/en/credit_ipotecar"
+  },
+  {
+    "cc": "md",
+    "countryName": "Moldova",
+    "lender": "Energbank",
+    "url": "https://energbank.com/"
+  },
+  {
+    "cc": "md",
+    "countryName": "Moldova",
+    "lender": "Moldova-Agroindbank / EuroCreditBank",
+    "url": "https://www.ecb.md/"
+  },
+  {
+    "cc": "me",
+    "countryName": "Montenegro",
+    "lender": "Prva Banka Crne Gore",
+    "url": "https://www.prvabankacg.com/"
+  },
+  {
+    "cc": "me",
+    "countryName": "Montenegro",
+    "lender": "Addiko Bank Montenegro",
+    "url": "https://www.addiko.me/"
+  },
+  {
+    "cc": "me",
+    "countryName": "Montenegro",
+    "lender": "Universal Capital Bank",
+    "url": "https://www.ucbank.me/"
+  },
+  {
+    "cc": "me",
+    "countryName": "Montenegro",
+    "lender": "Adriatic Bank Montenegro",
+    "url": "https://www.adriaticbank.com/"
+  },
+  {
+    "cc": "mk",
+    "countryName": "North Macedonia",
+    "lender": "Komercijalna Banka",
+    "url": "https://www.kb.com.mk/stanben.nspx"
+  },
+  {
+    "cc": "mk",
+    "countryName": "North Macedonia",
+    "lender": "UNI Banka",
+    "url": "https://www.unibank.mk/"
+  },
+  {
+    "cc": "mk",
+    "countryName": "North Macedonia",
+    "lender": "Silk Road Bank",
+    "url": "https://www.silkroadbank.com.mk/"
+  },
+  {
+    "cc": "mk",
+    "countryName": "North Macedonia",
+    "lender": "TTK Banka",
+    "url": "https://www.ttk.com.mk/"
+  },
+  {
+    "cc": "mk",
+    "countryName": "North Macedonia",
+    "lender": "Centralna Kooperativna Banka",
+    "url": "https://www.ccbank.mk/"
+  },
+  {
+    "cc": "mn",
+    "countryName": "Mongolia",
+    "lender": "Khan Bank",
+    "url": "https://www.khanbank.com/en/personal/product/377"
+  },
+  {
+    "cc": "mn",
+    "countryName": "Mongolia",
+    "lender": "State Bank",
+    "url": "https://www.statebank.mn/en"
+  },
+  {
+    "cc": "mn",
+    "countryName": "Mongolia",
+    "lender": "XacBank",
+    "url": "https://www.xacbank.mn/en/personal"
+  },
+  {
+    "cc": "mn",
+    "countryName": "Mongolia",
+    "lender": "Capitron Bank",
+    "url": "https://www.capitronbank.mn/en"
+  },
+  {
+    "cc": "mn",
+    "countryName": "Mongolia",
+    "lender": "Bogd Bank",
+    "url": "https://www.bogdbank.com/en"
+  },
+  {
+    "cc": "mn",
+    "countryName": "Mongolia",
+    "lender": "TransBank",
+    "url": "https://www.transbank.mn/"
+  },
+  {
+    "cc": "mo",
+    "countryName": "Macau",
+    "lender": "Bank of China Macau",
+    "url": "https://www.bankofchina.com/mo/"
+  },
+  {
+    "cc": "mo",
+    "countryName": "Macau",
+    "lender": "ICBC (Macau)",
+    "url": "https://www.icbc.com.mo/"
+  },
+  {
+    "cc": "mo",
+    "countryName": "Macau",
+    "lender": "OCBC Macau",
+    "url": "https://www.ocbc.com.mo/"
+  },
+  {
+    "cc": "mo",
+    "countryName": "Macau",
+    "lender": "HSBC Macau",
+    "url": "https://www.hsbc.com.mo/loans/products/mortgages/"
+  },
+  {
+    "cc": "mo",
+    "countryName": "Macau",
+    "lender": "BNU — Banco Nacional Ultramarino",
+    "url": "https://www.bnu.com.mo/"
+  },
+  {
+    "cc": "mo",
+    "countryName": "Macau",
+    "lender": "Tai Fung Bank",
+    "url": "https://www.taifungbank.com/"
+  },
+  {
+    "cc": "mq",
+    "countryName": "Martinique",
+    "lender": "Crédit Agricole Mutuel Martinique-Guyane",
+    "url": "https://www.credit-agricole.fr/ca-martinique/particulier/credit/immobilier/credit-immobilier-facilimmo.html"
+  },
+  {
+    "cc": "mq",
+    "countryName": "Martinique",
+    "lender": "BRED Banque Populaire (Martinique)",
+    "url": "https://www.bred.fr/particuliers/credit/financer-logement/prets-immobiliers"
+  },
+  {
+    "cc": "mq",
+    "countryName": "Martinique",
+    "lender": "Caisse d'Épargne CEPAC (Martinique)",
+    "url": "https://www.caisse-epargne.fr/cepac/particuliers/emprunter/credit-immobilier/"
+  },
+  {
+    "cc": "mq",
+    "countryName": "Martinique",
+    "lender": "BNP Paribas Antilles-Guyane (Martinique)",
+    "url": "https://antilles-guyane.mabanque.bnpparibas/fr/emprunter/credits-immobiliers"
+  },
+  {
+    "cc": "mq",
+    "countryName": "Martinique",
+    "lender": "La Banque Postale (Martinique)",
+    "url": "https://www.labanquepostale.fr/particulier/emprunter/credit-immobilier.html"
+  },
+  {
+    "cc": "ms",
+    "countryName": "Montserrat",
+    "lender": "Montserrat Building Society",
+    "url": "https://www.mbs.ms/"
+  },
+  {
+    "cc": "mt",
+    "countryName": "Malta",
+    "lender": "Bank of Valletta (BOV)",
+    "url": "https://www.bov.com/personal/home-loans"
+  },
+  {
+    "cc": "mt",
+    "countryName": "Malta",
+    "lender": "MeDirect Bank Malta",
+    "url": "https://www.medirect.com.mt/home-loans/"
+  },
+  {
+    "cc": "mt",
+    "countryName": "Malta",
+    "lender": "Lombard Bank Malta",
+    "url": "https://www.lombardmalta.com/en/home-loans"
+  },
+  {
+    "cc": "mt",
+    "countryName": "Malta",
+    "lender": "FCM Bank",
+    "url": "https://www.fcmbank.com.mt/"
+  },
+  {
+    "cc": "mu",
+    "countryName": "Mauritius",
+    "lender": "MauBank",
+    "url": "https://www.maubank.mu/personal/loans/home-loan"
+  },
+  {
+    "cc": "mu",
+    "countryName": "Mauritius",
+    "lender": "Absa Bank (Mauritius)",
+    "url": "https://www.absa.mu/"
+  },
+  {
+    "cc": "mu",
+    "countryName": "Mauritius",
+    "lender": "ABC Banking Corporation",
+    "url": "https://www.abcbanking.mu/"
+  },
+  {
+    "cc": "mu",
+    "countryName": "Mauritius",
+    "lender": "AfrAsia Bank",
+    "url": "https://www.afrasiabank.com/en/personal/loans"
+  },
+  {
+    "cc": "mu",
+    "countryName": "Mauritius",
+    "lender": "Bank One",
+    "url": "https://www.bankone.mu/"
+  },
+  {
+    "cc": "mx",
+    "countryName": "Mexico",
+    "lender": "BanBajío",
+    "url": "https://www.bb.com.mx/cs/BanBajio/home/Consulta-de-Costos-y-Comisiones-de-Nuestros-Productos/credito-Hipotecario.pdf"
+  },
+  {
+    "cc": "mx",
+    "countryName": "Mexico",
+    "lender": "Infonavit",
+    "url": "https://portalmx.infonavit.org.mx/"
+  },
+  {
+    "cc": "mx",
+    "countryName": "Mexico",
+    "lender": "Banco Sabadell México",
+    "url": "https://www.sabadell.mx/"
+  },
+  {
+    "cc": "my",
+    "countryName": "Malaysia",
+    "lender": "Public Bank",
+    "url": "https://www.pbebank.com/rates-charges/standardised-base-rate-sbr-base-rate-br-and-base-lending-rate-blr/"
+  },
+  {
+    "cc": "my",
+    "countryName": "Malaysia",
+    "lender": "RHB Bank",
+    "url": "https://www.rhbgroup.com/personal/loans/home-loan/index.html"
+  },
+  {
+    "cc": "my",
+    "countryName": "Malaysia",
+    "lender": "Bank Islam Malaysia",
+    "url": "https://www.bankislam.com/personal-banking/financing/home-financing-i/"
+  },
+  {
+    "cc": "my",
+    "countryName": "Malaysia",
+    "lender": "OCBC Malaysia",
+    "url": "https://www.ocbc.com.my/personal-banking/loans/home-loan.html"
+  },
+  {
+    "cc": "my",
+    "countryName": "Malaysia",
+    "lender": "HSBC Malaysia",
+    "url": "https://www.hsbc.com.my/mortgages/"
+  },
+  {
+    "cc": "my",
+    "countryName": "Malaysia",
+    "lender": "Standard Chartered Malaysia",
+    "url": "https://www.sc.com/my/borrow/mortgages/"
+  },
+  {
+    "cc": "my",
+    "countryName": "Malaysia",
+    "lender": "Alliance Bank",
+    "url": "https://www.alliancebank.com.my/personal/loans/home-loans.aspx"
+  },
+  {
+    "cc": "na",
+    "countryName": "Namibia",
+    "lender": "Nedbank Namibia",
+    "url": "https://www.nedbank.com.na/personal/borrow/home-loans.html"
+  },
+  {
+    "cc": "na",
+    "countryName": "Namibia",
+    "lender": "Letshego Bank Namibia",
+    "url": "https://www.letshego.com/namibia"
+  },
+  {
+    "cc": "ng",
+    "countryName": "Nigeria",
+    "lender": "Access Bank",
+    "url": "https://www.accessbankplc.com/personal/loans/mortgage"
+  },
+  {
+    "cc": "ng",
+    "countryName": "Nigeria",
+    "lender": "Zenith Bank",
+    "url": "https://www.zenithbank.com/personal-banking/loans/mortgage/"
+  },
+  {
+    "cc": "ng",
+    "countryName": "Nigeria",
+    "lender": "Guaranty Trust Bank (GTBank)",
+    "url": "https://www.gtbank.com/personal-banking/loans/mortgage"
+  },
+  {
+    "cc": "ng",
+    "countryName": "Nigeria",
+    "lender": "Fidelity Bank",
+    "url": "https://www.fidelitybank.ng/mortgage/"
+  },
+  {
+    "cc": "ng",
+    "countryName": "Nigeria",
+    "lender": "Abbey Mortgage Bank",
+    "url": "https://abbeybank.com/"
+  },
+  {
+    "cc": "ng",
+    "countryName": "Nigeria",
+    "lender": "FirstTrust Mortgage Bank",
+    "url": "https://firsttrustmortgagebank.com/"
+  },
+  {
+    "cc": "ng",
+    "countryName": "Nigeria",
+    "lender": "Federal Mortgage Bank of Nigeria (FMBN, NHF)",
+    "url": "https://fmbn.gov.ng/"
+  },
+  {
+    "cc": "nl",
+    "countryName": "Netherlands",
+    "lender": "Aegon",
+    "url": "https://www.aegon.nl/particulier/hypotheek/hypotheekrente"
+  },
+  {
+    "cc": "nl",
+    "countryName": "Netherlands",
+    "lender": "Triodos Bank",
+    "url": "https://www.triodos.nl/hypotheek"
+  },
+  {
+    "cc": "nl",
+    "countryName": "Netherlands",
+    "lender": "BLG Wonen",
+    "url": "https://www.blgwonen.nl/hypotheek/actuele-hypotheekrente.html"
+  },
+  {
+    "cc": "nl",
+    "countryName": "Netherlands",
+    "lender": "RegioBank",
+    "url": "https://www.regiobank.nl/hypotheken/hypotheekrente.html"
+  },
+  {
+    "cc": "no",
+    "countryName": "Norway",
+    "lender": "Danske Bank Norge",
+    "url": "https://danskebank.no/privat/produkter/lan/boliglan"
+  },
+  {
+    "cc": "no",
+    "countryName": "Norway",
+    "lender": "SpareBank 1 Østlandet",
+    "url": "https://www.sparebank1.no/nb/ostlandet/privat/lan/boliglan.html"
+  },
+  {
+    "cc": "no",
+    "countryName": "Norway",
+    "lender": "Himla Banktjenester",
+    "url": "https://www.himla.no/boliglan/"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Global IME Bank",
+    "url": "https://www.globalimebank.com/interest-rates"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Nabil Bank",
+    "url": "https://www.nabilbank.com/individual/interest-rate"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Everest Bank",
+    "url": "https://www.everestbankltd.com/interest-rates"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Citizens Bank International",
+    "url": "https://www.ctznbank.com/interest-rates"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "NIC Asia Bank",
+    "url": "https://www.nicasiabank.com/interest-rate"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Himalayan Bank",
+    "url": "https://www.himalayanbank.com/en/interest-rates"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Kumari Bank",
+    "url": "https://www.kumaribank.com/interest-rates"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "NMB Bank Nepal",
+    "url": "https://www.nmb.com.np/interest-rates"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Nepal Investment Mega Bank",
+    "url": "https://www.nimb.com.np/interest-rates"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Prabhu Bank",
+    "url": "https://www.prabhubank.com/interest-rates"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Prime Commercial Bank",
+    "url": "https://www.primebank.com.np/interest-rates"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Sanima Bank",
+    "url": "https://www.sanimabank.com/interest-rates"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Siddhartha Bank",
+    "url": "https://www.siddharthabank.com/interest-rates"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Rastriya Banijya Bank",
+    "url": "https://www.rbb.com.np/interest-rates"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Agricultural Development Bank",
+    "url": "https://www.adbl.gov.np/interest-rates"
+  },
+  {
+    "cc": "np",
+    "countryName": "Nepal",
+    "lender": "Standard Chartered Bank Nepal",
+    "url": "https://www.sc.com/np/interest-rates/"
+  },
+  {
+    "cc": "om",
+    "countryName": "Oman",
+    "lender": "Bank Dhofar",
+    "url": "https://www.bankdhofar.com/loans/housing-loan"
+  },
+  {
+    "cc": "om",
+    "countryName": "Oman",
+    "lender": "National Bank of Oman (NBO)",
+    "url": "https://nbo.om/en/Pages/Personal-Banking/Products/Loans/Iskan-Home-Financing-Program.aspx"
+  },
+  {
+    "cc": "om",
+    "countryName": "Oman",
+    "lender": "Sohar International",
+    "url": "https://www.soharinternational.com/personal/loans/housing-loan"
+  },
+  {
+    "cc": "om",
+    "countryName": "Oman",
+    "lender": "Oman Arab Bank",
+    "url": "https://www.oman-arabbank.com/personal-banking/loans/housing-loan/"
+  },
+  {
+    "cc": "om",
+    "countryName": "Oman",
+    "lender": "Ahli Bank Oman",
+    "url": "https://ahlibank.om/en/personal-banking/loans/home-loan"
+  },
+  {
+    "cc": "om",
+    "countryName": "Oman",
+    "lender": "Bank Nizwa",
+    "url": "https://www.banknizwa.om/personal-banking/financing/property-finance/"
+  },
+  {
+    "cc": "om",
+    "countryName": "Oman",
+    "lender": "Alizz Islamic Bank",
+    "url": "https://alizzislamic.com/personal-banking/financing/home-finance"
+  },
+  {
+    "cc": "om",
+    "countryName": "Oman",
+    "lender": "Meethaq Islamic Banking",
+    "url": "https://www.meethaq.om/en/financing/Pages/home-finance.aspx"
+  },
+  {
+    "cc": "pa",
+    "countryName": "Panama",
+    "lender": "Banco General",
+    "url": "https://www.bgeneral.com/personas/prestamos/hipotecario/"
+  },
+  {
+    "cc": "pa",
+    "countryName": "Panama",
+    "lender": "Banistmo",
+    "url": "https://www.banistmo.com/personas/prestamos/hipotecario"
+  },
+  {
+    "cc": "pa",
+    "countryName": "Panama",
+    "lender": "BAC Credomatic Panamá",
+    "url": "https://www.baccredomatic.com/es-pa"
+  },
+  {
+    "cc": "pa",
+    "countryName": "Panama",
+    "lender": "Global Bank",
+    "url": "https://www.globalbank.com.pa/"
+  },
+  {
+    "cc": "pa",
+    "countryName": "Panama",
+    "lender": "Caja de Ahorros",
+    "url": "https://www.cajadeahorros.com.pa/"
+  },
+  {
+    "cc": "pa",
+    "countryName": "Panama",
+    "lender": "Banco Nacional de Panamá",
+    "url": "https://www.banconal.com.pa/"
+  },
+  {
+    "cc": "pa",
+    "countryName": "Panama",
+    "lender": "La Hipotecaria",
+    "url": "https://www.lahipotecaria.com/"
+  },
+  {
+    "cc": "pa",
+    "countryName": "Panama",
+    "lender": "Metrobank",
+    "url": "https://www.metrobanksa.com/"
+  },
+  {
+    "cc": "pa",
+    "countryName": "Panama",
+    "lender": "Banesco Panamá",
+    "url": "https://www.banesco.com.pa/"
+  },
+  {
+    "cc": "pa",
+    "countryName": "Panama",
+    "lender": "Credicorp Bank",
+    "url": "https://www.credicorpbank.com/"
+  },
+  {
+    "cc": "pe",
+    "countryName": "Peru",
+    "lender": "Banco de Crédito del Perú (BCP)",
+    "url": "https://www.viabcp.com/creditos/credito-hipotecario"
+  },
+  {
+    "cc": "pe",
+    "countryName": "Peru",
+    "lender": "BBVA Perú",
+    "url": "https://www.bbva.pe/personas/productos/prestamos/credito-hipotecario.html"
+  },
+  {
+    "cc": "pe",
+    "countryName": "Peru",
+    "lender": "Interbank",
+    "url": "https://interbank.pe/prestamos/credito-hipotecario"
+  },
+  {
+    "cc": "pe",
+    "countryName": "Peru",
+    "lender": "Scotiabank Perú",
+    "url": "https://www.scotiabank.com.pe/Personas/Prestamos/credito-hipotecario"
+  },
+  {
+    "cc": "pe",
+    "countryName": "Peru",
+    "lender": "BanBif",
+    "url": "https://www.banbif.com.pe/"
+  },
+  {
+    "cc": "pe",
+    "countryName": "Peru",
+    "lender": "Banco Pichincha Perú",
+    "url": "https://www.pichincha.pe/personas/tasas-tarifas"
+  },
+  {
+    "cc": "pe",
+    "countryName": "Peru",
+    "lender": "MiBanco",
+    "url": "https://www.mibanco.com.pe/"
+  },
+  {
+    "cc": "pg",
+    "countryName": "Papua New Guinea",
+    "lender": "Kina Bank",
+    "url": "https://www.kinabank.com.pg/"
+  },
+  {
+    "cc": "ph",
+    "countryName": "Philippines",
+    "lender": "Pag-IBIG Fund",
+    "url": "https://www.pagibigfund.gov.ph/Availmentofnewloan.html"
+  },
+  {
+    "cc": "ph",
+    "countryName": "Philippines",
+    "lender": "Security Bank",
+    "url": "https://www.securitybank.com/personal/loans/home-loan/"
+  },
+  {
+    "cc": "ph",
+    "countryName": "Philippines",
+    "lender": "RCBC",
+    "url": "https://www.rcbc.com/home-loans"
+  },
+  {
+    "cc": "ph",
+    "countryName": "Philippines",
+    "lender": "UnionBank of the Philippines",
+    "url": "https://www.unionbankph.com/loans/home-loan"
+  },
+  {
+    "cc": "ph",
+    "countryName": "Philippines",
+    "lender": "PNB (Philippine National Bank)",
+    "url": "https://www.pnb.com.ph/index.php/housing-loan"
+  },
+  {
+    "cc": "ph",
+    "countryName": "Philippines",
+    "lender": "China Bank (Chinabank)",
+    "url": "https://www.chinabank.ph/personal-loans-homeplus"
+  },
+  {
+    "cc": "ph",
+    "countryName": "Philippines",
+    "lender": "PSBank",
+    "url": "https://www.psbank.com.ph/personal/loans/home-loan/"
+  },
+  {
+    "cc": "pk",
+    "countryName": "Pakistan",
+    "lender": "Meezan Bank",
+    "url": "https://www.meezanbank.com/easy-home/"
+  },
+  {
+    "cc": "pk",
+    "countryName": "Pakistan",
+    "lender": "UBL (United Bank)",
+    "url": "https://www.ubldigital.com/Personal/Loans/UBL-Address-Home-Loan"
+  },
+  {
+    "cc": "pk",
+    "countryName": "Pakistan",
+    "lender": "MCB Bank",
+    "url": "https://www.mcb.com.pk/personal/loans/mcb-home-loan"
+  },
+  {
+    "cc": "pk",
+    "countryName": "Pakistan",
+    "lender": "Bank Alfalah",
+    "url": "https://www.bankalfalah.com/personal-banking/loans/home-finance/"
+  },
+  {
+    "cc": "pk",
+    "countryName": "Pakistan",
+    "lender": "Standard Chartered Pakistan",
+    "url": "https://www.sc.com/pk/borrow/mortgages/"
+  },
+  {
+    "cc": "pk",
+    "countryName": "Pakistan",
+    "lender": "Askari Bank",
+    "url": "https://askaribank.com/personal/consumer-banking-services/askari-home-finance/"
+  },
+  {
+    "cc": "pk",
+    "countryName": "Pakistan",
+    "lender": "Faysal Bank",
+    "url": "https://www.faysalbank.com/en/islamic/personal-banking/financing/faysal-islamic-home-finance/"
+  },
+  {
+    "cc": "pk",
+    "countryName": "Pakistan",
+    "lender": "BankIslami Pakistan",
+    "url": "https://bankislami.com.pk/muskun-home-financing/"
+  },
+  {
+    "cc": "pk",
+    "countryName": "Pakistan",
+    "lender": "HBFC (House Building Finance Company)",
+    "url": "https://www.hbfc.com.pk/"
+  },
+  {
+    "cc": "pl",
+    "countryName": "Poland",
+    "lender": "Citi Handlowy",
+    "url": "https://www.citibank.pl/kredyty/kredyt-hipoteczny/"
+  },
+  {
+    "cc": "pl",
+    "countryName": "Poland",
+    "lender": "BOŚ Bank",
+    "url": "https://www.bosbank.pl/klient-indywidualny/kredyty/kredyt-hipoteczny"
+  },
+  {
+    "cc": "ps",
+    "countryName": "Palestine",
+    "lender": "Bank of Palestine",
+    "url": "https://www.bankofpalestine.com/retail/loans/housing/mortgage-loan"
+  },
+  {
+    "cc": "ps",
+    "countryName": "Palestine",
+    "lender": "The Housing Bank for Trade and Finance - Palestine",
+    "url": "https://hbtf.ps/en/retail/loans/housing-loans"
+  },
+  {
+    "cc": "pt",
+    "countryName": "Portugal",
+    "lender": "Caixa Geral de Depósitos (CGD)",
+    "url": "https://www.cgd.pt/Particulares/Credito/Habitacao/Pages/Credito-Habitacao.aspx"
+  },
+  {
+    "cc": "pt",
+    "countryName": "Portugal",
+    "lender": "EuroBic Abanca",
+    "url": "https://www.eurobic.pt/particulares/credito/credito-habitacao"
+  },
+  {
+    "cc": "py",
+    "countryName": "Paraguay",
+    "lender": "Banco Itaú Paraguay",
+    "url": "https://www.itau.com.py/"
+  },
+  {
+    "cc": "py",
+    "countryName": "Paraguay",
+    "lender": "Sudameris Bank",
+    "url": "https://www.sudameris.com.py/personas/prestamos/vivienda"
+  },
+  {
+    "cc": "py",
+    "countryName": "Paraguay",
+    "lender": "Banco Atlas",
+    "url": "https://www.bancoatlas.com.py/web/reportes"
+  },
+  {
+    "cc": "py",
+    "countryName": "Paraguay",
+    "lender": "Banco Continental",
+    "url": "https://www.bancontinental.com.py/"
+  },
+  {
+    "cc": "py",
+    "countryName": "Paraguay",
+    "lender": "Banco Nacional de Fomento (BNF)",
+    "url": "https://www.bnf.gov.py/"
+  },
+  {
+    "cc": "py",
+    "countryName": "Paraguay",
+    "lender": "ueno bank",
+    "url": "https://www.ueno.com.py/"
+  },
+  {
+    "cc": "qa",
+    "countryName": "Qatar",
+    "lender": "QNB",
+    "url": "https://www.qnb.com/sites/qnb/qnbqatar/page/en/enmortgageloans.html"
+  },
+  {
+    "cc": "qa",
+    "countryName": "Qatar",
+    "lender": "Qatar Islamic Bank (QIB)",
+    "url": "https://www.qib.com.qa/en/personal/financing/type/home-finance"
+  },
+  {
+    "cc": "qa",
+    "countryName": "Qatar",
+    "lender": "Masraf Al Rayan",
+    "url": "https://www.alrayan.com/english/personal-banking/finance/home-finance"
+  },
+  {
+    "cc": "qa",
+    "countryName": "Qatar",
+    "lender": "Dukhan Bank",
+    "url": "https://www.dukhanbank.com/personal-banking/finance/home-finance"
+  },
+  {
+    "cc": "qa",
+    "countryName": "Qatar",
+    "lender": "Doha Bank",
+    "url": "https://dohabank.com.qa/personal/loans/housing-loan/"
+  },
+  {
+    "cc": "qa",
+    "countryName": "Qatar",
+    "lender": "Qatar International Islamic Bank (QIIB)",
+    "url": "https://www.qiib.com.qa/Page/Details/125"
+  },
+  {
+    "cc": "qa",
+    "countryName": "Qatar",
+    "lender": "Ahlibank Qatar",
+    "url": "https://www.ahlibank.com.qa/en/personal/loans/home-loan"
+  },
+  {
+    "cc": "qa",
+    "countryName": "Qatar",
+    "lender": "HSBC Qatar",
+    "url": "https://www.hsbc.com.qa/mortgages/"
+  },
+  {
+    "cc": "ro",
+    "countryName": "Romania",
+    "lender": "Garanti BBVA Romania",
+    "url": "https://www.garantibbva.ro/persoane-fizice/credite/credit-ipotecar/"
+  },
+  {
+    "cc": "ro",
+    "countryName": "Romania",
+    "lender": "Exim Banca Românească",
+    "url": "https://www.eximbank.ro/persoane-fizice/credite/credite-imobiliare/"
+  },
+  {
+    "cc": "ro",
+    "countryName": "Romania",
+    "lender": "Vista Bank Romania",
+    "url": "https://www.vistabank.ro/persoane-fizice/credite/credit-ipotecar"
+  },
+  {
+    "cc": "rs",
+    "countryName": "Serbia",
+    "lender": "Banca Intesa",
+    "url": "https://www.bancaintesa.rs/stanovnistvo/stambeni-krediti/stambeni-krediti-kupovina"
+  },
+  {
+    "cc": "rs",
+    "countryName": "Serbia",
+    "lender": "OTP banka Srbija",
+    "url": "https://www.otpbanka.rs/stanovnistvo/stambeni-krediti/"
+  },
+  {
+    "cc": "rs",
+    "countryName": "Serbia",
+    "lender": "Erste Bank Srbija",
+    "url": "https://www.erstebank.rs/sr/Stanovnistvo/Krediti/stambeni-krediti"
+  },
+  {
+    "cc": "rs",
+    "countryName": "Serbia",
+    "lender": "Banka Poštanska štedionica",
+    "url": "https://www.posted.co.rs/krediti/stambeni-krediti.html"
+  },
+  {
+    "cc": "rs",
+    "countryName": "Serbia",
+    "lender": "Addiko Bank Srbija",
+    "url": "https://www.addiko.rs/stanovnistvo/krediti/"
+  },
+  {
+    "cc": "rs",
+    "countryName": "Serbia",
+    "lender": "Alta Banka",
+    "url": "https://www.altabanka.rs/stanovnistvo/krediti/stambeni-krediti/"
+  },
+  {
+    "cc": "rw",
+    "countryName": "Rwanda",
+    "lender": "Bank of Kigali",
+    "url": "https://www.bk.rw/personal/loans/mortgage"
+  },
+  {
+    "cc": "rw",
+    "countryName": "Rwanda",
+    "lender": "BPR Bank Rwanda",
+    "url": "https://www.bpr.rw/"
+  },
+  {
+    "cc": "rw",
+    "countryName": "Rwanda",
+    "lender": "I&M Bank Rwanda",
+    "url": "https://www.imbank.com/rwanda/personal/loans/mortgage"
+  },
+  {
+    "cc": "rw",
+    "countryName": "Rwanda",
+    "lender": "NCBA Bank Rwanda",
+    "url": "https://rw.ncbagroup.com/rw/loan/residential-mortgage/"
+  },
+  {
+    "cc": "rw",
+    "countryName": "Rwanda",
+    "lender": "Equity Bank Rwanda",
+    "url": "https://equitygroupholdings.com/rw/"
+  },
+  {
+    "cc": "rw",
+    "countryName": "Rwanda",
+    "lender": "Cogebanque",
+    "url": "https://www.cogebanque.co.rw/"
+  },
+  {
+    "cc": "rw",
+    "countryName": "Rwanda",
+    "lender": "Development Bank of Rwanda (BRD)",
+    "url": "https://www.brd.rw/"
+  },
+  {
+    "cc": "sa",
+    "countryName": "Saudi Arabia",
+    "lender": "Saudi National Bank (SNB)",
+    "url": "https://www.alahli.com/en-us/personal-banking/finance/real-estate-finance"
+  },
+  {
+    "cc": "sa",
+    "countryName": "Saudi Arabia",
+    "lender": "Riyad Bank",
+    "url": "https://www.riyadbank.com/en/personal-banking/finance/home-finance"
+  },
+  {
+    "cc": "sa",
+    "countryName": "Saudi Arabia",
+    "lender": "Saudi Awwal Bank (SAB)",
+    "url": "https://www.sab.com/en/personal/prices-of-financing-and-savings-products/"
+  },
+  {
+    "cc": "sa",
+    "countryName": "Saudi Arabia",
+    "lender": "Alinma Bank",
+    "url": "https://www.alinma.com/en/personal/financing/real-estate-financing"
+  },
+  {
+    "cc": "sa",
+    "countryName": "Saudi Arabia",
+    "lender": "Arab National Bank (ANB)",
+    "url": "https://anb.com.sa/web/anb/personal-banking/financing/home-finance"
+  },
+  {
+    "cc": "sa",
+    "countryName": "Saudi Arabia",
+    "lender": "Bank AlBilad",
+    "url": "https://www.bankalbilad.com/en/personal/financing/real-estate-financing/Pages/home.aspx"
+  },
+  {
+    "cc": "sa",
+    "countryName": "Saudi Arabia",
+    "lender": "Bank AlJazira",
+    "url": "https://www.bankaljazira.com/en-us/Personal-Banking/Finance/Real-Estate-Finance"
+  },
+  {
+    "cc": "sa",
+    "countryName": "Saudi Arabia",
+    "lender": "Banque Saudi Fransi (BSF)",
+    "url": "https://www.bsf.sa/en/personal/financing/home-finance"
+  },
+  {
+    "cc": "sa",
+    "countryName": "Saudi Arabia",
+    "lender": "Saudi Investment Bank (SAIB)",
+    "url": "https://www.saib.com.sa/en/personal/financing/home-finance"
+  },
+  {
+    "cc": "sa",
+    "countryName": "Saudi Arabia",
+    "lender": "Dar Al Tamleek",
+    "url": "https://www.daraltamleek.com/en/"
+  },
+  {
+    "cc": "sa",
+    "countryName": "Saudi Arabia",
+    "lender": "Bidaya Finance",
+    "url": "https://www.bidaya.com.sa/en/home-finance"
+  },
+  {
+    "cc": "sc",
+    "countryName": "Seychelles",
+    "lender": "Nouvobanq",
+    "url": "https://www.nouvobanq.sc/"
+  },
+  {
+    "cc": "sc",
+    "countryName": "Seychelles",
+    "lender": "Seychelles Commercial Bank",
+    "url": "https://www.scb.sc/"
+  },
+  {
+    "cc": "se",
+    "countryName": "Sweden",
+    "lender": "Bluestep Bank",
+    "url": "https://www.bluestep.se/bolan/bolaneranta/"
+  },
+  {
+    "cc": "si",
+    "countryName": "Slovenia",
+    "lender": "OTP banka Slovenija",
+    "url": "https://www.otpbanka.si/stanovanjski-krediti"
+  },
+  {
+    "cc": "si",
+    "countryName": "Slovenia",
+    "lender": "Sparkasse Slovenija",
+    "url": "https://www.sparkasse.si/sl/prebivalstvo/krediti/stanovanjski-kredit"
+  },
+  {
+    "cc": "si",
+    "countryName": "Slovenia",
+    "lender": "UniCredit Banka Slovenija",
+    "url": "https://www.unicreditbank.si/si/prebivalstvo/pripomocki/informativni-izracuni.html"
+  },
+  {
+    "cc": "si",
+    "countryName": "Slovenia",
+    "lender": "Addiko Bank Slovenija",
+    "url": "https://www.addiko.si/prebivalstvo/krediti/stanovanjski-kredit/"
+  },
+  {
+    "cc": "si",
+    "countryName": "Slovenia",
+    "lender": "Delavska hranilnica",
+    "url": "https://www.delavska-hranilnica.si/osebne-finance/krediti/stanovanjski-kredit"
+  },
+  {
+    "cc": "si",
+    "countryName": "Slovenia",
+    "lender": "Deželna banka Slovenije",
+    "url": "https://www.dbs.si/fizicne-osebe/krediti/stanovanjski-kredit"
+  },
+  {
+    "cc": "sk",
+    "countryName": "Slovakia",
+    "lender": "ČSOB Slovensko",
+    "url": "https://www.csob.sk/ludia/uvery-a-hypoteky/hypoteka"
+  },
+  {
+    "cc": "sk",
+    "countryName": "Slovakia",
+    "lender": "365.bank",
+    "url": "https://365.bank/produkty/hypoteka"
+  },
+  {
+    "cc": "sm",
+    "countryName": "San Marino",
+    "lender": "Cassa di Risparmio della Repubblica di San Marino (CARISP)",
+    "url": "https://www.carisp.sm/prodotti/mutui-e-finanziamenti/mutuo-prima-casa/"
+  },
+  {
+    "cc": "sm",
+    "countryName": "San Marino",
+    "lender": "Banca Agricola Commerciale (BAC)",
+    "url": "https://www.bac.sm/privati-mutui/"
+  },
+  {
+    "cc": "sm",
+    "countryName": "San Marino",
+    "lender": "Banca di San Marino (BSM)",
+    "url": "https://www.bsm.sm/finanziamenti/"
+  },
+  {
+    "cc": "sm",
+    "countryName": "San Marino",
+    "lender": "Banca Sammarinese di Investimento (BSI)",
+    "url": "https://www.bsi.sm/it/famiglie-mutuo.php"
+  },
+  {
+    "cc": "sn",
+    "countryName": "Senegal",
+    "lender": "Banque de l'Habitat du Sénégal (BHS)",
+    "url": "https://www.bhs.sn/particuliers/prets-immobiliers"
+  },
+  {
+    "cc": "sn",
+    "countryName": "Senegal",
+    "lender": "Société Générale Sénégal",
+    "url": "https://societegenerale.sn/fr/particuliers/emprunter/simulateur-credit-immobilier/"
+  },
+  {
+    "cc": "sn",
+    "countryName": "Senegal",
+    "lender": "La Banque Agricole",
+    "url": "https://www.labanqueagricole.sn/"
+  },
+  {
+    "cc": "sn",
+    "countryName": "Senegal",
+    "lender": "CBAO Groupe Attijariwafa Bank",
+    "url": "https://www.cbaobank.com/"
+  },
+  {
+    "cc": "sn",
+    "countryName": "Senegal",
+    "lender": "Bank of Africa Sénégal",
+    "url": "https://www.boasenegal.com/"
+  },
+  {
+    "cc": "sr",
+    "countryName": "Suriname",
+    "lender": "Republic Bank (Suriname)",
+    "url": "https://nl.republicbanksr.com/personal/mortgages"
+  },
+  {
+    "cc": "sr",
+    "countryName": "Suriname",
+    "lender": "Surinaamse Volkscredietbank",
+    "url": "https://www.vcbbank.sr/"
+  },
+  {
+    "cc": "sr",
+    "countryName": "Suriname",
+    "lender": "Southern Commercial Bank",
+    "url": "https://www.southerncommercialbank.com/"
+  },
+  {
+    "cc": "sx",
+    "countryName": "Sint Maarten",
+    "lender": "Republic Bank (Sint Maarten)",
+    "url": "https://www.republicbankstmaarten.com/personal/mortgages"
+  },
+  {
+    "cc": "sx",
+    "countryName": "Sint Maarten",
+    "lender": "Windward Islands Bank (WIB)",
+    "url": "https://www.wib-bank.net/personal/products/loans-and-insurance/mortgage"
+  },
+  {
+    "cc": "sx",
+    "countryName": "Sint Maarten",
+    "lender": "Banco di Caribe (Sint Maarten)",
+    "url": "https://www.bancodicaribe.com/"
+  },
+  {
+    "cc": "tc",
+    "countryName": "Turks and Caicos Islands",
+    "lender": "CIBC Caribbean (Turks & Caicos)",
+    "url": "https://www.cibccaribbean.com/personal-banking/mortgages/buying-a-home"
+  },
+  {
+    "cc": "tc",
+    "countryName": "Turks and Caicos Islands",
+    "lender": "British Caribbean Bank (TCI)",
+    "url": "https://www.bcbtci.com/products/loans"
+  },
+  {
+    "cc": "tc",
+    "countryName": "Turks and Caicos Islands",
+    "lender": "Turks and Caicos Banking Company",
+    "url": "https://www.tcbank.tc/"
+  },
+  {
+    "cc": "th",
+    "countryName": "Thailand",
+    "lender": "Kasikornbank (KBank)",
+    "url": "https://www.kasikornbank.com/en/rate/Pages/lending.aspx"
+  },
+  {
+    "cc": "th",
+    "countryName": "Thailand",
+    "lender": "Siam Commercial Bank (SCB)",
+    "url": "https://www.scb.co.th/en/personal-banking/rates-fees/loan-interest-rates.html"
+  },
+  {
+    "cc": "th",
+    "countryName": "Thailand",
+    "lender": "Krungthai Bank (KTB)",
+    "url": "https://krungthai.com/en/rates/lending-rates"
+  },
+  {
+    "cc": "th",
+    "countryName": "Thailand",
+    "lender": "Krungsri (Bank of Ayudhya)",
+    "url": "https://www.krungsri.com/en/personal/loans/home-loans"
+  },
+  {
+    "cc": "th",
+    "countryName": "Thailand",
+    "lender": "Government Housing Bank (GHB)",
+    "url": "https://www.ghbank.co.th/en/interest-rate"
+  },
+  {
+    "cc": "th",
+    "countryName": "Thailand",
+    "lender": "Government Savings Bank (GSB)",
+    "url": "https://www.gsb.or.th/en/"
+  },
+  {
+    "cc": "th",
+    "countryName": "Thailand",
+    "lender": "UOB Thailand",
+    "url": "https://www.uob.co.th/personal/loans/home-loan/home-loan.page"
+  },
+  {
+    "cc": "th",
+    "countryName": "Thailand",
+    "lender": "CIMB Thai",
+    "url": "https://www.cimbthai.com/en/personal/products/loans/home-loan.html"
+  },
+  {
+    "cc": "tj",
+    "countryName": "Tajikistan",
+    "lender": "Amonatbonk",
+    "url": "https://amonatbonk.tj/tj/personal/hypothec/karzi-ipoteki-new-3/"
+  },
+  {
+    "cc": "tl",
+    "countryName": "Timor-Leste",
+    "lender": "BNU Timor (Caixa Geral de Depósitos)",
+    "url": "https://www.bnu.tl/Particulares/Credito/Paginas/default.aspx"
+  },
+  {
+    "cc": "tm",
+    "countryName": "Turkmenistan",
+    "lender": "Halkbank",
+    "url": "https://www.halkbank.gov.tm/"
+  },
+  {
+    "cc": "tm",
+    "countryName": "Turkmenistan",
+    "lender": "Dayhanbank",
+    "url": "https://www.dayhanbank.gov.tm/"
+  },
+  {
+    "cc": "tm",
+    "countryName": "Turkmenistan",
+    "lender": "Turkmenistan Bank",
+    "url": "https://www.tb.gov.tm/"
+  },
+  {
+    "cc": "tm",
+    "countryName": "Turkmenistan",
+    "lender": "Turkmenbashi Bank",
+    "url": "https://www.tbbank.gov.tm/"
+  },
+  {
+    "cc": "tn",
+    "countryName": "Tunisia",
+    "lender": "BH Bank (Banque de l'Habitat)",
+    "url": "https://www.bhbank.tn/plan-epargne-logement"
+  },
+  {
+    "cc": "tn",
+    "countryName": "Tunisia",
+    "lender": "BIAT",
+    "url": "https://www.biat.com.tn/"
+  },
+  {
+    "cc": "tn",
+    "countryName": "Tunisia",
+    "lender": "STB Bank",
+    "url": "https://www.stb.com.tn/"
+  },
+  {
+    "cc": "tn",
+    "countryName": "Tunisia",
+    "lender": "BNA (Banque Nationale Agricole)",
+    "url": "http://www.bna.tn/fr/nos-tarifs.608.html"
+  },
+  {
+    "cc": "tn",
+    "countryName": "Tunisia",
+    "lender": "Attijari Bank Tunisia",
+    "url": "https://www.attijaribank.com.tn/fr/tunisien-residant-letranger/banque-distance/credit-immo"
+  },
+  {
+    "cc": "tn",
+    "countryName": "Tunisia",
+    "lender": "Amen Bank",
+    "url": "https://www.amenbank.com.tn/"
+  },
+  {
+    "cc": "tn",
+    "countryName": "Tunisia",
+    "lender": "Banque de Tunisie (BT)",
+    "url": "https://www.bt.com.tn/"
+  },
+  {
+    "cc": "tn",
+    "countryName": "Tunisia",
+    "lender": "Banque Zitouna (Islamic)",
+    "url": "https://www.banquezitouna.com/"
+  },
+  {
+    "cc": "to",
+    "countryName": "Tonga",
+    "lender": "MBf Bank",
+    "url": "https://mbfbankltd.to/product-services/loans/"
+  },
+  {
+    "cc": "tr",
+    "countryName": "Turkey",
+    "lender": "Halkbank",
+    "url": "https://www.halkbank.com.tr/tr/bireysel/krediler/konut-kredileri.html"
+  },
+  {
+    "cc": "tr",
+    "countryName": "Turkey",
+    "lender": "Garanti BBVA",
+    "url": "https://www.garantibbva.com.tr/krediler/konut-kredisi"
+  },
+  {
+    "cc": "tr",
+    "countryName": "Turkey",
+    "lender": "Kuveyt Türk",
+    "url": "https://www.kuveytturk.com.tr/bireysel/finansmanlar/konut-finansmani"
+  },
+  {
+    "cc": "tr",
+    "countryName": "Turkey",
+    "lender": "Albaraka Türk",
+    "url": "https://www.albaraka.com.tr/tr/bireysel/finansman/konut-finansmani"
+  },
+  {
+    "cc": "tt",
+    "countryName": "Trinidad and Tobago",
+    "lender": "Scotiabank Trinidad and Tobago",
+    "url": "https://tt.scotiabank.com/personal/mortgages.html"
+  },
+  {
+    "cc": "tt",
+    "countryName": "Trinidad and Tobago",
+    "lender": "RBC Royal Bank Trinidad and Tobago",
+    "url": "https://www.rbcroyalbank.com/caribbean/personal/mortgages.html"
+  },
+  {
+    "cc": "tt",
+    "countryName": "Trinidad and Tobago",
+    "lender": "First Citizens Bank",
+    "url": "https://www.firstcitizenstt.com/"
+  },
+  {
+    "cc": "tt",
+    "countryName": "Trinidad and Tobago",
+    "lender": "JMMB Trinidad and Tobago",
+    "url": "https://tt.jmmb.com/"
+  },
+  {
+    "cc": "tt",
+    "countryName": "Trinidad and Tobago",
+    "lender": "Trinidad and Tobago Mortgage Finance (TTMF)",
+    "url": "https://www.ttmf-gov.tt/"
+  },
+  {
+    "cc": "tw",
+    "countryName": "Taiwan",
+    "lender": "Land Bank of Taiwan (臺灣土地銀行)",
+    "url": "https://oi.landbank.com.tw/product/10"
+  },
+  {
+    "cc": "tw",
+    "countryName": "Taiwan",
+    "lender": "Taiwan Cooperative Bank (合作金庫)",
+    "url": "https://www.tcb-bank.com.tw/personal-banking/loan/mortgage"
+  },
+  {
+    "cc": "tw",
+    "countryName": "Taiwan",
+    "lender": "First Bank (第一銀行)",
+    "url": "https://www.firstbank.com.tw/sites/fcb/personalhome/1565690696488"
+  },
+  {
+    "cc": "tw",
+    "countryName": "Taiwan",
+    "lender": "Hua Nan Bank (華南銀行)",
+    "url": "https://www.hncb.com.tw/wps/portal/HNCB/personal/loan/mortgage"
+  },
+  {
+    "cc": "tw",
+    "countryName": "Taiwan",
+    "lender": "Chang Hwa Bank (彰化銀行)",
+    "url": "https://www.bankchb.com/frontend/mashup.jsp?funcId=453a867978"
+  },
+  {
+    "cc": "tw",
+    "countryName": "Taiwan",
+    "lender": "Mega Bank (兆豐銀行)",
+    "url": "https://www.megabank.com.tw/personal/loan/house-loan"
+  },
+  {
+    "cc": "tw",
+    "countryName": "Taiwan",
+    "lender": "CTBC Bank (中國信託)",
+    "url": "https://www.ctbcbank.com/twrbo/zh_tw/loan_index/house_loan/house_loan_product_house.html"
+  },
+  {
+    "cc": "tw",
+    "countryName": "Taiwan",
+    "lender": "Taipei Fubon Bank (台北富邦)",
+    "url": "https://www.fubon.com/banking/personal/credit_loan/home_loan/home_loan.htm"
+  },
+  {
+    "cc": "tw",
+    "countryName": "Taiwan",
+    "lender": "Taishin Bank (台新銀行)",
+    "url": "https://www.taishinbank.com.tw/TSB/personal/loan/mortgage/"
+  },
+  {
+    "cc": "tz",
+    "countryName": "Tanzania",
+    "lender": "CRDB Bank",
+    "url": "https://crdbbank.co.tz/en/personal/loans/mortgage"
+  },
+  {
+    "cc": "tz",
+    "countryName": "Tanzania",
+    "lender": "NMB Bank",
+    "url": "https://www.nmbbank.co.tz/personal-banking/loans/mortgage"
+  },
+  {
+    "cc": "tz",
+    "countryName": "Tanzania",
+    "lender": "Stanbic Bank Tanzania",
+    "url": "https://www.stanbicbank.co.tz/tanzania/personal"
+  },
+  {
+    "cc": "tz",
+    "countryName": "Tanzania",
+    "lender": "Tanzania Commercial Bank (TCB)",
+    "url": "https://www.tcbbank.co.tz/mortgage-loan"
+  },
+  {
+    "cc": "tz",
+    "countryName": "Tanzania",
+    "lender": "Azania Bank",
+    "url": "https://www.azaniabank.co.tz/"
+  },
+  {
+    "cc": "tz",
+    "countryName": "Tanzania",
+    "lender": "NCBA Bank Tanzania",
+    "url": "https://tz.ncbagroup.com/"
+  },
+  {
+    "cc": "tz",
+    "countryName": "Tanzania",
+    "lender": "KCB Bank Tanzania",
+    "url": "https://tz.kcbgroup.com/"
+  },
+  {
+    "cc": "tz",
+    "countryName": "Tanzania",
+    "lender": "Absa Bank Tanzania",
+    "url": "https://www.absa.co.tz/"
+  },
+  {
+    "cc": "tz",
+    "countryName": "Tanzania",
+    "lender": "Stanbic / TMRC partner lenders (Tanzania Mortgage Refinance Company)",
+    "url": "https://www.tmrc.co.tz/services"
+  },
+  {
+    "cc": "ua",
+    "countryName": "Ukraine",
+    "lender": "PrivatBank",
+    "url": "https://privatbank.ua/kredyty/eoselya"
+  },
+  {
+    "cc": "ua",
+    "countryName": "Ukraine",
+    "lender": "Ukrgasbank (UGB)",
+    "url": "https://ugb.ua/private-clients/kredyty/e-oselia/"
+  },
+  {
+    "cc": "ua",
+    "countryName": "Ukraine",
+    "lender": "Globus Bank",
+    "url": "https://globusbank.com.ua/ua/eoselya.html"
+  },
+  {
+    "cc": "ua",
+    "countryName": "Ukraine",
+    "lender": "Sky Bank",
+    "url": "https://sky.bank/uk/ipoteka-yeoselya"
+  },
+  {
+    "cc": "ua",
+    "countryName": "Ukraine",
+    "lender": "Bank Credit Dnipro",
+    "url": "https://creditdnepr.com.ua/"
+  },
+  {
+    "cc": "ua",
+    "countryName": "Ukraine",
+    "lender": "TAScombank",
+    "url": "https://tascombank.ua/"
+  },
+  {
+    "cc": "ua",
+    "countryName": "Ukraine",
+    "lender": "BISBANK",
+    "url": "https://www.bisbank.com.ua/"
+  },
+  {
+    "cc": "ug",
+    "countryName": "Uganda",
+    "lender": "Housing Finance Bank",
+    "url": "https://www.housingfinance.co.ug/"
+  },
+  {
+    "cc": "ug",
+    "countryName": "Uganda",
+    "lender": "Stanbic Bank Uganda",
+    "url": "https://www.stanbicbank.co.ug/uganda/personal/products-and-services/borrow/home-loans"
+  },
+  {
+    "cc": "ug",
+    "countryName": "Uganda",
+    "lender": "Centenary Bank",
+    "url": "https://www.centenarybank.co.ug/mortgage"
+  },
+  {
+    "cc": "ug",
+    "countryName": "Uganda",
+    "lender": "dfcu Bank",
+    "url": "https://www.dfcugroup.com/mortgage"
+  },
+  {
+    "cc": "ug",
+    "countryName": "Uganda",
+    "lender": "Absa Bank Uganda",
+    "url": "https://www.absa.co.ug/"
+  },
+  {
+    "cc": "ug",
+    "countryName": "Uganda",
+    "lender": "Standard Chartered Bank Uganda",
+    "url": "https://www.sc.com/ug/"
+  },
+  {
+    "cc": "ug",
+    "countryName": "Uganda",
+    "lender": "KCB Bank Uganda",
+    "url": "https://ug.kcbgroup.com/"
+  },
+  {
+    "cc": "ug",
+    "countryName": "Uganda",
+    "lender": "Equity Bank Uganda",
+    "url": "https://equitygroupholdings.com/ug/"
+  },
+  {
+    "cc": "uy",
+    "countryName": "Uruguay",
+    "lender": "Banco Hipotecario del Uruguay (BHU)",
+    "url": "https://www.bhu.com.uy/"
+  },
+  {
+    "cc": "uy",
+    "countryName": "Uruguay",
+    "lender": "BROU — Banco República",
+    "url": "https://www.brou.com.uy/"
+  },
+  {
+    "cc": "uy",
+    "countryName": "Uruguay",
+    "lender": "Santander Uruguay",
+    "url": "https://www.santander.com.uy/personas/prestamos/credito-hipotecario"
+  },
+  {
+    "cc": "uy",
+    "countryName": "Uruguay",
+    "lender": "Itaú Uruguay",
+    "url": "https://www.itau.com.uy/"
+  },
+  {
+    "cc": "uy",
+    "countryName": "Uruguay",
+    "lender": "Scotiabank Uruguay",
+    "url": "https://www.scotiabank.com.uy/"
+  },
+  {
+    "cc": "uz",
+    "countryName": "Uzbekistan",
+    "lender": "Hamkorbank",
+    "url": "https://hamkorbank.uz/uz/physical/mortgage/bank-mortgage/"
+  },
+  {
+    "cc": "uz",
+    "countryName": "Uzbekistan",
+    "lender": "Asakabank",
+    "url": "https://www.asakabank.uz/uz/physical-persons/credits/ipoteka-universal"
+  },
+  {
+    "cc": "uz",
+    "countryName": "Uzbekistan",
+    "lender": "Kapitalbank",
+    "url": "https://new.kapitalbank.uz/uz/personal/kredity/ipoteka"
+  },
+  {
+    "cc": "uz",
+    "countryName": "Uzbekistan",
+    "lender": "Agrobank",
+    "url": "https://agrobank.uz/uz/person/loans/mortgage"
+  },
+  {
+    "cc": "vc",
+    "countryName": "Saint Vincent and the Grenadines",
+    "lender": "Bank of St Vincent and the Grenadines",
+    "url": "https://www.bosvg.com/mortgages/"
+  },
+  {
+    "cc": "vc",
+    "countryName": "Saint Vincent and the Grenadines",
+    "lender": "Republic Bank (EC) - St. Vincent",
+    "url": "https://www.republicbankstvincent.com/personal/mortgages"
+  },
+  {
+    "cc": "vc",
+    "countryName": "Saint Vincent and the Grenadines",
+    "lender": "CIBC Caribbean (St. Vincent)",
+    "url": "https://www.cibccaribbean.com/personal-banking/mortgages/buying-a-home"
+  },
+  {
+    "cc": "vg",
+    "countryName": "British Virgin Islands",
+    "lender": "FirstBank Virgin Islands (BVI)",
+    "url": "https://www.1firstbank.com/vi/en/personal/mortgage-loans-bvi.html"
+  },
+  {
+    "cc": "vg",
+    "countryName": "British Virgin Islands",
+    "lender": "Banco Popular (BVI)",
+    "url": "https://www.popular.vi/loans/mortgage/"
+  },
+  {
+    "cc": "vg",
+    "countryName": "British Virgin Islands",
+    "lender": "Republic Bank (BVI)",
+    "url": "https://www.republicbankbvi.com/"
+  },
+  {
+    "cc": "vg",
+    "countryName": "British Virgin Islands",
+    "lender": "VP Bank (BVI)",
+    "url": "https://www.vpbank.com/en-vg/private-banking/financing/real-estate-financing"
+  },
+  {
+    "cc": "vg",
+    "countryName": "British Virgin Islands",
+    "lender": "CIBC Caribbean (BVI)",
+    "url": "https://www.cibccaribbean.com/personal-banking/mortgages/buying-a-home"
+  },
+  {
+    "cc": "vg",
+    "countryName": "British Virgin Islands",
+    "lender": "National Bank of the Virgin Islands",
+    "url": "https://nationalbank.vg/personal/mortgage/"
+  },
+  {
+    "cc": "vn",
+    "countryName": "Vietnam",
+    "lender": "Vietcombank",
+    "url": "https://www.vietcombank.com.vn/en/Personal/Loans/Home-Loans"
+  },
+  {
+    "cc": "vn",
+    "countryName": "Vietnam",
+    "lender": "VietinBank",
+    "url": "https://www.vietinbank.vn/en/personal/loans/home-loans"
+  },
+  {
+    "cc": "vn",
+    "countryName": "Vietnam",
+    "lender": "Agribank",
+    "url": "https://www.agribank.com.vn/en/ca-nhan/san-pham/tin-dung"
+  },
+  {
+    "cc": "vn",
+    "countryName": "Vietnam",
+    "lender": "Techcombank",
+    "url": "https://techcombank.com/en/personal/borrowing/home-loans"
+  },
+  {
+    "cc": "vn",
+    "countryName": "Vietnam",
+    "lender": "MB Bank",
+    "url": "https://www.mbbank.com.vn/chi-tiet/ca-nhan/cho-vay-mua-nha"
+  },
+  {
+    "cc": "vn",
+    "countryName": "Vietnam",
+    "lender": "ACB",
+    "url": "https://acb.com.vn/en/personal/loans/home-loan"
+  },
+  {
+    "cc": "vn",
+    "countryName": "Vietnam",
+    "lender": "Sacombank",
+    "url": "https://www.sacombank.com.vn/en/personal/loans/home-loan.html"
+  },
+  {
+    "cc": "vn",
+    "countryName": "Vietnam",
+    "lender": "SHB",
+    "url": "https://www.shb.com.vn/en/product/home-loan/"
+  },
+  {
+    "cc": "vu",
+    "countryName": "Vanuatu",
+    "lender": "BRED Bank Vanuatu",
+    "url": "https://www.bred.vu/personal-banking/loan-solutions/"
+  },
+  {
+    "cc": "ws",
+    "countryName": "Samoa",
+    "lender": "National Bank of Samoa",
+    "url": "https://www.nbs.ws/"
+  },
+  {
+    "cc": "xk",
+    "countryName": "Kosovo",
+    "lender": "Raiffeisen Bank Kosovo",
+    "url": "https://www.raiffeisen-kosovo.com/en/personal/products/home-loans/1-kredi.html"
+  },
+  {
+    "cc": "xk",
+    "countryName": "Kosovo",
+    "lender": "ProCredit Bank Kosovo",
+    "url": "https://www.procreditbank-kos.com/eng/for-you/loans/housing-loan/"
+  },
+  {
+    "cc": "xk",
+    "countryName": "Kosovo",
+    "lender": "TEB Sh.A. (Kosovo)",
+    "url": "https://teb-kos.com/en/individuals/loans/housing-loan/"
+  },
+  {
+    "cc": "xk",
+    "countryName": "Kosovo",
+    "lender": "NLB Banka Prishtina",
+    "url": "https://nlb-kos.com/en/individuals/loans/housing-loan"
+  },
+  {
+    "cc": "xk",
+    "countryName": "Kosovo",
+    "lender": "Banka Kombëtare Tregtare (BKT Kosova)",
+    "url": "https://bkt-ks.com/individet/kredite/kredi-per-shtepi/"
+  },
+  {
+    "cc": "xk",
+    "countryName": "Kosovo",
+    "lender": "Banka Ekonomike",
+    "url": "https://www.bekonomike.com/"
+  },
+  {
+    "cc": "xk",
+    "countryName": "Kosovo",
+    "lender": "BPB (Banka për Biznes)",
+    "url": "https://www.bpbbank.com/"
+  },
+  {
+    "cc": "xk",
+    "countryName": "Kosovo",
+    "lender": "Ziraat Bank Kosovo",
+    "url": "https://www.ziraatbank-kosova.com/"
+  },
+  {
+    "cc": "zm",
+    "countryName": "Zambia",
+    "lender": "Zambia National Building Society (ZNBS)",
+    "url": "https://www.znbs.co.zm/"
+  },
+  {
+    "cc": "zm",
+    "countryName": "Zambia",
+    "lender": "Zambia National Commercial Bank (Zanaco)",
+    "url": "https://www.zanaco.co.zm/"
+  },
+  {
+    "cc": "zm",
+    "countryName": "Zambia",
+    "lender": "Stanbic Bank Zambia",
+    "url": "https://www.stanbicbank.co.zm/zambia/personal"
+  },
+  {
+    "cc": "zm",
+    "countryName": "Zambia",
+    "lender": "Standard Chartered Bank Zambia",
+    "url": "https://www.sc.com/zm/"
+  },
+  {
+    "cc": "zm",
+    "countryName": "Zambia",
+    "lender": "Absa Bank Zambia",
+    "url": "https://www.absa.co.zm/"
+  },
+  {
+    "cc": "zm",
+    "countryName": "Zambia",
+    "lender": "FNB Zambia",
+    "url": "https://www.fnbzambia.co.zm/"
+  },
+  {
+    "cc": "zm",
+    "countryName": "Zambia",
+    "lender": "Zambian Home Loans (ZHL)",
+    "url": "https://www.zambianhomeloans.com/"
+  },
+  {
+    "cc": "zm",
+    "countryName": "Zambia",
+    "lender": "Indo Zambia Bank",
+    "url": "https://www.izb.co.zm/"
+  }
+]
